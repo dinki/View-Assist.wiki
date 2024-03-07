@@ -9,6 +9,7 @@
     * [Browser Mod installation and configuration][browsermod]
 * [Custom Sentences][customsent]
 
+
 [home]: https://github.com/dinki/View-Assist/wiki/home
 [android]: https://github.com/dinki/View-Assist/wiki/Android-Software-Installation
 [ipwebcam]: https://github.com/dinki/View-Assist/wiki/IP-Webcam-installation-and-configuration
