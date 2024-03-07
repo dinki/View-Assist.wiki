@@ -1,6 +1,6 @@
 # View Assist Wiki
 * [Home][home]
-* [Installation][home]
+* [Installation][install]
   * [Android Software][android]
     * [IP Webcam installation and configuration][ipwebcam]
     * [Fully Kiosk installation and configuration][fullykiosk]
@@ -14,6 +14,7 @@
 
 
 [home]: https://github.com/dinki/View-Assist/wiki/home
+[install]: https://github.com/dinki/View-Assist/wiki/Installation
 [android]: https://github.com/dinki/View-Assist/wiki/Android-Software-Installation
 [ipwebcam]: https://github.com/dinki/View-Assist/wiki/IP-Webcam-installation-and-configuration
 [fullykiosk]: https://github.com/dinki/View-Assist/wiki/Fully-Kiosk-installation-and-configuration
