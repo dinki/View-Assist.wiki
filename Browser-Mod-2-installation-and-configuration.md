@@ -15,7 +15,7 @@ Before continuing, ensure that your device is recognized by going to the Browser
 
 
 
-You should see device information similar to the screenshot below
+You should see device information similar to the screenshot below.  Note the new media player device provided by Fully Kiosk.
 
 
 <img src="https://github.com/dinki/View-Assist/assets/2521542/9dbaaba8-86f8-4e92-b4ba-5d2a77c6d161" width="60%">
