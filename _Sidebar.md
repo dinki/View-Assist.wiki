@@ -23,4 +23,4 @@
 [views]: https://github.com/dinki/View-Assist/wiki/Lovelace-card-views
 [customsent]: https://github.com/dinki/View-Assist/wiki/Custom-Sentences
 [automations]: https://github.com/dinki/View-Assist/wiki/Automations
-[satconfig]:
+[satconfig]: https://github.com/dinki/View-Assist/wiki/Satellite-Custom-Device-Configuration
