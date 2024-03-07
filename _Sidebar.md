@@ -8,7 +8,7 @@
     * [StreamAssist installation and configuration][streamassist]
     * [Browser Mod installation and configuration][browsermod]
 
-[home]: https://github.com/dinki/View-Assist/wiki
+[home]: https://github.com/dinki/View-Assist/wiki/Welcome-to-the-View-Assist-Wiki
 [android]: https://github.com/dinki/View-Assist/wiki/Android-Software-Installation
 [ipwebcam]: https://github.com/dinki/View-Assist/wiki/IP-Webcam-installation-and-configuration
 [fullykiosk]: https://github.com/dinki/View-Assist/wiki/Fully-Kiosk-installation-and-configuration
