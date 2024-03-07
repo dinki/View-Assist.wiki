@@ -33,6 +33,8 @@ Clock Card:
 * Change line 33 ```url("/local/alexaclone/tropical-green-foliage-leaf-dark-background-natural-rain-forest_512343-121.jpg")``` to point to your background image.  My files are stored in HA directory /config/www/alexaclone/  Note that 'local' is used instead of 'www' in the card code.  The background image is not provided as it was found from a random search.  You can probably find this one if you search or use your own.
 * The alarm section has been removed to make this card more generic.  This will be added back when it can be made more universal as without the correct device this will break the card.
 Weather Card:
+* This view has an issue where you cannot edit it using the standard editor as the background image obscures the edit button normally in the left corner.  This can be overcome by clicking the three dots in upper right corner and choosing Raw configuration editor
+
 
 ![image](https://github.com/dinki/View-Assist/assets/2521542/c7c7a73c-f76a-418c-aa89-8722edaaee5b)
 
