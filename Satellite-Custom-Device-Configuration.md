@@ -1,6 +1,6 @@
 **WORK IN PROGRESS**
 
-In planning for multiple devices, I have created a custom device for the Android device.  This allows for setting properties for each device that may have a unique condition for that device (eg night mode for a device in a dark room during the day).  This device is set up in yaml as a template device:
+In planning for multiple devices, both visual and audio only, I have created a custom device for the Android device.  Each additional device would have a separate configuration.  This allows for setting properties for each device that may have a unique condition for that device (eg night mode for a device in a dark room during the day).  These devices are set up in YAML as a template device in configuration.yaml:
 
 ```
 template:
