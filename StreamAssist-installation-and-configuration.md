@@ -2,6 +2,8 @@ Stream Assist integration is used to receive the RTSP stream from the Android de
 
 Project repo:  https://github.com/AlexxIT/StreamAssist
 
+#Installation and configuration
+
 The best way to set up everything for Stream Assist is to follow this excellent guide by fixtSE.  Note that the application he shows should be replaced with Web IPCam as mentioned previously.  The configuration option for 'Stream URL (RTSP/RTMP/HTTP) should be  ```rtsp://192.168.0.152:8080/h264_ulaw.sdp```  be sure to change the example IP to match the IP of your Android device 
 
 
@@ -9,3 +11,5 @@ The best way to set up everything for Stream Assist is to follow this excellent 
 
 [![Local Voice Assistant: Using your Cameras & Speakers in HA](https://img.youtube.com/vi/fP_BNFWLYnk/mqdefault.jpg)](https://www.youtube.com/watch?v=fP_BNFWLYnk)
 
+Additional installation and configuration can be found here:
+https://github.com/AlexxIT/StreamAssist?tab=readme-ov-file#installation
