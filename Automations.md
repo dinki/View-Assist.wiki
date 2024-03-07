@@ -1,0 +1,1 @@
+Automations are used for additional functionality not used with custom sentences.
