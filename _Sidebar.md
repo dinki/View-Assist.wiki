@@ -9,6 +9,8 @@
     * [Browser Mod installation and configuration][browsermod]
 * [Lovelace card views][views]
 * [Custom Sentences][customsent]
+* [Automations][automations]
+* [Satellite Configuration][satconfig]
 
 
 [home]: https://github.com/dinki/View-Assist/wiki/home
@@ -20,3 +22,5 @@
 [browsermod]: https://github.com/dinki/View-Assist/wiki/Browser-Mod-2-installation-and-configuration
 [views]: https://github.com/dinki/View-Assist/wiki/Lovelace-card-views
 [customsent]: https://github.com/dinki/View-Assist/wiki/Custom-Sentences
+[automations]: https://github.com/dinki/View-Assist/wiki/Automations
+[satconfig]:
