@@ -36,7 +36,7 @@ Clock Card:
 Weather Card:
 * This view has an issue where you cannot edit it using the standard editor as the background image obscures the edit button normally in the left corner.  This can be overcome by clicking the three dots in upper right corner and choosing Raw configuration editor
 
-
+------------
 ![image](https://github.com/dinki/View-Assist/assets/2521542/c7c7a73c-f76a-418c-aa89-8722edaaee5b)
 
 * View Name: weather
