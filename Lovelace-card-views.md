@@ -1,11 +1,23 @@
 # Creating a new view
 
-Each View Assist screen is a view from a Lovelace dashboard.  Here are the steps needed to generate a new dashboard and views:
+Each View Assist screen is a view from a Lovelace dashboard.  
+
+All of the views I've created use the custom button card.  You will need to install this if you want to use the examples in the repo but you are not limited to only using the custom button card.  Any card can be used but be sure to set every card's view type to 'Panel (1card')
+
+See here how to install Custom Button Card via HACS:
+* Custom Button Card  https://github.com/custom-cards/button-card?tab=readme-ov-file#installation-and-tracking-with-hacs
+
+
+
+Here are the steps needed to generate a new dashboard and views:
 
 * Go to Settings -> Dashboards -> + Add Dashboard button (at bottom)   Name your dashboard (eg Tablet)
 * Click on the new dashboard on the left menu and then click the pencil icon to enter editing mode
 * Click on the '+' button to add a new view
 * Change the title of your view (eg clock) and change the view type to 'Panel (1 card)' and save
+* From the new view, click the Add Card button in the bottom right
+* Search for "Custom Button Card"
+* Erase the default contents and then copy/paste the raw code provided from the links below and then hit save 
 
 Now you are able to reference this new view in your automation calls to browser mod by using the url (eg http://192.168.0.25:8123/dashboard-tablet/clock)
 
@@ -14,6 +26,11 @@ Now you are able to reference this new view in your automation calls to browser 
 Clock Card:
 
 ![image](https://github.com/dinki/View-Assist/assets/2521542/504443aa-d6c5-4b3a-82ad-a3e41e620516)
+
+* View Name: clock
+* Change line 3 ```var_weather_entity: weather.home``` to your weather entity
+* Change line 5 ```entity: input_boolean.lr_tablet_mic``` to the microphone on this device
+* Change line 33 ```url("/local/alexaclone/tropical-green-foliage-leaf-dark-background-natural-rain-forest_512343-121.jpg")``` to point to your background image.  My files are stored in HA directory /config/www/alexaclone/  Note that 'local' is used instead of 'www' in the card code.  The background image is not provided as it was found from a random search.  You can probably find this one if you search or use your own.
 
 Weather Card:
 
