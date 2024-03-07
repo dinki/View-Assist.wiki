@@ -1,11 +1,12 @@
 # View Assist Wiki
 * [Home][home]
-* [Android Software][android]
-  * [IP Webcam installation and configuration][ipwebcam]
-  * [Fully Kiosk installation and configuration][fullykiosk]
-* [Home Assistant Extensions][ha]
-  * [StreamAssist installation and configuration][streamassist]
-  * [Browser Mod installation and configuration][browsermod]
+* [Installation][home]
+  * [Android Software][android]
+    * [IP Webcam installation and configuration][ipwebcam]
+    * [Fully Kiosk installation and configuration][fullykiosk]
+  * [Home Assistant Extensions][ha]
+    * [StreamAssist installation and configuration][streamassist]
+    * [Browser Mod installation and configuration][browsermod]
 
 [home]: https://github.com/dinki/View-Assist/wiki
 [android]: https://github.com/dinki/View-Assist/wiki/Android-Software-Installation
