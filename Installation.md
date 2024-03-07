@@ -1,0 +1,1 @@
+The installation process involves downloading, installing and configuring Android apps as well as installing extensions on the Home Assistant server.  Please see all sections in the sidebar to complete the initial configuration.
