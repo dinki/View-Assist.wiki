@@ -8,3 +8,5 @@ The following Android software has been used:
 **IP Webcam** https://play.google.com/store/apps/details?id=com.pas.webcam
 
 **Fully Kiosk Browser & Lockdown**  https://play.google.com/store/apps/details?id=de.ozerov.fully
+
+See the links in the sidebar for installation and configuration of these applications
