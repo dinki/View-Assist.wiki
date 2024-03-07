@@ -1,6 +1,6 @@
 # Creating a new view
 
-Each View Assist screen is a view from a Lovelace dashboard.  
+Each View Assist screen is a view from a Lovelace dashboard.  I spent countless hours working on these cards and could not have what I have now without the help of @d_sellers1 , @fredrik_persson_ , and many others.  I have learned a lot of CSS during the creation of these cards but the code could use a hand if you are capable of lending one.
 
 All of the views I've created use the custom button card.  You will need to install this if you want to use the examples in the repo but you are not limited to only using the custom button card.  Any card can be used but be sure to set every card's view type to 'Panel (1card')
 
@@ -31,7 +31,11 @@ Clock Card:
 * Change line 3 ```var_weather_entity: weather.home``` to your weather entity
 * Change line 5 ```entity: input_boolean.lr_tablet_mic``` to the microphone on this device
 * Change line 33 ```url("/local/alexaclone/tropical-green-foliage-leaf-dark-background-natural-rain-forest_512343-121.jpg")``` to point to your background image.  My files are stored in HA directory /config/www/alexaclone/  Note that 'local' is used instead of 'www' in the card code.  The background image is not provided as it was found from a random search.  You can probably find this one if you search or use your own.
-
+* The alarm section has been removed to make this card more generic.  This will be added back when it can be made more universal as without the correct device this will break the card.
 Weather Card:
 
 ![image](https://github.com/dinki/View-Assist/assets/2521542/c7c7a73c-f76a-418c-aa89-8722edaaee5b)
+
+* View Name: weather
+* Change line 3 ```var_weather_entity: weather.home``` to your weather entity
+* Change line 5 ```entity: input_boolean.lr_tablet_mic``` to the microphone on this device
