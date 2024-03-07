@@ -11,4 +11,4 @@
 [android]: https://github.com/dinki/View-Assist/wiki/Android-Software-Installation
 [ipwebcam]: https://github.com/dinki/View-Assist/wiki/IP-Webcam-installation-and-configuration
 [fullykiosk]: https://github.com/dinki/View-Assist/wiki/Fully-Kiosk-installation-and-configuration
-[ha]https://github.com/dinki/View-Assist/wiki/Home-Assistant-Extension-Installation
+[ha]: https://github.com/dinki/View-Assist/wiki/Home-Assistant-Extension-Installation
