@@ -7,6 +7,7 @@
   * [Home Assistant Extensions][ha]
     * [StreamAssist installation and configuration][streamassist]
     * [Browser Mod installation and configuration][browsermod]
+* [Lovelace card views][views]
 * [Custom Sentences][customsent]
 
 
@@ -17,4 +18,5 @@
 [ha]: https://github.com/dinki/View-Assist/wiki/Home-Assistant-Extension-Installation
 [streamassist]: https://github.com/dinki/View-Assist/wiki/StreamAssist-installation-and-configuration
 [browsermod]: https://github.com/dinki/View-Assist/wiki/Browser-Mod-2-installation-and-configuration
+[views] https://github.com/dinki/View-Assist/wiki/Lovelace-card-views
 [customsent]: https://github.com/dinki/View-Assist/wiki/Custom-Sentences
