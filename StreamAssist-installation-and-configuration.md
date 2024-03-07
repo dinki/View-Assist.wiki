@@ -15,7 +15,7 @@ Additional installation and configuration can be found here:
 https://github.com/AlexxIT/StreamAssist?tab=readme-ov-file#installation
 
 --------
+<img src="https://github.com/dinki/View-Assist/assets/2521542/f8355663-1653-41bc-ac25-61f806e9c479" width="60%">
 
-![image](https://github.com/dinki/View-Assist/assets/2521542/f8355663-1653-41bc-ac25-61f806e9c479)
 
 Also, be mindful that the mic switch is on.  I have seen this turn off when rebooting the Android device and need to write an automation to ensure it is always on on boot.
