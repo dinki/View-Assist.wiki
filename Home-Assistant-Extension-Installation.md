@@ -6,4 +6,4 @@ The following Home Assistant extensions have been used:
 
 **Browser Mod**  https://github.com/dinki/View-Assist/wiki/Browser-Mod-2-installation-and-configuration
 
-See the link in the sidebar for installation and configuration of these extensions
+See the links in the sidebar for installation and configuration of these extensions
