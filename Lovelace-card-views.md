@@ -17,3 +17,4 @@ Clock Card:
 
 Weather Card:
 
+![image](https://github.com/dinki/View-Assist/assets/2521542/c7c7a73c-f76a-418c-aa89-8722edaaee5b)
