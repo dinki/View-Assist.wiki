@@ -1,12 +1,9 @@
-# Installation of software on Android device
+Several Home Assistant extensions are used for the wake word detection and control of the Android device's view display.  These can all be installed using the Home Assistant Community Store (HACS) extension.  It is beyond the scope of this project to describe the HACS installation process but a simple Google or Youtube search will provide an abundance of tutorials.
 
-An Android device is used for the display, voice input, and audio output.  The device used for the POC is a 2016 Amazon Fire 7HD tablet running Android 5.  It's because of this I am confident to say that this method should work on any device that is that old or newer.  The wake word detection is using the method where audio is constantly streamed back to the HA server which analyzes the audio and then Assist takes over after the wake word is found.
+The following Home Assistant extensions have been used:
 
-Credits:
-The method for wake word on Android was discovered by watching the FixtSE video "Local Voice Assistant: Using your Cameras & Speakers in HA" https://www.youtube.com/watch?v=fP_BNFWLYnk
+**StreamAssist** https://github.com/AlexxIT/StreamAssist
 
-The following Android software has been used:
+**Browser Mod**  https://github.com/dinki/View-Assist/wiki/Browser-Mod-2-installation-and-configuration
 
-**IP Webcam** https://play.google.com/store/apps/details?id=com.pas.webcam
-
-**Fully Kiosk Browser & Lockdown**  https://play.google.com/store/apps/details?id=de.ozerov.fully
+See the link in the sidebar for installation and configuration of these extensions
