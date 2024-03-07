@@ -2,7 +2,7 @@ Stream Assist integration is used to receive the RTSP stream from the Android de
 
 Project repo:  https://github.com/AlexxIT/StreamAssist
 
-#Installation and configuration
+# Installation and configuration
 
 The best way to set up everything for Stream Assist is to follow this excellent guide by fixtSE.  Note that the application he shows should be replaced with Web IPCam as mentioned previously.  The configuration option for 'Stream URL (RTSP/RTMP/HTTP) should be  ```rtsp://192.168.0.152:8080/h264_ulaw.sdp```  be sure to change the example IP to match the IP of your Android device 
 
@@ -14,6 +14,7 @@ The best way to set up everything for Stream Assist is to follow this excellent 
 Additional installation and configuration can be found here:
 https://github.com/AlexxIT/StreamAssist?tab=readme-ov-file#installation
 
+--------
 
 ![image](https://github.com/dinki/View-Assist/assets/2521542/f8355663-1653-41bc-ac25-61f806e9c479)
 
