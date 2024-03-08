@@ -4,13 +4,16 @@
   * [Android Software][android]
     * [IP Webcam installation and configuration][ipwebcam]
     * [Fully Kiosk installation and configuration][fullykiosk]
-  * [Home Assistant Extensions][ha]
-    * [StreamAssist installation and configuration][streamassist]
-    * [Browser Mod installation and configuration][browsermod]
-* [Lovelace card views][views]
-* [Custom Sentences][customsent]
-* [Automations][automations]
-* [Assist Satellite Configuration][satconfig]
+  * [Home Assistant ][ha]
+    * [StreamAssist Extension installation and configuration][streamassist]
+    * [Browser Mod Extension installation and configuration][browsermod]
+    * [Assist Satellite Configuration][satconfig]
+* Views and Automations
+  * [Lovelace card views][views]
+  * [Automations][automations]
+    * [Custom Sentences][customsent]
+    * Control Automations
+
 
 
 [home]: https://github.com/dinki/View-Assist/wiki/home
