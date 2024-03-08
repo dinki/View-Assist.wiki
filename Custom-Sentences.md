@@ -1,4 +1,5 @@
 Custom sentences are used to control the View Assist device.  For more information, see https://www.home-assistant.io/voice_control/custom_sentences/
+  These custom sentences can be added as a 'normal' automation using the Home Assistant web interface.
 
 Here is an example custom sentence that changes the current view to the weather view:
 
@@ -24,10 +25,12 @@ action:
           - service: browser_mod.navigate
             metadata: {}
             data:
-              path: http://192.168.0.25:8123/dashboard-tablet/weather
+              path: /dashboard-tablet/weather
             target:
               entity_id: sensor.tabletfullkiosk_browser_path
 ```
 
 
-Note the service call for browser_mod.navigate  This is the mechanism used to change the view by sending the path to the particular view we want to show.  
+Note the service call for browser_mod.navigate  This is the mechanism used to change the view of the target entity by sending the path of the particular view we want to show.  
+
+**More custom sentences coming. Please be patient as the wiki gets populated**
