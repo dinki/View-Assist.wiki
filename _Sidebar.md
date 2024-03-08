@@ -12,7 +12,7 @@
   * [Lovelace card views][views]
   * [Automations][automations]
     * [Custom Sentences][customsent]
-    * Control Automations
+    * [Control Automations][control]
 
 
 
@@ -28,3 +28,4 @@
 [customsent]: https://github.com/dinki/View-Assist/wiki/Custom-Sentences
 [automations]: https://github.com/dinki/View-Assist/wiki/Automations
 [satconfig]: https://github.com/dinki/View-Assist/wiki/Satellite-Custom-Device-Configuration
+[control]: https://github.com/dinki/View-Assist/wiki/Control-Automations
