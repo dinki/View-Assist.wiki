@@ -22,6 +22,7 @@ Here are the steps needed to generate a new dashboard and views:
 Now you are able to reference this new view in your automation calls to browser mod by using the url (eg http://192.168.0.25:8123/dashboard-tablet/clock)
 
 ------------
+# Example card views
 
 Clock Card:
 
@@ -48,9 +49,13 @@ Weather Card:
 Information Picture Card:
 ![image](https://github.com/dinki/View-Assist/assets/2521542/176f587e-b648-4acb-bbd8-529b95c37115)
 * View Name: infopic
+* Description: Allows for showing custom title, message, and picture elements
 * Raw Code: 
+* Example automation:
 * Change line 2 ```entity: input_boolean.lr_tablet_mic``` to the microphone on this device
 * Change line 4 ```var_assistsat_entity: sensor.assistsat_viewlr``` to your weather entity
-* Card requires custom device
+* Card requires custom device configuration https://github.com/dinki/View-Assist/wiki/Satellite-Custom-Device-Configuration
+------------
+
 
 **More information coming. Please be patient as the wiki gets populated**
