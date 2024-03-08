@@ -10,6 +10,7 @@ template:
       attributes:
         mode: "normal"
         view_timeout: "20"
+        title: ""
         message: ""
         image: ""
         timer: ""
@@ -21,6 +22,7 @@ Definitions:
 * state: required 
 * mode: Used to control actions based on conditions (current modes "normal", "music", "night", "lock", "cycle".  Default "normal")
 * view_timeout: Amount of time (seconds) before switching views as controlled by mode (Default 20 seconds)
+* title: Text for displaying title of multiuse cards
 * message: Blob text for displaying to informational views
 * image: Text containing image path for display on informational views
 * timer: Array containing timer helpers associated with all Assist devices **Planned**
