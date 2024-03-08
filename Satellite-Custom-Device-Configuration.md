@@ -12,6 +12,7 @@ template:
         view_timeout: "20"
         title: ""
         message: ""
+        message_font_size: "3vw"
         image: ""
         timer: ""
         alarm: ""
@@ -24,6 +25,7 @@ Definitions:
 * view_timeout: Amount of time (seconds) before switching views as controlled by mode (Default 20 seconds)
 * title: Text for displaying title of multiuse cards
 * message: Blob text for displaying to informational views
+* message_font_size: Text containing size of font to be used in message for informational views (Default "3vw")
 * image: Text containing image path for display on informational views
 * timer: Array containing timer helpers associated with all Assist devices **Planned**
 * alarm: Array containing alarm helpers associated with all Assist devices **Planned**
