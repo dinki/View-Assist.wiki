@@ -24,7 +24,7 @@ Now you are able to reference this new view in your automation calls to browser 
 ------------
 # Example card views
 
-Clock Card:
+## Clock Card:
 
 ![image](https://github.com/dinki/View-Assist/assets/2521542/504443aa-d6c5-4b3a-82ad-a3e41e620516)
 
@@ -37,7 +37,7 @@ Clock Card:
 * This view has an issue where you cannot edit it using the standard editor as the background image obscures the edit button normally in the left corner.  This can be overcome by clicking the three dots in upper right corner and choosing Raw configuration editor
 
 ------------
-Weather Card:
+## Weather Card:
 ![image](https://github.com/dinki/View-Assist/assets/2521542/c7c7a73c-f76a-418c-aa89-8722edaaee5b)
 
 * View Name: weather
@@ -46,11 +46,23 @@ Weather Card:
 * Change line 5 ```entity: input_boolean.lr_tablet_mic``` to the microphone on this device
 * The Assist listening bar does not extend completely to the right side of the screen.  Can you fix it?
 ------------
-Information Picture Card:
+## Information Card:
+
+![image](https://github.com/dinki/View-Assist/assets/2521542/4bcc5adb-b3e6-4fae-bbee-27e790d893db)
+
+* View Name: info
+* Description: Allows for showing custom title, message, and picture elements
+* Raw Code: https://raw.githubusercontent.com/dinki/View-Assist/main/Dashboard_Views/Info/info.yaml
+* Example automation:
+* Change line 2 ```entity: input_boolean.lr_tablet_mic``` to the microphone on this device
+* Change line 4 ```var_assistsat_entity: sensor.assistsat_viewlr``` to your weather entity
+* Card requires custom device configuration https://github.com/dinki/View-Assist/wiki/Satellite-Custom-Device-Configuration
+------------
+## Information Picture Card:
 ![image](https://github.com/dinki/View-Assist/assets/2521542/176f587e-b648-4acb-bbd8-529b95c37115)
 * View Name: infopic
 * Description: Allows for showing custom title, message, and picture elements
-* Raw Code: 
+* Raw Code: https://raw.githubusercontent.com/dinki/View-Assist/main/Dashboard_Views/InfoPicture/infopic.yaml
 * Example automation:
 * Change line 2 ```entity: input_boolean.lr_tablet_mic``` to the microphone on this device
 * Change line 4 ```var_assistsat_entity: sensor.assistsat_viewlr``` to your weather entity
