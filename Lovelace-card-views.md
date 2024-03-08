@@ -45,4 +45,12 @@ Weather Card:
 * Change line 5 ```entity: input_boolean.lr_tablet_mic``` to the microphone on this device
 * The Assist listening bar does not extend completely to the right side of the screen.  Can you fix it?
 ------------
+Information Picture Card:
+![image](https://github.com/dinki/View-Assist/assets/2521542/176f587e-b648-4acb-bbd8-529b95c37115)
+* View Name: infopic
+* Raw Code: 
+* Change line 2 ```entity: input_boolean.lr_tablet_mic``` to the microphone on this device
+* Change line 4 ```var_assistsat_entity: sensor.assistsat_viewlr``` to your weather entity
+* Card requires custom device
+
 **More information coming. Please be patient as the wiki gets populated**
