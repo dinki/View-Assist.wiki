@@ -79,6 +79,13 @@ action:
               - platform: state
                 entity_id:
                   - media_player.tabletfullkiosk
+                to: playing
+            timeout:
+              seconds: 10
+          - wait_for_trigger:
+              - platform: state
+                entity_id:
+                  - media_player.tabletfullkiosk
                 to: idle
             timeout:
               seconds: 10
@@ -92,13 +99,18 @@ action:
             data:
               cache: false
               entity_id: media_player.tabletfullkiosk
-              message: "{{ states('input_text.assist_display_message') }}"
+              message: "{{ states.sensor.assistsat_viewlr.attributes.message }}"
             enabled: true
-          - wait_template: "{{ states('media_player.tabletfullkiosk') == 'idle'}} "
-            continue_on_timeout: true
+          - service: media_player.play_media
+            data:
+              media_content_id: /local/viewassist/broadcast.mp3
+              media_content_type: MUSIC
+            enabled: true
+            target:
+              entity_id: media_player.living_room_echo_show
           - service: notify.alexa_media_living_room_echo_show
             data:
-              message: "{{ states('input_text.assist_display_message') }}"
+              message: "{{ states.sensor.assistsat_viewlr.attributes.message }}"
 ```
 Here's an example using the [Information Card](https://github.com/dinki/View-Assist/wiki/Lovelace-card-views#information-card).  The sentence triggers on the word 'broadcast' and will store anything said after that into the {name} variable.  Note that the variables for the card title, message, and font size are set using the ```service: python_script.set_state```.  Having these values as variables allows us to reuse this card for multiple purposes.  I use the same card for displaying shopping list and chore information.  
 
