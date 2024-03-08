@@ -33,7 +33,7 @@ action:
 ```
 
 
-Note the service call for browser_mod.navigate . This is the mechanism used to change the view of the target entity by sending the path of the particular view we want to show.  
+Note the ``service: browser_mod.navigate``` call. This is the mechanism used to change the view of the target entity by sending the path of the particular view we want to show.  
 
 ----------------
 
