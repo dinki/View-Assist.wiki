@@ -45,3 +45,4 @@ Weather Card:
 * Change line 5 ```entity: input_boolean.lr_tablet_mic``` to the microphone on this device
 * The Assist listening bar does not extend completely to the right side of the screen.  Can you fix it?
 ------------
+**More information coming. Please be patient as the wiki gets populated**
