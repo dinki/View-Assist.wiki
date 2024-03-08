@@ -9,14 +9,24 @@ template:
       state: ""
       attributes:
         mode: "normal"
-        night_mode: "off"
-        view_lock: "off"
         view_timeout: "20"
         message: ""
-        last_message: ""
         image: ""
         timer: ""
+        alarm: ""
+        cycle_view: ""
 ```
+Definitions:
+* name: Device name (eg AssistSat_ViewLR = Assist Satellite: View Living Room)
+* state: required 
+* mode: Used to control actions based on conditions (current modes "normal", "music", "night", "lock", "cycle".  Default "normal")
+* view_timeout: Amount of time (seconds) before switching views as controlled by mode (Default 20 seconds)
+* message: Blob text for displaying to informational views
+* image: Text containing image path for display on informational views
+* timer: Array containing timer helpers associated with all Assist devices **Planned**
+* alarm: Array containing alarm helpers associated with all Assist devices **Planned**
+* cycle_view: Array containing view names to cycle through using view_timeout when in "cycle" mode **Planned**
+
 
 Unfortunately, I am not smart enough to know how to set these attributes other than using a python script.
 
@@ -33,3 +43,5 @@ Once installed, automations with service calls like this can be used:
 ```
 
 I would love if someone can tell me a better way to do this
+
+**More information coming. Please be patient as the wiki gets populated**
