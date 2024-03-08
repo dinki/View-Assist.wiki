@@ -75,20 +75,6 @@ action:
             target:
               entity_id: media_player.tabletfullkiosk
             enabled: true
-          - wait_for_trigger:
-              - platform: state
-                entity_id:
-                  - media_player.tabletfullkiosk
-                to: playing
-            timeout:
-              seconds: 10
-          - wait_for_trigger:
-              - platform: state
-                entity_id:
-                  - media_player.tabletfullkiosk
-                to: idle
-            timeout:
-              seconds: 10
           - service: browser_mod.navigate
             metadata: {}
             data:
@@ -101,13 +87,6 @@ action:
               entity_id: media_player.tabletfullkiosk
               message: "{{ states.sensor.assistsat_viewlr.attributes.message }}"
             enabled: true
-          - service: media_player.play_media
-            data:
-              media_content_id: /local/viewassist/broadcast.mp3
-              media_content_type: MUSIC
-            enabled: true
-            target:
-              entity_id: media_player.living_room_echo_show
           - service: notify.alexa_media_living_room_echo_show
             data:
               message: "{{ states.sensor.assistsat_viewlr.attributes.message }}"
