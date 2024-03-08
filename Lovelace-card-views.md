@@ -43,5 +43,5 @@ Weather Card:
 * Raw Code: https://raw.githubusercontent.com/dinki/View-Assist/main/Dashboard_Views/Weather/weather.yaml
 * Change line 3 ```var_weather_entity: weather.home``` to your weather entity
 * Change line 5 ```entity: input_boolean.lr_tablet_mic``` to the microphone on this device
-
+* The Assist listening bar does not extend completely to the right side of the screen.  Can you fix it?
 ------------
