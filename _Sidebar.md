@@ -10,7 +10,7 @@
 * [Lovelace card views][views]
 * [Custom Sentences][customsent]
 * [Automations][automations]
-* [Satellite Configuration][satconfig]
+* [Assist Satellite Configuration][satconfig]
 
 
 [home]: https://github.com/dinki/View-Assist/wiki/home
