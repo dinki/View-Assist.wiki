@@ -31,7 +31,7 @@ Clock Card:
 * Raw Code: https://raw.githubusercontent.com/dinki/View-Assist/main/Dashboard_Views/Clock/clock.yaml
 * Change line 3 ```var_weather_entity: weather.home``` to your weather entity
 * Change line 5 ```entity: input_boolean.lr_tablet_mic``` to the microphone on this device
-* Change line 33 ```url("/local/alexaclone/tropical-green-foliage-leaf-dark-background-natural-rain-forest_512343-121.jpg")``` to point to your background image.  My files are stored in HA directory /config/www/alexaclone/  Note that 'local' is used instead of 'www' in the card code.  The background image is not provided as it was found from a random search.  You can probably find this one if you search or use your own.
+* Change line 33 ```url("/local/viewassist/tropical-green-foliage-leaf-dark-background-natural-rain-forest_512343-121.jpg")``` to point to your background image.  My files are stored in HA directory /config/www/viewassist/  Note that 'local' is used instead of 'www' in the card code.  The background image is not provided as it was found from a random search.  You can probably find this one if you search or use your own.
 * The alarm section has been removed to make this card more generic.  This will be added back when it can be made more universal as without the correct device this will break the card.
 * This view has an issue where you cannot edit it using the standard editor as the background image obscures the edit button normally in the left corner.  This can be overcome by clicking the three dots in upper right corner and choosing Raw configuration editor
 
