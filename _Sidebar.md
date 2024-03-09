@@ -7,7 +7,7 @@
   * [Home Assistant ][ha]
     * [StreamAssist Extension installation and configuration][streamassist]
     * [Browser Mod Extension installation and configuration][browsermod]
-    * [Assist Satellite Configuration][satconfig]
+    * [Optional Components][optional]
 * Views and Automations
   * [Lovelace card views][views]
   * [Automations][automations]
@@ -29,3 +29,4 @@
 [automations]: https://github.com/dinki/View-Assist/wiki/Automations
 [satconfig]: https://github.com/dinki/View-Assist/wiki/Satellite-Custom-Device-Configuration
 [control]: https://github.com/dinki/View-Assist/wiki/Control-Automations
+[optional]: https://github.com/dinki/View-Assist/wiki/Optional-Components
