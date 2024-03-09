@@ -49,6 +49,7 @@ Once installed, automations with service calls like this can be used:
 ```
 
 I would love if someone can tell me a better way to do this
+-----
 
 ## Python Script for setting sensor values
 
@@ -56,7 +57,19 @@ I would love if someone can tell me a better way to do this
 [hass_py_set_state](https://github.com/xannor/hass_py_set_state/tree/master#installation) is a Home Assistant Python Script to force set an entity state
 .  This is used to set values stored in the custom configuration device above.  Click the link and follow the installation procedure
 
-## 
+-----
+
+## Wikipedia Search
+
+The Wikipedia search function is accomplished by using [REST API](https://developers.home-assistant.io/docs/api/rest/) .  To add this functionality, edit your configuration.yaml to include:
+
+```
+rest_command:
+  wiki_how:
+    url: "https://en.wikipedia.org/api/rest_v1/page/summary/{{ name }}?redirect=true"
+```
+
+Restart Home Assistant to make this available.  You will also need to then have the [Information Picture Card](https://github.com/dinki/View-Assist/wiki/Lovelace-card-views#information-picture-card) as a view and then you can use THIS custom sentence
 
 
 **More information coming. Please be patient as the wiki gets populated**
