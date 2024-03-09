@@ -20,3 +20,14 @@ You should see device information similar to the screenshot below.  Note the new
 
 <img src="https://github.com/dinki/View-Assist/assets/2521542/9dbaaba8-86f8-4e92-b4ba-5d2a77c6d161" width="60%">
 
+---------
+
+# Configuration
+
+Browser Mod allows for hiding the default Home Assistant side and top menus allowing us to have a full screen experience.  After [setting up your View Assist dashboard](https://github.com/dinki/View-Assist/wiki/Lovelace-card-views#creating-a-new-dashboard-and-views), go back to Browser Mod from the sidebar menu.
+
+
+![image](https://github.com/dinki/View-Assist/assets/2521542/b383e227-161c-497b-b8e8-1dfbc5365504)
+
+
+Scroll down to Frontend Settings (1), and then expand the 'Hide sidebar' pulldown, click '+ Add Browser Setting', select the Fully Kiosk device you are setting up and turn 'Hide Sidebar' switch to on.  Repeat the same process for the 'Hide header' section.
