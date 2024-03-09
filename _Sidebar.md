@@ -8,7 +8,7 @@
     * [StreamAssist Extension installation and configuration][streamassist]
     * [Browser Mod Extension installation and configuration][browsermod]
     * [Optional Components][optional]
-* Views and Automations
+* [Views and Automations][views_automations]
   * [Lovelace card views][views]
   * [Automations][automations]
     * [Custom Sentences][customsent]
@@ -30,3 +30,4 @@
 [satconfig]: https://github.com/dinki/View-Assist/wiki/Satellite-Custom-Device-Configuration
 [control]: https://github.com/dinki/View-Assist/wiki/Control-Automations
 [optional]: https://github.com/dinki/View-Assist/wiki/Optional-Components
+[views_automations]: https://github.com/dinki/View-Assist/wiki/Views-and-Automations
