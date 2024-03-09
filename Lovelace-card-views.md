@@ -1,4 +1,4 @@
-# Creating a new view
+# Creating a new dashboard and views
 
 Each View Assist screen is a view from a Lovelace dashboard.  I spent countless hours working on these cards and could not have what I have now without the help of @d_sellers1 , @fredrik_persson_ , and many others.  I have learned a lot of CSS during the creation of these cards but the code could use a hand if you are capable of lending one.
 
