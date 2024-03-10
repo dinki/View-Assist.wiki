@@ -11,7 +11,9 @@ Microphone input:
 Browser display:
 
 **Fully Kiosk Browser & Lockdown**  https://play.google.com/store/apps/details?id=de.ozerov.fully
+
 or
+
 **Wallpanel**  https://play.google.com/store/apps/details?id=xyz.wallpanel.app
 
 See the links in the sidebar for installation and configuration of these applications
