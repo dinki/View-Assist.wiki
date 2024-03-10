@@ -5,8 +5,13 @@ The method for wake word on Android was discovered by watching the FixtSE video 
 
 The following Android software has been used:
 
+Microphone input:
 **IP Webcam** https://play.google.com/store/apps/details?id=com.pas.webcam
 
+Browser display:
+
 **Fully Kiosk Browser & Lockdown**  https://play.google.com/store/apps/details?id=de.ozerov.fully
+or
+**Wallpanel**  https://play.google.com/store/apps/details?id=xyz.wallpanel.app
 
 See the links in the sidebar for installation and configuration of these applications
