@@ -1,5 +1,7 @@
 **Fully Kiosk Browser & Lockdown** is used for the display and audio output.  The free version of the application will work for some functions but will display a watermark.  This is great for testing but for production you will more than likely want to support the developer by purchasing a license.  Money well spent.  Settings labeled (PLUS) require the license.
 
+*UPDATE* I am testing the Wallpanel app that has similar functionality and appears to be totally free.  I will update with that option and settings soon.
+
 Download and install the app.  Go to settings.
 
 Web Content Settings -> 
