@@ -7,6 +7,7 @@
   * [Home Assistant ][ha]
     * [StreamAssist Extension installation and configuration][streamassist]
     * [Browser Mod Extension installation and configuration][browsermod]
+    * [Wallpanel installation and configuration][wall]
     * [Optional Components][optional]
 * [Views and Automations][views_automations]
   * [Lovelace card views][views]
