@@ -32,3 +32,4 @@
 [control]: https://github.com/dinki/View-Assist/wiki/Control-Automations
 [optional]: https://github.com/dinki/View-Assist/wiki/Optional-Components
 [views_automations]: https://github.com/dinki/View-Assist/wiki/Views-and-Automations
+[wall]: https://github.com/dinki/View-Assist/wiki/Wallpanel-installation-and-configuration
