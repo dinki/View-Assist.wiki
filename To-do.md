@@ -9,4 +9,5 @@ These are items I would like to work on to improve the project
 * Add and remove from shopping list
 * Figure out how to use sentences for both View Assist (video) satellites as well as audio only.  Audio only will give more information orally than the visual devices in their sentence responses
 * Beg and plead to be able to know what device is being used with Assist to know what display to send information to
+* Set reminder
 
