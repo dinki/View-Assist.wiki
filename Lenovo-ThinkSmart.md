@@ -17,7 +17,7 @@ Once you have all the tools installed STOP before flashing the ROM using QFIL.  
 
 Here's the steps for easier access:
 
----
+```
 Unplug power and then hold vol + and - before plugging it in to boot to edl directly or adb reboot edl
 Flash the combined firmware with qfil (Same instructions as flashing debug firmware just use rawprogram0.xml instead of rawprogram_unsparse.xml )
 Unplug power and then hold Vol+ before plugging it in to boot to recovery directly
@@ -29,11 +29,14 @@ Vendor with updated wifi module, edited fstab to remove resource partition mount
 New rawprogram0, patch0, gpt_main0/gpt_backup0 from [@mrhand](https://community.home-assistant.io/u/mrhand) for larger system and userdata partitions
 Userdata_1.img as just userdata.img
 Stock recovery pulled from newer firmware so volume keys work to move/select Bugs (If you find some let me know and I’ll add): No Auto Brightness currently (Needs a treble vendor overlay to turn it on WIP) Recents button doesn’t work (Needs a treble vendor overlay to turn it on WIP) Download: [https://s3.us-east-1.wasabisys.com/filestash-buk/lenovo-thinksmart-view/combined_kingston_a11_gogapps.7z 43](https://s3.us-east-1.wasabisys.com/filestash-buk/lenovo-thinksmart-view/combined_kingston_a11_gogapps.7z) Qfil flashing instructions [CD-18781Y (Lenovo ThinkSmart View) Bootloader, Firmware, Zoom/Teams Conversion, Normal Android | XDA Forums 26](https://xdaforums.com/t/cd-18781y-lenovo-thinksmart-view-bootloader-firmware-zoom-teams-conversion-normal-android.4426029/#:~:text=Flashing%20the%20Lenovo%20firmware) If you don’t want Go gapps you can replace the system.img with a different gsi. Also be aware this can easily be reversed by flashing the debug firmware again. It will repartition your device back to the stock layout.
-----
+```
+
 and the file download link to the A11 ROM:  https://s3.us-east-1.wasabisys.com/filestash-buk/lenovo-thinksmart-view/combined_kingston_a11_gogapps.7z
 
 From this point you should be booted into the tablet.  You'll need to make some settings changes.  
 
+
+* Turn off lock screen
 * Get developer options and then enter developer options and change min-width text to 600 to improve the scaling
 * Install either Wallpanel or Fully Kiosk and IP Webcam as detailed in other section of this wiki
 * Do not set any apps to autostart.  I had issues where the device would fail to boot after making that change causing a bunch of extra work to get back to where I was before.  Use Android app AutoStart Manager and use it to auto launch the applications you will be running
