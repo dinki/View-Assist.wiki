@@ -43,7 +43,7 @@ From this point you should be booted into the tablet.  You'll need to make some 
 * Install Webview DevTools from Play Store.  This will allow for proper display of CSS content
 
 
-
+AND YOU KNOW, as soon as I rebooted this thing it went to that Lenovo screen again.  I was able to get past it by restarting and banging on the back/home button as the Android interface showed and everything is back to working.   This is a really strange bird.  This is not stable so you've been warned AGAIN.
 
 
 
