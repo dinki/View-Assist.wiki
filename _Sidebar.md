@@ -14,6 +14,9 @@
   * [Automations][automations]
     * [Custom Sentences][customsent]
     * [Control Automations][control]
+* Supported Devices
+  * [Lenovo ThinkSmart Experimental][thinksmart]
+
 
 
 
@@ -33,3 +36,4 @@
 [optional]: https://github.com/dinki/View-Assist/wiki/Optional-Components
 [views_automations]: https://github.com/dinki/View-Assist/wiki/Views-and-Automations
 [wall]: https://github.com/dinki/View-Assist/wiki/Wallpanel-installation-and-configuration
+[thinksmart]: https://github.com/dinki/View-Assist/wiki/Wallpanel-installation-and-configuration
