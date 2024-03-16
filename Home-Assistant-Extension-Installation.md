@@ -7,3 +7,7 @@ The following Home Assistant extensions have been used:
 **Browser Mod**  https://github.com/dinki/View-Assist/wiki/Browser-Mod-2-installation-and-configuration
 
 See the links in the sidebar for installation and configuration of these extensions
+
+Optional extensions:
+
+**Chime TTS**  Used for Broadcast card to play chime before TTS  https://github.com/nimroddolev/chime_tts/wiki/Installation
