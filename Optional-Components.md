@@ -8,9 +8,11 @@ In planning for multiple devices, both visual and audio only, I have created a c
 template:
   - sensor:
     - name: AssistSat_ViewLR
-      state: ""
+      state: "idle"
       attributes:
         mode: "normal"
+        mic_device: "sensor.firehd_7_stt"
+        mediaplayer_device: "media_player.tabletfullkiosk"
         view_timeout: "20"
         title: ""
         message: ""
@@ -22,7 +24,9 @@ template:
 ```
 Definitions:
 * name: Device name (eg AssistSat_ViewLR = Assist Satellite: View Living Room)
-* state: required 
+* state: Used to determine if the device is actively actioning a request (values "idle", "assisting") 
+* mic_device:  Used to assign microphone to View Assist device
+* mediaplayer_device: Used to assign the media player used for View Assist audio playback
 * mode: Used to control actions based on conditions (current modes "normal", "music", "night", "lock", "cycle".  Default "normal")
 * view_timeout: Amount of time (seconds) before switching views as controlled by mode (Default 20 seconds)
 * title: Text for displaying title of multiuse cards
