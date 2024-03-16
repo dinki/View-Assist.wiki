@@ -10,4 +10,5 @@ See the links in the sidebar for installation and configuration of these extensi
 
 Optional extensions:
 
-**Chime TTS**  Used for Broadcast card to play chime before TTS  https://github.com/nimroddolev/chime_tts/wiki/Installation
+**Chime TTS** https://github.com/nimroddolev/chime_tts/wiki/Installation
+Used for Broadcast card to play chime before TTS 
