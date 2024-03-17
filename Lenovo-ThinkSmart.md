@@ -45,6 +45,13 @@ From this point you should be booted into the tablet.  You'll need to make some 
 
 AND YOU KNOW, as soon as I rebooted this thing it went to that Lenovo screen again.  I was able to get past it by restarting and banging on the back/home button as the Android interface showed and everything is back to working.   This is a really strange bird.  This is not stable so you've been warned AGAIN.
 
+*UPDATE* User @flab offers a suggestion:
+
+> Turning off auto connect in WiFi settings seems to solve the reboot to Lenovo logo issue. If you or anyone else does find themselves stuck on the Lenovo logo boot screen, you can get around having to do a factory reset by just leaving the device unplugged for a few minutes and then trying again. Leaving it unplugged seems to give more time in the lock screen dance described at then end of your linked wiki.
+
+
+
+
 
 
 
