@@ -13,6 +13,7 @@ template:
         mode: "normal"
         mic_device: "sensor.firehd_7_stt"
         mediaplayer_device: "media_player.tabletfullkiosk"
+        display_device: "sensor.thinksmart_lr_browser_path"
         view_timeout: "20"
         title: ""
         message: ""
@@ -27,6 +28,7 @@ Definitions:
 * state: Used to determine if the device is actively actioning a request (values "idle", "assisting") 
 * mic_device:  Used to assign microphone to View Assist device
 * mediaplayer_device: Used to assign the media player used for View Assist audio playback
+* display_device: Used to determine the correct Browser Mod instance to use for display
 * mode: Used to control actions based on conditions (current modes "normal", "music", "night", "lock", "cycle".  Default "normal")
 * view_timeout: Amount of time (seconds) before switching views as controlled by mode (Default 20 seconds)
 * title: Text for displaying title of multiuse cards
