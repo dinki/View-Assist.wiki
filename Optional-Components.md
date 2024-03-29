@@ -22,7 +22,7 @@ template:
         timer: ""
         alarm: ""
         cycle_view: ""
-        dnd: "false"
+        do_not_disturb: "false"
 ```
 Definitions:
 * name: Device name (eg AssistSat_ViewLR = Assist Satellite: View Living Room)
@@ -38,8 +38,8 @@ Definitions:
 * image: Text containing image path for display on informational views
 * timer: Array containing timer helpers associated with all Assist devices **Planned**
 * alarm: Array containing alarm helpers associated with all Assist devices **Planned**
-* cycle_view: Array containing view names to cycle through using view_timeout when in "cycle" mode **Planned**
-* dnd: Do not disturb mode.  Do not broadcast or play sounds when in DND mode (Default "false") **Planned**
+* cycle_view: List containing view names to cycle through using view_timeout when in "cycle" mode (must be in Python list format eg "[ 'weather', 'frontcamera' ]")
+* dnd: Do not disturb mode.  Do not broadcast or play sounds when in DND mode (Default "false")
 
 
 Unfortunately, I am not smart enough to know how to set these attributes other than using a python script.
