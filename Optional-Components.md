@@ -8,7 +8,7 @@ In planning for multiple devices, both visual and audio only, I have created a c
 template:
   - sensor:
     - name: AssistSat_ViewLR
-      state: "idle"
+      state: ""
       attributes:
         mode: "normal"
         mic_device: "sensor.firehd_7_stt"
@@ -22,11 +22,11 @@ template:
         timer: ""
         alarm: ""
         cycle_view: ""
-        do_not_disturb: "false"
+        do_not_disturb: false
 ```
 Definitions:
 * name: Device name (eg AssistSat_ViewLR = Assist Satellite: View Living Room)
-* state: Used to determine if the device is actively actioning a request (values "idle", "assisting") 
+* state: Required 
 * mic_device:  Used to assign microphone to View Assist device
 * mediaplayer_device: Used to assign the media player used for View Assist audio playback
 * display_device: Used to determine the correct Browser Mod instance to use for display
