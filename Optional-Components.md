@@ -2,7 +2,7 @@ View Assist is a collection of various tools that tie into the Assist voice assi
 
 ## Satellite Custom Device Configuration
 
-In planning for multiple devices, both visual and audio only, I have created a custom device for the Android device.  Each additional device would have a separate configuration.  This allows for setting properties for each device that may have a unique condition for that device (eg night mode for a device in a dark room during the day).  These devices are set up in YAML as a template device in configuration.yaml:
+In planning for multiple devices, both visual and audio only, I have created a custom device for the View Assist devices.  Each additional device would have a separate configuration.  This allows for setting properties for each device that may have a unique condition for that device (eg night mode for a device in a dark room).  These devices are set up in YAML as a template device in configuration.yaml:
 
 ```
 template:
@@ -30,7 +30,7 @@ Definitions:
 * mic_device:  Used to assign microphone to View Assist device
 * mediaplayer_device: Used to assign the media player used for View Assist audio playback
 * display_device: Used to determine the correct Browser Mod instance to use for display
-* mode: Used to control actions based on conditions (current modes "normal", "music", "night", "lock", "cycle".  Default "normal")
+* mode: Used to control actions based on conditions (current modes "normal", "music", "night", "hold", "cycle".  Default "normal")
 * view_timeout: Amount of time (seconds) before switching views as controlled by mode (Default 20 seconds)
 * title: Text for displaying title of multiuse cards
 * message: Blob text for displaying to informational views
@@ -69,7 +69,7 @@ I would love if someone can tell me a better way to do this
 
 ## Wikipedia Search
 
-The Wikipedia search function is accomplished by using [REST API](https://developers.home-assistant.io/docs/api/rest/) .  To add this functionality, edit your configuration.yaml to include:
+The Wikipedia search function is accomplished by using [REST API](https://developers.home-assistant.io/docs/api/rest/) .  Note that this is very basic and contains no error checking.  To add this functionality, edit your configuration.yaml to include:
 
 ```
 rest_command:
