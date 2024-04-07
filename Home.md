@@ -17,3 +17,6 @@ UDPATE:  I've been made aware of a really cool device and I've been working on g
 
 **This Wiki is a work in progress with more information to come.  This notice will be removed when everything is fully documented.  Please excuse the mess until then**
 
+https://www.buymeacoffee.com/dinki
+
+<script type="text/javascript" src="https://cdnjs.buymeacoffee.com/1.0.0/button.prod.min.js" data-name="bmc-button" data-slug="dinki" data-color="#FFDD00" data-emoji=""  data-font="Cookie" data-text="Buy me a coffee" data-outline-color="#000000" data-font-color="#000000" data-coffee-color="#ffffff" ></script>
