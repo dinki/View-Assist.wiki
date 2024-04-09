@@ -32,3 +32,17 @@ Future tasks (less important)
 * Fix info button sizes
 * Fix status to be dyanmic
 * Add/remove from shopping list <-- Write custom sentence for remove
+
+
+--------------
+Automate auto restart:
+
+You can have some check to see if this app is in the foreground and if not, reopen it
+Use "app in foreground" and select the package (app) of interest
+Set it to when changed and if yes than loop back into itself, if no then open the app
+
+
+![image](https://github.com/dinki/View-Assist/assets/2521542/ef0a3f96-d323-4bc4-bc0f-2e3f84ed3e5a)
+You can replace acceleration with any yes/no sensor that doesn't require the screen
+The sensor group has lots of options, given your device supports them
+
