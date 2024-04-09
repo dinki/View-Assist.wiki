@@ -17,8 +17,10 @@ UDPATE:  I've been made aware of a really cool device and I've been working on g
 
 **This Wiki is a work in progress with more information to come.  This notice will be removed when everything is fully documented.  Please excuse the mess until then**
 
-Want to support the project?  Click the link below:
+-----------------
 
-https://www.buymeacoffee.com/dinki
+Want to support this project?  Click the button below.  Thank you!
 
-Thank you!
+<a href="https://www.buymeacoffee.com/dinki" target="_blank"><img src="https://cdn.buymeacoffee.com/buttons/v2/default-yellow.png" alt="Buy Me A Coffee" style="width: 10% !important;width: 217px !important;" width="20%"></a>
+
+ 
