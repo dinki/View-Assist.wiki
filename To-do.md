@@ -43,6 +43,7 @@ Set it to when changed and if yes than loop back into itself, if no then open th
 
 
 ![image](https://github.com/dinki/View-Assist/assets/2521542/ef0a3f96-d323-4bc4-bc0f-2e3f84ed3e5a)
+
 You can replace acceleration with any yes/no sensor that doesn't require the screen
 The sensor group has lots of options, given your device supports them
 
