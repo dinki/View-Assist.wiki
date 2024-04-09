@@ -26,11 +26,11 @@ Future tasks (less important)
 * thermostat
 * test with micrtsp or whatever it is called
 * Better time on card with configurable timeout
-* Will it rain today (forecast)
+* <strike>Will it rain today (forecast)</strike>
 * Calendar card
 * Fix weather forecast set up on my machine due to changes
 * Fix info button sizes
-* Fix status to be dyanmic
+* Fix status to be dynamic
 * Add/remove from shopping list <-- Write custom sentence for remove
 
 
