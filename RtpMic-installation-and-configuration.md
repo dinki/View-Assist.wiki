@@ -1,4 +1,4 @@
-*RTPMic** is used to stream the audio from the Android device to the HA server.  Download and install the app.  Scroll down and start server.  Allow all permissions
+*RtpMic** is used to stream the audio from the Android device to the HA server.  Download and install the app.  Scroll down and start server.  Allow all permissions
 
 Enter the settings page and set:
 
