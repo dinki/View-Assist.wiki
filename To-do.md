@@ -4,6 +4,7 @@ Current commercial voice assistant functions I would like to replicate:
 * <strike> What is {something} returns search with picture</strke>
 * How old/tall/weight, married, etc for {someone}
 * <strike> Broadcast message to all speakers not in DND mode </strike>
+* <strike> Broadcast device/event status to group members not in DND mode </strike>
 * Drop in 2-way chat between satellites
 * <strike> Play music/radio from Spotify/TuneIn</strike>
 * Add/remove items from shopping list (add is working)
