@@ -3,6 +3,7 @@
 * [Installation][install]
   * [Android Software][android]
     * [IP Webcam installation and configuration][ipwebcam]
+    * [RtpMic installation and configuration][rtpmic]
     * [Fully Kiosk installation and configuration][fullykiosk]
     * [Wallpanel installation and configuration][wall]
   * [Home Assistant ][ha]
@@ -37,3 +38,4 @@
 [views_automations]: https://github.com/dinki/View-Assist/wiki/Views-and-Automations
 [wall]: https://github.com/dinki/View-Assist/wiki/Wallpanel-installation-and-configuration
 [thinksmart]: https://github.com/dinki/View-Assist/wiki/Lenovo-ThinkSmart
+[rtpmic]: https://github.com/dinki/View-Assist/wiki/RtpMic-installation-and-configuration
