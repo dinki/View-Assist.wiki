@@ -7,6 +7,10 @@ The following Android software have been tested and found to be working:
 
 **IP Webcam** https://play.google.com/store/apps/details?id=com.pas.webcam
 
+or 
+
+**RtpMic** https://play.google.com/store/apps/details?id=com.rtpmic&hl=en_US&gl=US
+
 ## Browser display:
 
 **Fully Kiosk Browser & Lockdown**  https://play.google.com/store/apps/details?id=de.ozerov.fully
