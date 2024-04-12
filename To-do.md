@@ -1,3 +1,24 @@
+Current commercial voice assistant functions I would like to replicate:
+
+* <strike> Who is {someone} returns search with picture</strke>
+* <strike> What is {something} returns search with picture</strke>
+* How old/tall/weight, married, etc for {someone}
+* <strike> Broadcast message to all speakers not in DND mode </strike>
+* Drop in 2-way chat between satellites
+* <strike> Play music/radio from Spotify/TuneIn</strike>
+* Add/remove items from shopping list (add is working)
+* Get weather forecast for given day
+* <strike> Will it rain today/tomorrow </strike>
+* Set a timer
+* Set an alarm (calendar??)
+* Set a reminder (calendar??)
+* <strike> Show all cameras </strike>
+* Show sports scores for NFL + college
+* <strike>Night clock</strike>
+* What movie/shows is {actor} in?
+
+---------
+
 These are items I would like to work on to improve the project
 
 * <strike>Consolidate 'Show' sentences into fewer automations using templating WIP</strike>
@@ -6,32 +27,24 @@ These are items I would like to work on to improve the project
 * CSS borders when on Teams call to alert others to keep volume low
 * Test other Android software for audio only RTSP  (LANmic, RtpMic)
 * Try on device wake word using Tasker Snowboy(?)
-* <strike>Add and remove from shopping list</strke>
 * Figure out how to use sentences for both View Assist (video) satellites as well as audio only.  Audio only will give more information orally than the visual devices in their sentence responses
 * Beg and plead to be able to know what device is being used with Assist to know what display to send information to
-* Set reminder
-* <strike>Night mode</strike>
-* Try fixing word wrap by using a custom card markup or something
+* Try fixing word wrap by using a custom card markup or something <- This does work but can't figure out which device it's on without JS
+* Screen off on motion or time
 
 Future tasks (less important)
 ------------------------------
 
 * Camera cards get rid of border and consolidate
 * Camera card automations send title
-* timers
-* alarms
 * google short search
-* Add checkbox for shopping
+* Add checkbox for shopping and maybe custom buttons with touch remove
 * Weather card with gallery slide for current conditions and forecast
 * thermostat
-* test with micrtsp or whatever it is called
-* Better time on card with configurable timeout
-* <strike>Will it rain today (forecast)</strike>
+* Better time on card with configurable timeout <- use timers
 * Calendar card
-* Fix weather forecast set up on my machine due to changes
 * Fix info button sizes
 * Fix status to be dynamic
-* Add/remove from shopping list <-- Write custom sentence for remove
 
 
 --------------
