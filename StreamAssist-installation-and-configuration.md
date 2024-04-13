@@ -6,7 +6,7 @@ Project repo:  https://github.com/AlexxIT/StreamAssist
 
 The best way to set up everything for Stream Assist is to follow this excellent guide by fixtSE.  The guide can be mostly followed with the following excpetions:
 * The application he shows should be replaced with Web IPCam as mentioned previously.  
-* The configuration option for 'Stream URL (RTSP/RTMP/HTTP) should be  ```rtsp://192.168.0.152:8080/h264_ulaw.sdp```  if using IP Webcam.  Use ```rtp://192.168.0.152:55555``` for RtpMic.  Be sure to change the example IP to match the IP of your Android device 
+* The configuration option for 'Stream URL (RTSP/RTMP/HTTP) should be  ```rtsp://192.168.0.152:8080/h264_ulaw.sdp```  if using IP Webcam app.  Use ```rtp://192.168.0.152:55555``` if using RtpMic app.  Be sure to change the example IP to match the IP of your Android device 
 * The media player device should be set to the device you'd like the audio to play from.  I am using the media player device exposed from Fully Kiosk (eg media_player.tabletfullkiosk )
 
 **Video instruction from fixtSE**
