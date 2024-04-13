@@ -77,7 +77,7 @@ rest_command:
     url: "https://en.wikipedia.org/api/rest_v1/page/summary/{{ name }}?redirect=true"
 ```
 
-Restart Home Assistant to make this available.  You will also need to then have the [Information Picture Card](https://github.com/dinki/View-Assist/wiki/Lovelace-card-views#information-picture-card) as a view and then you can use THIS custom sentence
+Restart Home Assistant to make this available.  You will also need to then have the [Information Picture Card](https://github.com/dinki/View-Assist/wiki/Lovelace-card-views#information-picture-card) as a view and then you can use [THIS](https://github.com/dinki/View-Assist/wiki/Custom-Sentences#wikipedia-search) custom sentence
 
 
 **More information coming. Please be patient as the wiki gets populated**
