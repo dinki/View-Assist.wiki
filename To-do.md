@@ -11,8 +11,8 @@ Current commercial voice assistant functions I would like to replicate:
 * Get weather forecast for given day
 * <strike> Will it rain today/tomorrow </strike>
 * Set a timer
-* Set an alarm (calendar??)
-* Set a reminder (calendar??)
+* <strike>Set an alarm (calendar??)</strike>
+* <strike>Set a reminder (calendar??)</strike>
 * <strike> Show all cameras </strike>
 * Show sports scores for NFL + college
 * <strike>Night clock</strike>
@@ -34,6 +34,7 @@ These are items I would like to work on to improve the project
 * Beg and plead to be able to know what device is being used with Assist to know what display to send information to
 * Try fixing word wrap by using a custom card markup or something <- This does work but can't figure out which device it's on without JS
 * Screen off on motion or time
+* Clean up button templates as separate files
 
 Future tasks (less important)
 ------------------------------
