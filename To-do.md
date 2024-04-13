@@ -17,6 +17,7 @@ Current commercial voice assistant functions I would like to replicate:
 * Show sports scores for NFL + college
 * <strike>Night clock</strike>
 * What movie/shows is {actor} in?
+* Drop in to a satellite device and have a conversation.  This may need a custom send message to device and reply message from the device
 
 ---------
 
