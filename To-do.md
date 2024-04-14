@@ -19,6 +19,7 @@ Current commercial voice assistant functions I would like to replicate:
 * What movie/shows is {actor} in?
 * Drop in to a satellite device and have a conversation.  This may need a custom send message to device and reply message from the device
 * Repeat last response
+* Thermostat controls for setting temperature and rasie/lower temperature one degree
 
 ---------
 
@@ -44,8 +45,7 @@ Future tasks (less important)
 * google short search
 * Add checkbox for shopping and maybe custom buttons with touch remove
 * Weather card with gallery slide for current conditions and forecast
-* thermostat
-* Better time on card with configurable timeout <- use timers
+<strike>* Better time on card with configurable timeout <- use timers</strike>
 * Calendar card
 * Fix info button sizes
 * Fix status to be dynamic
