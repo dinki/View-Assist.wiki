@@ -11,10 +11,10 @@ Current commercial voice assistant functions I would like to replicate:
 * Get weather forecast for given day
 * <strike> Will it rain today/tomorrow </strike>
 * Set a timer
-* <strike>Set an alarm (calendar??)</strike>
-* <strike>Set a reminder (calendar??)</strike>
+* Set an alarm (calendar??)  -- Working. Need sentence to turn off/snooze.  Need add snooze/turn off for clock card
+* Set a reminder (calendar??)  -- Use alarm calendar technique.  Need to store these.  Maybe a to-do list and remove after?  Icon for reminder?  How does this work with Alexa?
 * <strike> Show all cameras </strike>
-* Show sports scores for NFL + college
+* Show sports scores for NFL + college -- Team Tracker extension looks nice but limited to only tracked teams.  Look at ESPN API
 * <strike>Night clock</strike>
 * What movie/shows is {actor} in?
 * Drop in to a satellite device and have a conversation.  This may need a custom send message to device and reply message from the device
