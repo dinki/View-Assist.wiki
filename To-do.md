@@ -52,6 +52,16 @@ Future tasks (less important)
 
 
 --------------
+Automations to write:
+
+* Temperature/high temperature ("Right now it's XX degrees.  Today expect a high of XX")
+* Low temperature ("Today you can expect a low of XX degrees")
+* Raise/lower thermostat one degree
+* Set cooling/heating to XX
+* Time ("The time is XX o'clock")
+
+
+
 Automate auto restart:
 
 You can have some check to see if this app is in the foreground and if not, reopen it
