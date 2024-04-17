@@ -7,7 +7,7 @@ Current commercial voice assistant functions I would like to replicate:
 * <strike> Broadcast device/event status to group members not in DND mode </strike>
 * Drop in 2-way chat between satellites
 * <strike> Play music/radio from Spotify/TuneIn</strike>
-* Add/remove items from shopping list (add is working)
+* Add/remove items from shopping list (add is working).  Need to add check if item exists.  Remove is case sensitive.  Workaround
 * Get weather forecast for given day
 * <strike> Will it rain today/tomorrow </strike>
 * Set a timer
