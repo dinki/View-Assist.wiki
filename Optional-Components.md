@@ -10,6 +10,7 @@ template:
     - name: AssistSat_ViewLR
       state: ""
       attributes:
+        type: view_audio
         mode: "normal"
         mic_device: "sensor.firehd_7_stt"
         mediaplayer_device: "media_player.tabletfullkiosk"
@@ -27,6 +28,7 @@ template:
 Definitions:
 * name: Device name (eg AssistSat_ViewLR = Assist Satellite: View Living Room)
 * state: Required 
+* type:  Used to determine a/v capabilities ("view_audio", "view_only", "audio_only". Default "view_audio")
 * mic_device:  Used to assign microphone to View Assist device
 * mediaplayer_device: Used to assign the media player used for View Assist audio playback
 * display_device: Used to determine the correct Browser Mod instance to use for display
