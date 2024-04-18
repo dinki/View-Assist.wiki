@@ -18,6 +18,25 @@ UDPATE:  I've been made aware of a really cool device and I've been working on g
 **This Wiki is a work in progress with more information to come.  This notice will be removed when everything is fully documented.  Please excuse the mess until then**
 
 -----------------
+# Updates
+
+##  April 18 2024
+Decided that it may be wise to include some status updates as if you look at the file upload dates it appears that the project is not active.  Nothing could be farther from the truth.  As it stands now, some major enhancements have been implemented.  Some of these include:
+
+    * Ability to control displays individually
+    * Modes have been enabled as well as do not disturb
+    * Ability to include voice only satellites both with onboard wake word (eg ESP32) and with HA handling the wake words (eg anything using Stream Assist)
+    * Additional custom sentences for media playback, volume control, weather forecast, shopping list, setting alarms and reminders, and others
+
+The delay in posting is due to the need to tighten things up and reduce the amount of effort required for users to implement and to better handle errors.  I have made a lot of progress on this front and hope that I will be able to release the enhanced version soon
+
+
+
+
+
+
+-----------------
+
 
 Want to support this project?  Click the button below.  Thank you!
 
