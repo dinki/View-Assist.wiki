@@ -15,6 +15,12 @@ Download the tools that he provides but DON'T use the ROM he provides in this pa
 
 Once you have all the tools installed STOP before flashing the ROM using QFIL.  Watch the video for that part so you are familiar with how to use it but instead use the files and the procedure set out from this forum post:  https://community.home-assistant.io/t/is-this-the-perfect-standalone-tablet-for-ha/658422/445
 
+
+Here's a video I created showing how to set up the software needed.  Another video will be created with the actual flashing of the device:
+
+https://youtu.be/MMvEpfNmyUk
+
+
 Here's the steps for easier access:
 
 ```
