@@ -29,7 +29,7 @@ This video shows the actual flashing process:
 
 <a href="https://www.youtube.com/watch?v=-tiXUjK-hC4"><img src="https://img.youtube.com/vi/-tiXUjK-hC4/mqdefault.jpg" width="60%"></a>
 
-https://www.youtube.com/tiXUjK-hC4
+https://www.youtube.com/watch?v=-tiXUjK-hC4
 
 From this point you should be booted into the tablet.  
 
