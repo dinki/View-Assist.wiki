@@ -45,6 +45,9 @@ AND YOU KNOW, as soon as I rebooted this thing it went to that Lenovo screen aga
 
 Additionally, I've found that after leaving the device unplugged you can quickly turn off the wifi and it will not crash to Lenovo.  That may not be necessary either.  Perhaps just unplugging for a few minutes is enough.
 
+Multiple devices?  You may need to change the MAC address on additional to avoid wifi issues
+https://community.home-assistant.io/t/is-this-the-perfect-standalone-tablet-for-ha/658422/581
+
 Watch this page for updates.  The device has been really stable short of these boot oddities
 
 
