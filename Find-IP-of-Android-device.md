@@ -1,6 +1,3 @@
-# Find the IP of Android device
-
-
 
 ![step1](https://github.com/dinki/View-Assist/assets/2521542/1be2ba52-2cab-4eb8-b707-d0ed0a238fdd)
 
