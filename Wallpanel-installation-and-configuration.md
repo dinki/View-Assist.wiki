@@ -4,6 +4,7 @@ Wallpanel is used for full screen display and is comparable to Fully Kiosk. The 
 <a href="https://www.youtube.com/watch?v=pFrCahUR2ZE"><img src="https://img.youtube.com/vi/pFrCahUR2ZE/mqdefault.jpg" width="60%"></a>
 
 Detailed install video:
+
 https://www.youtube.com/watch?v=pFrCahUR2ZE
 
 Download and install the app. 
