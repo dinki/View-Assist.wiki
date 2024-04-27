@@ -12,6 +12,7 @@ Enter the settings page and set:
 
 * Start at boot
 
+You may want to increase gain if your mic detect is low on the meter.  I have set mine to 9 dB for the ThinkSmart device I am using
 
 
 Allow any permissions Android system may prompt for
