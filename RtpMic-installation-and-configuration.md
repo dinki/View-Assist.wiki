@@ -1,6 +1,13 @@
 **RtpMic** is used to stream the audio from the Android device to the HA server.  Download and install the app.  Scroll down and start server.  Allow all permissions
 
+<a href="https://www.youtube.com/watch?v=SkyErx7TE30"><img src="https://img.youtube.com/vi/SkyErx7TE30/mqdefault.jpg" width="60%"></a>
+
+Detailed install video:
+https://youtu.be/SkyErx7TE30
+
 Enter the settings page and set:
+
+* You may want to increase gain if your mic detect is low on the meter.  I have set mine to 9 dB for the ThinkSmart device I am using
 
 * audio codec to G.711a
 
@@ -12,7 +19,7 @@ Enter the settings page and set:
 
 * Start at boot
 
-You may want to increase gain if your mic detect is low on the meter.  I have set mine to 9 dB for the ThinkSmart device I am using
+
 
 
 Allow any permissions Android system may prompt for
