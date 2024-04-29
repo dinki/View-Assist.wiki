@@ -5,18 +5,25 @@ This set up is not for the faint at heart.  You have been warned.  I can give mo
 Special thanks to @mattmon and @endlessvoid on their work on this project and their help and listening ear while I got through this.
 
 Find the original thread here with tons of useful information:
+
 https://community.home-assistant.io/t/is-this-the-perfect-standalone-tablet-for-ha/658422
 
 Start by watching this video.  I'm setting the link at the install procedure:
+
 https://www.youtube.com/watch?v=V7CMizEOT-0&t=533s
 
 Download the tools that he provides but DON'T use the ROM he provides in this package:
+
 [https://bit.ly/49G9dVF](https://www.youtube.com/redirect?event=video_description&redir_token=QUFFLUhqbERoYXREeS1hM1Z2T0hmdUcwYkVzenc3Ym1lQXxBQ3Jtc0ttUWtfSmh4U0gzSW5ScVRnTmdFdnJydXpDWUpqbzBqbXE3OHBCWjVGZGw0OU13YlMzVzE2bUhuY1BPRTlUX291UVNWYzNnc0h5M1B2cjRrSkJQdDJyY2RZU08yTDR3SDRMT1ZKUDc3d212QUNKUDA3Zw&q=https%3A%2F%2Fbit.ly%2F49G9dVF&v=V7CMizEOT-0)
 
-Once you have all the tools installed STOP before flashing the ROM using QFIL.  Watch the video for that part so you are familiar with how to use it but instead use the files and the procedure set out from this forum post:  https://community.home-assistant.io/t/is-this-the-perfect-standalone-tablet-for-ha/658422/445
+Once you have all the tools installed STOP before flashing the ROM using QFIL.  Watch the video for that part so you are familiar with how to use it but instead use the files and the procedure set out from this forum post:  
+
+https://community.home-assistant.io/t/is-this-the-perfect-standalone-tablet-for-ha/658422/445
 
 
-The file download link to the A11 ROM:  https://s3.us-east-1.wasabisys.com/filestash-buk/lenovo-thinksmart-view/combined_kingston_a11_gogapps.7z
+The file download link to the A11 ROM:  
+
+https://s3.us-east-1.wasabisys.com/filestash-buk/lenovo-thinksmart-view/combined_kingston_a11_gogapps.7z
 
 ------------------
 Here's a video I created showing how to set up the software needed to use with View Assist.  
@@ -46,6 +53,7 @@ AND YOU KNOW, as soon as I rebooted this thing it went to that Lenovo screen aga
 Additionally, I've found that after leaving the device unplugged you can quickly turn off the wifi and it will not crash to Lenovo.  That may not be necessary either.  Perhaps just unplugging for a few minutes is enough.
 
 Multiple devices?  You may need to change the MAC address on additional to avoid wifi issues
+
 https://community.home-assistant.io/t/is-this-the-perfect-standalone-tablet-for-ha/658422/581
 
 Watch this page for updates.  The device has been really stable short of these boot oddities
