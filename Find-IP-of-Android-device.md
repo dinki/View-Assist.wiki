@@ -14,3 +14,5 @@ Expand the advanced options
 ![step4](https://github.com/dinki/View-Assist/assets/2521542/1db7520d-7b7e-4c60-8f45-dc248c7aba97)
 
 Scroll down to find the IP address
+
+Note you may want to turn off 'Auto Connect' to perhaps lessen WIFI boot issues
