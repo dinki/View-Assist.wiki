@@ -3,12 +3,17 @@ Browser Mod 2 integration is used to hide the top and side bars for a full scree
 
 # Installation
 
+<a href="https://www.youtube.com/watch?v=7UOfP5JjxFY"><img src="https://img.youtube.com/vi/7UOfP5JjxFY/mqdefault.jpg" width="60%"></a>
+
+Detailed install video:
+https://www.youtube.com/watch?v=7UOfP5JjxFY
+
+
+
+
 Please follow the steps for installation here:
 https://github.com/thomasloven/hass-browser_mod#installation-instructions
 
-If you have HACS already installed you can click this button:
-
- [![Open your Home Assistant instance and start setting up a new integration.](https://my.home-assistant.io/badges/config_flow_start.svg)](https://my.home-assistant.io/redirect/config_flow_start/?domain=browser_mod)
 
 -----
 
