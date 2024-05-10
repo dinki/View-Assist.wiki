@@ -27,85 +27,85 @@ https://www.youtube.com/watch?v=-tiXUjK-hC4
 # Step by Step (by @mngarchow) to Flash firmware and setup for Windows
 
 ## Download Files
-	1. Download the prerequisite programs to do the flashing: https://bit.ly/3HOIr1g or https://mega.nz/file/EBQ3VSxK#X4DJmfPoFFEAxe8DxIqAIKQershp0Z_dVq-ZXFQ3Vyg
-	2. Use this ROM instead of the one mentioned in the first video: https://s3.us-east-1.wasabisys.com/filestash-buk/lenovo-thinksmart-view/combined_kingston_a11_gogapps.7z
-	3. (optional) Install 7Zip as needed so you can open the other downloaded files. (https://www.7-zip.org/download.html)
+1. Download the prerequisite programs to do the flashing: https://bit.ly/3HOIr1g or https://mega.nz/file/EBQ3VSxK#X4DJmfPoFFEAxe8DxIqAIKQershp0Z_dVq-ZXFQ3Vyg
+2. Use this ROM instead of the one mentioned in the first video: https://s3.us-east-1.wasabisys.com/filestash-buk/lenovo-thinksmart-view/combined_kingston_a11_gogapps.7z
+3. (optional) Install 7Zip as needed so you can open the other downloaded files. (https://www.7-zip.org/download.html)
 
 ## Extract files and install Prerequisites
-	1. (optional) Create a directory on your desktop called ThinkSmartView
-	2. Extract the downloaded ThinkSmartView.zip to the ThinkSmartView folder
-	4. Extract the contents of the file combined_kingston_a11_gogapps.7z to a new folder in the ThinkSmartView folder called combined_kingston_a11_gogapps
-	5. Install the Qualcomm Drivers
-		1. Double click the file QDLoader HS-USB Driver_64bit_Setup.exe
-		2. Yes to the User Account Control prompt
-		3. Leave everything as default, click Next (how many times?)
-		4. Choose WWAN-DHCP is not used to get IPAddress
-		5. Next
-		6. Accept license, Next
-		7. Install
-		8. Finish
-		9. Restart PC when prompted at the end.
-	6. Install QPST 
-		1. Open the QPST 2.7.496 folder
-		2. Double click the file QPST.2.7.496.1.exe
-		3. Yes to the User Account Control prompt
-		4. If prompted, install the VC++ 2013 Redistributable by clicking Install
-		5. When prompted, click Next 
-		6. Click I accept, then Next
-		7. Click Next two more times. Then click Install
-		8. Click Finish when done.
-	7. Install ABD & Fastboot ++
-		1. Double click the file ADB-and-Fastboot++\_v1.0.8.exe
-		2. Yes to the User Account Control prompt
-		3. Click I accept, then Next
-		4. Click Next again.
-		5. Leave the checkboxes for desktop shortcuts and Add to System Path options, then click Next.
-		6. Click Install.
-		7. Uncheck Open the Toolkit and Launch ADB & Fastboot++ options, click Finish.
+1. (optional) Create a directory on your desktop called ThinkSmartView
+2. Extract the downloaded ThinkSmartView.zip to the ThinkSmartView folder
+3. Extract the contents of the file combined_kingston_a11_gogapps.7z to a new folder in the ThinkSmartView folder called combined_kingston_a11_gogapps
+4. Install the Qualcomm Drivers
+	1. Double click the file QDLoader HS-USB Driver_64bit_Setup.exe
+	2. Yes to the User Account Control prompt
+	3. Leave everything as default, click Next a few times
+	4. Choose WWAN-DHCP is not used to get IPAddress
+	5. Next
+	6. Accept license, Next
+	7. Install
+	8. Finish
+	9. Restart PC when prompted at the end.
+5. Install QPST 
+	1. Open the QPST 2.7.496 folder
+	2. Double click the file QPST.2.7.496.1.exe
+	3. Yes to the User Account Control prompt
+	4. If prompted, install the VC++ 2013 Redistributable by clicking Install
+	5. When prompted, click Next 
+	6. Click I accept, then Next
+	7. Click Next two more times. Then click Install
+	8. Click Finish when done.
+6. Install ABD & Fastboot ++
+	1. Double click the file ADB-and-Fastboot++\_v1.0.8.exe
+	2. Yes to the User Account Control prompt
+	3. Click I accept, then Next
+	4. Click Next again.
+	5. Leave the checkboxes for desktop shortcuts and Add to System Path options, then click Next.
+	6. Click Install.
+	7. Uncheck Open the Toolkit and Launch ADB & Fastboot++ options, click Finish.
 
 ## Flash ROM to device (make sure to use a usb 2.0 port, black not blue, and must use a usb 2.0 hub/bus in windows device manager too)
-	        0. Open the QFIL tool (click Start then search for QFIL)
-		1. Under Select Build Type, pick Flat Build 
-		2. Under Select Programmer, browse to the ThinkSmartView\combined_kingston_a11_gogapps folder and select: prog_emmc_firehose_8953_ddr.mbn
-		3. Under Select Flat Build, click the Load XML button.
-		4. Navigate to the file rawprogram0.xml and click Open
-		5. Another file prompt window will open, select patch0.xml and click Open
-		6. Unplug the device power cable, plug the usb-c into the computer and the device. (This can be difficult to do for one person, get help as needed)
-		7. Hold down both volume buttons while simultaneously plugging in the power. You will hear windows make a sound to indicate it is connected. Let go of volume buttons when you hear the sound.
-		8. In QFIL, click on Select Port.
-		9. Select the Qualcomm device and click OK. (COM port number will be different for everyone)
-		10. Click the Download button and wait while the flasher downloads to the device. It will indicate successful when completed.
-		11. Unplug the ThinkSmartView, wait a moment, then plug it back in while holding only the volume up button. 
-		12. In the android recovery menu, press the volume up button until you get to Wipe Data/Factory Reset.
-		13. Press the volume down button to select Wipe Data/Factory Reset. When prompted "Are you sure?" press volume up to highlight Yes then volume down to select Yes. This will format the data and cache partitions.
-		14. When done, it will automatically highlight "Reboot System Now". Press volume down to select and reboot the device. 
-		15. The device will boot up with the new ROM installed. A Disney ducks image will display while the device boots. 
-		16. The device setup screen will display once boot is completed. Unplug the usb cord. 
+0. Open the QFIL tool (click Start then search for QFIL)
+1. Under Select Build Type, pick Flat Build 
+2. Under Select Programmer, browse to the ThinkSmartView\combined_kingston_a11_gogapps folder and select: prog_emmc_firehose_8953_ddr.mbn
+3. Under Select Flat Build, click the Load XML button.
+4. Navigate to the file rawprogram0.xml and click Open
+5. Another file prompt window will open, select patch0.xml and click Open
+6. Unplug the device power cable, plug the usb-c into the computer and the device. (This can be difficult to do for one person, get help as needed)
+7. Hold down both volume buttons while simultaneously plugging in the power. You will hear windows make a sound to indicate it is connected. Let go of volume buttons when you hear the sound.
+8. In QFIL, click on Select Port.
+9. Select the Qualcomm device and click OK. (COM port number will be different for everyone)
+10. Click the Download button and wait while the flasher downloads to the device. It will indicate successful when completed.
+11. Unplug the ThinkSmartView, wait a moment, then plug it back in while holding only the volume up button. 
+12. In the android recovery menu, press the volume up button until you get to Wipe Data/Factory Reset.
+13. Press the volume down button to select Wipe Data/Factory Reset. When prompted "Are you sure?" press volume up to highlight Yes then volume down to select Yes. This will format the data and cache partitions.
+14. When done, it will automatically highlight "Reboot System Now". Press volume down to select and reboot the device. 
+15. The device will boot up with the new ROM installed. A Disney ducks image will display while the device boots. 
+16. The device setup screen will display once boot is completed. Unplug the usb cord. 
 
 ## Configure
-                1. Starting on the device setup screen, tap START.
-                2. Skip
-                3. Set up wifi
-                4. Copy Apps and Data, choose Don't Copy.
-                5. Sign in with your google account and password.
-                6. On the protect your phone screen, choose Not Now and confirm by choosing Skip Anyway.
-                7. Choose No Thanks to Google Assistant
-                8. Choose No Thanks
-                9. Now on the device home screen.
-                10. Go to Settings (swipe up) > About Phone > tap on build number at least 7 times to open Developer Mode.
-                11. Tap Back > System > Advanced > Developer Options > Smallest Width
-                12. Set Smallest Width to 600
-                13. Back to settings
-                14. Settings > Security > Screen Lock > None 
-                15. Settings > Display > Screen timeout > 30 minutes
-                16. Done with this section, go back to the home screen.
+1. Starting on the device setup screen, tap START.
+2. Skip
+3. Set up wifi
+4. Copy Apps and Data, choose Don't Copy.
+5. Sign in with your google account and password.
+6. On the protect your phone screen, choose Not Now and confirm by choosing Skip Anyway.
+7. Choose No Thanks to Google Assistant
+8. Choose No Thanks
+9. Now on the device home screen.
+10. Go to Settings (swipe up) > About Phone > tap on build number at least 7 times to open Developer Mode.
+11. Tap Back > System > Advanced > Developer Options > Smallest Width
+12. Set Smallest Width to 600
+13. Back to settings
+14. Settings > Security > Screen Lock > None 
+15. Settings > Display > Screen timeout > 30 minutes
+16. Done with this section, go back to the home screen.
 
 ## Install Apps
-                1. Open the Play Store
-                2. Search for WebView System Android
-                3. Pick Android System WebView beta and Install
-                4. Open the App, Change Provider, choose the 2nd option to allow it to use the new Webview installed instead of the stock application.
-                5. Press the home button to go back to home.
+1. Open the Play Store
+2. Search for WebView System Android
+3. Pick Android System WebView beta and Install
+4. Open the App, Change Provider, choose the 2nd option to allow it to use the new Webview installed instead of the stock application.
+5. Press the home button to go back to home.
 ------------------
 
 
