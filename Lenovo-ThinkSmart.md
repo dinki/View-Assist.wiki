@@ -12,20 +12,6 @@ Start by watching this video.  I'm setting the link at the install procedure:
 
 https://www.youtube.com/watch?v=V7CMizEOT-0&t=533s
 
-Download the tools that he provides but DON'T use the ROM he provides in this package:
-
-[https://bit.ly/49G9dVF](https://www.youtube.com/redirect?event=video_description&redir_token=QUFFLUhqbERoYXREeS1hM1Z2T0hmdUcwYkVzenc3Ym1lQXxBQ3Jtc0ttUWtfSmh4U0gzSW5ScVRnTmdFdnJydXpDWUpqbzBqbXE3OHBCWjVGZGw0OU13YlMzVzE2bUhuY1BPRTlUX291UVNWYzNnc0h5M1B2cjRrSkJQdDJyY2RZU08yTDR3SDRMT1ZKUDc3d212QUNKUDA3Zw&q=https%3A%2F%2Fbit.ly%2F49G9dVF&v=V7CMizEOT-0)
-
-Once you have all the tools installed STOP before flashing the ROM using QFIL.  Watch the video for that part so you are familiar with how to use it but instead use the files and the procedure set out from this forum post:  
-
-https://community.home-assistant.io/t/is-this-the-perfect-standalone-tablet-for-ha/658422/445
-
-
-The file download link to the A11 ROM:  
-
-https://s3.us-east-1.wasabisys.com/filestash-buk/lenovo-thinksmart-view/combined_kingston_a11_gogapps.7z
-
-------------------
 Here's a video I created showing how to set up the software needed to use with View Assist.  
 
 <a href="https://www.youtube.com/watch?v=MMvEpfNmyUk"><img src="https://img.youtube.com/vi/MMvEpfNmyUk/mqdefault.jpg" width="60%"></a>
@@ -38,13 +24,94 @@ This video shows the actual flashing process:
 
 https://www.youtube.com/watch?v=-tiXUjK-hC4
 
+# Step by Step (by @mngarchow) to Flash firmware and setup for Windows
+
+## Download Files
+	1. Download the prerequisite programs to do the flashing: https://bit.ly/3HOIr1g or https://mega.nz/file/EBQ3VSxK#X4DJmfPoFFEAxe8DxIqAIKQershp0Z_dVq-ZXFQ3Vyg
+	2. Use this ROM instead of the one mentioned in the first video: https://s3.us-east-1.wasabisys.com/filestash-buk/lenovo-thinksmart-view/combined_kingston_a11_gogapps.7z
+	3. (optional) Install 7Zip as needed so you can open the other downloaded files. (https://www.7-zip.org/download.html)
+
+## Extract files and install Prerequisites
+	1. (optional) Create a directory on your desktop called ThinkSmartView
+	2. Extract the downloaded ThinkSmartView.zip to the ThinkSmartView folder
+	4. Extract the contents of the file combined_kingston_a11_gogapps.7z to a new folder in the ThinkSmartView folder called combined_kingston_a11_gogapps
+	5. Install the Qualcomm Drivers
+		1. Double click the file QDLoader HS-USB Driver_64bit_Setup.exe
+		2. Yes to the User Account Control prompt
+		3. Leave everything as default, click Next (how many times?)
+		4. Choose WWAN-DHCP is not used to get IPAddress
+		5. Next
+		6. Accept license, Next
+		7. Install
+		8. Finish
+		9. Restart PC when prompted at the end.
+	6. Install QPST 
+		1. Open the QPST 2.7.496 folder
+		2. Double click the file QPST.2.7.496.1.exe
+		3. Yes to the User Account Control prompt
+		4. If prompted, install the VC++ 2013 Redistributable by clicking Install
+		5. When prompted, click Next 
+		6. Click I accept, then Next
+		7. Click Next two more times. Then click Install
+		8. Click Finish when done.
+	7. Install ABD & Fastboot ++
+		1. Double click the file ADB-and-Fastboot++\_v1.0.8.exe
+		2. Yes to the User Account Control prompt
+		3. Click I accept, then Next
+		4. Click Next again.
+		5. Leave the checkboxes for desktop shortcuts and Add to System Path options, then click Next.
+		6. Click Install.
+		7. Uncheck Open the Toolkit and Launch ADB & Fastboot++ options, click Finish.
+
+## Flash ROM to device (make sure to use a usb 2.0 port, black not blue, and must use a usb 2.0 hub/bus in windows device manager too)
+	        0. Open the QFIL tool (click Start then search for QFIL)
+		1. Under Select Build Type, pick Flat Build 
+		2. Under Select Programmer, browse to the ThinkSmartView\combined_kingston_a11_gogapps folder and select: prog_emmc_firehose_8953_ddr.mbn
+		3. Under Select Flat Build, click the Load XML button.
+		4. Navigate to the file rawprogram0.xml and click Open
+		5. Another file prompt window will open, select patch0.xml and click Open
+		6. Unplug the device power cable, plug the usb-c into the computer and the device. (This can be difficult to do for one person, get help as needed)
+		7. Hold down both volume buttons while simultaneously plugging in the power. You will hear windows make a sound to indicate it is connected. Let go of volume buttons when you hear the sound.
+		8. In QFIL, click on Select Port.
+		9. Select the Qualcomm device and click OK. (COM port number will be different for everyone)
+		10. Click the Download button and wait while the flasher downloads to the device. It will indicate successful when completed.
+		11. Unplug the ThinkSmartView, wait a moment, then plug it back in while holding only the volume up button. 
+		12. In the android recovery menu, press the volume up button until you get to Wipe Data/Factory Reset.
+		13. Press the volume down button to select Wipe Data/Factory Reset. When prompted "Are you sure?" press volume up to highlight Yes then volume down to select Yes. This will format the data and cache partitions.
+		14. When done, it will automatically highlight "Reboot System Now". Press volume down to select and reboot the device. 
+		15. The device will boot up with the new ROM installed. A Disney ducks image will display while the device boots. 
+		16. The device setup screen will display once boot is completed. Unplug the usb cord. 
+
+## Configure
+                1. Starting on the device setup screen, tap START.
+                2. Skip
+                3. Set up wifi
+                4. Copy Apps and Data, choose Don't Copy.
+                5. Sign in with your google account and password.
+                6. On the protect your phone screen, choose Not Now and confirm by choosing Skip Anyway.
+                7. Choose No Thanks to Google Assistant
+                8. Choose No Thanks
+                9. Now on the device home screen.
+                10. Go to Settings (swipe up) > About Phone > tap on build number at least 7 times to open Developer Mode.
+                11. Tap Back > System > Advanced > Developer Options > Smallest Width
+                12. Set Smallest Width to 600
+                13. Back to settings
+                14. Settings > Security > Screen Lock > None 
+                15. Settings > Display > Screen timeout > 30 minutes
+                16. Done with this section, go back to the home screen.
+
+## Install Apps
+                1. Open the Play Store
+                2. Search for WebView System Android
+                3. Pick Android System WebView beta and Install
+                4. Open the App, Change Provider, choose the 2nd option to allow it to use the new Webview installed instead of the stock application.
+                5. Press the home button to go back to home.
+------------------
+
+
 From this point you should be booted into the tablet.  
 
-* Do not set any apps to autostart.  I had issues where the device would fail to boot after making that change causing a bunch of extra work to get back to where I was before.  Use Android app AutoStart Manager and use it to auto launch the applications you will be running
-* Install Webview DevTools from Play Store.  This will allow for proper display of CSS content
-
-
-AND YOU KNOW, as soon as I rebooted this thing it went to that Lenovo screen again.  I was able to get past it by restarting and banging on the back/home button as the Android interface showed and everything is back to working.   This is a really strange bird.  
+* Do not set any apps to autostart.  I had issues where the device would fail to boot after making that change causing a bunch of extra work to get back to where I was before.  Use Android app AutoStart Manager and use it to auto launch the applications you will be running. UPDATE: This advice may not be applicable.  I am still trying to sort why the device fails to boot and I think it is tied to wifi.  
 
 *UPDATE* User @flab offers a suggestion:
 
