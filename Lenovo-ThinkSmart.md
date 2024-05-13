@@ -117,6 +117,8 @@ From this point you should be booted into the tablet.
 
 > Turning off auto connect in WiFi settings seems to solve the reboot to Lenovo logo issue. If you or anyone else does find themselves stuck on the Lenovo logo boot screen, you can get around having to do a factory reset by just leaving the device unplugged for a few minutes and then trying again. Leaving it unplugged seems to give more time in the lock screen dance described at then end of your linked wiki.
 
+This page may be helpful in finding the right place to turn off auto connect:  https://github.com/dinki/View-Assist/wiki/Find-IP-of-Android-device#note-you-may-want-to-turn-off-auto-connect-to-perhaps-lessen-wifi-boot-issues-if-using-the-lenovo-thinksmart-device
+
 Additionally, I've found that after leaving the device unplugged you can quickly turn off the wifi and it will not crash to Lenovo.  That may not be necessary either.  Perhaps just unplugging for a few minutes is enough.
 
 Multiple devices?  You may need to change the MAC address on additional to avoid wifi issues
