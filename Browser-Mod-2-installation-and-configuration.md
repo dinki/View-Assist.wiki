@@ -8,7 +8,8 @@ Browser Mod 2 integration is used to hide the top and side bars for a full scree
 Detailed install video:
 https://www.youtube.com/watch?v=7UOfP5JjxFY
 
-
+Install Home Assistant Community Store (HACS):
+https://github.com/dinki/View-Assist/wiki/Install-Home-Assistant-Community-Store-(HACS)
 
 
 Please follow the steps for installation here:
