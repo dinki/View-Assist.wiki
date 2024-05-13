@@ -1,6 +1,11 @@
 Stream Assist integration is used to receive the RTSP stream from the Android device to do wake word detection.  Stream Assist depends on a Home Assistant Assist being configured.  
 
-Project repo:  https://github.com/AlexxIT/StreamAssist
+Project repo:  
+https://github.com/AlexxIT/StreamAssist
+
+Install Home Assistant Community Store (HACS):
+
+https://github.com/dinki/View-Assist/wiki/Install-Home-Assistant-Community-Store-(HACS)
 
 # Installation and configuration
 
