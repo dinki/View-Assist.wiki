@@ -5,3 +5,5 @@ The Home Assistant Community Store (HACS) provides a simple method for installin
 Detailed install video:
 https://youtu.be/a84lGT8uQ8Y
 
+Written instructions coming soon
+
