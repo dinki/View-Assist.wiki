@@ -15,4 +15,4 @@ Expand the advanced options
 
 Scroll down to find the IP address
 
-Note you may want to turn off 'Auto Connect' to perhaps lessen WIFI boot issues
+### Note you may want to turn off 'Auto Connect' to perhaps lessen WIFI boot issues if using the Lenovo ThinkSmart device.
