@@ -5,6 +5,9 @@
 Detailed install video:
 https://youtu.be/SkyErx7TE30
 
+Playstore link:
+https://play.google.com/store/apps/details?id=com.rtpmic&hl=en_US&gl=US
+
 Download and install the app.  Scroll down and start server.  Allow all permissions.
 
 Enter the settings page and set:
