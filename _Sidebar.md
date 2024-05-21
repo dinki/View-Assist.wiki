@@ -18,6 +18,7 @@
     * [Control Automations][control]
 * Supported Devices
   * [Lenovo ThinkSmart Experimental][thinksmart]
+  * ESPHome Voice Satellite
 
 
 
