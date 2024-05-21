@@ -7,6 +7,7 @@
     * [Fully Kiosk installation and configuration][fullykiosk]
     * [Wallpanel installation and configuration][wall]
   * [Home Assistant ][ha]
+    * [Assist Pipeline installation and configuration][pipeline]
     * [StreamAssist Extension installation and configuration][streamassist]
     * [Browser Mod Extension installation and configuration][browsermod]
     * [Optional Components][optional]
@@ -39,3 +40,4 @@
 [wall]: https://github.com/dinki/View-Assist/wiki/Wallpanel-installation-and-configuration
 [thinksmart]: https://github.com/dinki/View-Assist/wiki/Lenovo-ThinkSmart
 [rtpmic]: https://github.com/dinki/View-Assist/wiki/RtpMic-installation-and-configuration
+[pipeline]: https://github.com/dinki/View-Assist/wiki/Assist-Pipeline
