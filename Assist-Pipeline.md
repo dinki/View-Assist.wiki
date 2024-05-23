@@ -78,3 +78,5 @@ To start, click Settings > Voice Assistants > Either use the existing Home Assis
 Click Create or Update when done
 
 --------
+Special thanks to @mngarchow for the written instructions and continued support
+
