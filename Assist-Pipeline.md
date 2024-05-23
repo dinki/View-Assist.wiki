@@ -37,7 +37,7 @@ Once the Add-ons are established they will then need to be configured.
 
 
 To start, click Settings > Devices and Services > Add Integration
-### Wyoming
+### Piper
 *    Search for Wyoming Protocol and click Wyoming Protocol
 *    In "Want to add these discovered devices?", click Piper
 *    When prompted to confirm "Do you want to configure Home Assistant to connect to the Wyoming service provided by the add-on: Piper?", click Submit
