@@ -16,7 +16,7 @@ Add Dashboard
 
 New dashboard from scratch
 
-Title dashboard "View Assist" and icon "mdi:glasses"
+Title dashboard "ViewAssist" and icon "mdi:glasses"
 
 Click Create
 
@@ -24,7 +24,7 @@ Open the new dashboard, click three dots and Edit dashboard
 
 Click the three dots and choose "raw configuration editor"
 
-Copy and paste this YAML code (link to GH raw code)
+Copy and paste this YAML code ([link to GH raw code](https://raw.githubusercontent.com/dinki/View-Assist/alphatesters/View%20Assist%20dashboard%20and%20views/dashboard/dashboard.yaml))
 
 Click Save
 
