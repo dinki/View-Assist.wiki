@@ -1,6 +1,6 @@
 View Assist (VA) devices are created using custom template devices.  These devices contain important information like browser mod ID, media_player device, microphone device, and timer device.  Additionally this configuration sets the attributes needed for different modes, data to displayed and more.  These attributes are consumed by control automations and display views.
 
-**NOTE This page is under alpha testing review.  This information is subject to change.  You have been warned**
+**NOTE This page is under beta testing review.  This information is subject to change.  You have been warned**
 
 # Satellite Custom Device Configuration
 
