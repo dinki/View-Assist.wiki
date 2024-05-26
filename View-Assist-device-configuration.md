@@ -29,10 +29,10 @@ template:
         do_not_disturb: false
 ```
 Definitions:
-* name: Device name (eg AssistSat_ViewLR = Assist Satellite: View Living Room)
-* state: Required 
+
 
 User defined:
+* name: Device name (eg AssistSat_ViewLR = Assist Satellite: View Living Room)
 * type:  Used to determine a/v capabilities ("view_audio", "view_only", "audio_only". Default "view_audio")
 * mic_device:  Used to assign microphone to View Assist device
 * mediaplayer_device: Used to assign the media player used for View Assist audio playback
@@ -40,6 +40,7 @@ User defined:
 * display_device: Used to determine the correct Browser Mod instance to use for display
 
 Default values (do not change)
+* state: Required 
 * mode: Used to control actions based on conditions (current modes "normal", "music", "night", "hold", "cycle".  Default "normal")
 * view_timeout: Amount of time (seconds) before switching views as controlled by mode (Default 20 seconds)
 * title: Text for displaying title of multiuse cards
