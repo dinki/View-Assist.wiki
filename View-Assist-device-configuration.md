@@ -9,14 +9,14 @@ Here is an example and definitions for the View Assist devices.  Each additional
 ```
 template:
   - sensor:
-    - name: ViewAssist-view_livingroom
+    - name: ViewAssist-livingroom
       state: ""
       attributes:
         type: view_audio
-        mic_device: "sensor.streamassist-view_livingroom_stt"
-        mediaplayer_device: "media_player.browsermod-view_livingroom"
-        display_device: "sensor.browsermod-view_livingroom_browser_path"
-        timer_device: "timer.viewassist-view_livingroom"
+        mic_device: "sensor.streamassist-livingroom_stt"
+        mediaplayer_device: "media_player.browsermod-livingroom"
+        display_device: "sensor.browsermod-livingroom_browser_path"
+        timer_device: "timer.viewassist-livingroom"
         mode: "normal"
         view_timeout: "20"
         title: ""
@@ -32,7 +32,7 @@ Definitions:
 
 
 User defined:
-* name: Device name (eg AssistSat_ViewLR = Assist Satellite: View Living Room)
+* name: Device name (eg ViewAssist-livingroom)
 * type:  Used to determine a/v capabilities ("view_audio", "view_only", "audio_only". Default "view_audio")
 * mic_device:  Used to assign microphone to View Assist device
 * mediaplayer_device: Used to assign the media player used for View Assist audio playback
@@ -52,7 +52,7 @@ Default values (do not change)
 * cycle_view: List containing view names to cycle through using view_timeout when in "cycle" mode (must be in Python list format eg "[ 'weather', 'frontcamera' ]")
 * dnd: Do not disturb mode.  Do not broadcast or play sounds when in DND mode (Default "false")
 
-A timer helper device (eg timer.viewassist-view_livingroom) must be created for each VA satellite of type "view_audio" or "view_only".
+A timer helper device (eg timer.viewassist-livingroom) must be created for each VA satellite of type "view_audio" or "view_only".
 
 A group helper for all View Assist Satellite devices (eg group.viewassist_devices) must be created and all VA Satellite devices must be added to this group.
 
