@@ -17,8 +17,8 @@ template:
         mediaplayer_device: "media_player.browsermod-livingroom"
         display_device: "sensor.browsermod-livingroom_browser_path"
         timer_device: "timer.viewassist-livingroom"
-        mode: "normal"
         view_timeout: "20"
+        mode: "normal"
         title: ""
         message: ""
         message_font_size: "3vw"
@@ -38,11 +38,12 @@ User defined:
 * mediaplayer_device: Used to assign the media player used for View Assist audio playback
 * timer_device: Used to assign the timer helper device used for screen time outs
 * display_device: Used to determine the correct Browser Mod instance to use for display
+* view_timeout: Amount of time (seconds) before switching views as controlled by mode (Default 20 seconds)
+
 
 Default values (do not change)
 * state: Required 
 * mode: Used to control actions based on conditions (current modes "normal", "music", "night", "hold", "cycle".  Default "normal")
-* view_timeout: Amount of time (seconds) before switching views as controlled by mode (Default 20 seconds)
 * title: Text for displaying title of multiuse cards
 * message: Blob text for displaying to informational views
 * message_font_size: Text containing size of font to be used in message for informational views (Default "3vw")
