@@ -6,14 +6,30 @@ Install Home Assistant Community Store (HACS): https://github.com/dinki/View-Ass
 
 # Installation and configuration
 
-The best way to set up everything for Stream Assist is to follow this excellent guide by fixtSE.  The guide can be mostly followed with the following excpetions:
-* The application he shows should be replaced with Web IPCam as mentioned previously.  
-* The configuration option for 'Stream URL (RTSP/RTMP/HTTP) should be  ```rtsp://192.168.0.152:8080/h264_ulaw.sdp```  if using IP Webcam app.  Use ```rtp://192.168.0.152:55555``` if using RtpMic app.  Be sure to change the example IP to match the IP of your Android device 
+To install Stream Assist:
+* Open HACS  
+* Go to Integrations 
+* Click the 3 dots (upper top corner)
+* Choose Custom repositories 
+* Copy paste ```AlexxIT/StreamAssist```
+* Go to Category: Integration 
+* Click Add 
+* Choose Stream Assist
+* Click Install
+To configure Stream Assist:
+* Go to settings
+* Choose devices and services
+* Click + Add Integration button at bottom right
+* Search for Stream Assist
+* Give the device a name (eg streamassist-livingroom)
+* Enter the Stream URL for the microphone software you are using being sure to replace the example IP address with your IP tablet device's IP address
+  * Example format for RTPMic ```rtp://192.168.0.152:55555```
+  * Example format for IPWebcam ```rtsp://192.168.0.152:8080/h264_ulaw.sdp```
 * The media player device should be set to the device you'd like the audio to play from.  I am using the media player device exposed from Fully Kiosk (eg media_player.tabletfullkiosk )
+* You can choose a sound effect to alert when Assist is expecting a command.  You can find many free sound effects at Pixabay.  Here is one you may like  https://pixabay.com/sound-effects/system-notification-199277/
+--------
 
-**Video instruction from fixtSE**
-
-[![Local Voice Assistant: Using your Cameras & Speakers in HA](https://img.youtube.com/vi/fP_BNFWLYnk/mqdefault.jpg)](https://www.youtube.com/watch?v=fP_BNFWLYnk)
+For help finding your tablet's IP address, see this guide:  https://github.com/dinki/View-Assist/wiki/Find-IP-of-Android-device
 
 Additional installation and configuration can be found here:
 https://github.com/AlexxIT/StreamAssist?tab=readme-ov-file#installation
