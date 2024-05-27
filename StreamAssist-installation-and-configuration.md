@@ -26,8 +26,12 @@ To configure Stream Assist:
   * Example format for RTPMic ```rtp://192.168.0.152:55555```
   * Example format for IPWebcam ```rtsp://192.168.0.152:8080/h264_ulaw.sdp```
 * The media player device should be set to the device you'd like the audio to play from.  I am using the media player device exposed from Fully Kiosk (eg media_player.tabletfullkiosk )
-* You can choose a sound effect to alert when Assist is expecting a command.  You can find many free sound effects at Pixabay.  Here is one you may like  https://pixabay.com/sound-effects/system-notification-199277/
-Enter this value to add it to your configuration ```media-source://media_source/local/system-notification-199277.mp3```
+* You can choose a sound effect to alert when Assist is expecting a command.  You can find many free sound effects at Pixabay.  Here is one you may like  
+
+https://pixabay.com/sound-effects/system-notification-199277/
+
+Enter this value to add it to your configuration 
+```media-source://media_source/local/system-notification-199277.mp3```
 --------
 
 For help finding your tablet's IP address, see this guide:  https://github.com/dinki/View-Assist/wiki/Find-IP-of-Android-device
