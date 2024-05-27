@@ -1,6 +1,15 @@
 Stream Assist integration is used to receive the RTSP stream from the Android device to do wake word detection.  Stream Assist depends on a Home Assistant Assist being configured.  
 
-Project repo: https://github.com/AlexxIT/StreamAssist
+<a href="https://www.youtube.com/watch?v=DkRCgv2LzR8"><img src="https://img.youtube.com/vi/DkRCgv2LzR8/mqdefault.jpg" width="60%"></a>
+
+Detailed install video:
+https://youtu.be/DkRCgv2LzR8
+
+
+
+
+
+Stream Assist project repo: https://github.com/AlexxIT/StreamAssist
 
 Install Home Assistant Community Store (HACS): https://github.com/dinki/View-Assist/wiki/Install-Home-Assistant-Community-Store-(HACS)
 
@@ -26,7 +35,7 @@ To configure Stream Assist:
   * Example format for RTPMic ```rtp://192.168.0.152:55555```
   * Example format for IPWebcam ```rtsp://192.168.0.152:8080/h264_ulaw.sdp```
 * The media player device should be set to the device you'd like the audio to play from.  I am using the media player device exposed from Fully Kiosk (eg media_player.tabletfullkiosk )
-* You can choose a sound effect to alert when Assist is expecting a command.  You can find many free sound effects at Pixabay.  Here is one you may like  
+* You can choose a sound effect to alert when Assist is expecting a command.  You can find many free sound effects at Pixabay.  Here is one you may like.  Pixabay has tons of free sounds.  The one I chose for testing is:
 
 https://pixabay.com/sound-effects/system-notification-199277/
 
