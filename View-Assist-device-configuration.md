@@ -55,7 +55,19 @@ Default values (do not change)
 
 A timer helper device (eg timer.viewassist-livingroom) must be created for each VA satellite of type "view_audio" or "view_only".
 
-A group helper for all View Assist Satellite devices (eg group.viewassist_satellites) must be created and all VA Satellite devices must be added to this group.
+A group containg all View Assist Satellite devices (eg group.viewassist_satellites) must be created and all VA Satellite devices must be added to this group.  This group must be added to the configuration.yaml file similar to the View Assist device configuration above.  
+
+```
+group:
+  viewassist_satellites:
+    name: View Assist Satellites
+    entities:
+      - sensor.assistsat_viewlr
+      - sensor.assistsat_viewlrthinksmart
+      - sensor.assistsat_viewmaster
+      - sensor.assistsat_audio_masterbath
+```
+
 
 ## Example configuration
 
