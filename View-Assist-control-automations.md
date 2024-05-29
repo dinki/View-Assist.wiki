@@ -9,7 +9,7 @@ The View Assist satellite devices hold data and settings.  These devices and the
 * Add a line to the bottom of the configuration file containing ```python_script:``` and save the file
 * Restart Home Assistant
 * Go back into file editor and create a directory in /config called ```python_scripts```
-* Download the set_state.py by clicking this link:   <a id="raw-url" href="https://github.com/joergklein/packages/raw/master/centos/8/x86_64/rpms/hello-2.10-1.el8.x86_64.rpm">hello-2.10-1.el8.rpm</a>
+* Download the set_state.py by clicking this link:   <a id="raw-url" href="https://raw.githubusercontent.com/xannor/hass_py_set_state/master/python_scripts/set_state.py">set_state.py</a>
 
 for more information see the set_state Github page at: https://github.com/xannor/hass_py_set_state
 
