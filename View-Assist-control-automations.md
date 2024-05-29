@@ -6,14 +6,16 @@ View Assist is controlled using core control automations per view device.  Other
 The View Assist satellite devices hold data and settings.  These devices and their attributes are updated using a python script called set_state .  Here is how to install this python script for use with View Assist
 
 * Download the set_state.py by right clicking this link and choose 'save link as':   <a id="raw-url" href="https://raw.githubusercontent.com/xannor/hass_py_set_state/master/python_scripts/set_state.py">set_state.py</a>
-* Open the configuration.yaml file located in the /config directory in a file editor
+* Open the configuration.yaml file located in the 'homeassistant' config directory in a file editor
 * Add a line to the bottom of the configuration file containing ```python_script:``` and save the file
 * Restart Home Assistant
-* Go back into file editor and create a new folder in /config called ```python_scripts```
+* Go back into file editor and create a new folder in the config directory called ```python_scripts```
 * Find that new folder and click it to enter
-* Use the upload file option and upload the set_state.py file into the /config/python_scripts folder you created
+* Use the upload file option and upload the 'set_state.py' file into the 'python_scripts' folder you created
 
-for more information see the set_state Github page at: https://github.com/xannor/hass_py_set_state
+Note that for HASSOS users the configuration folder shows up as ```homeassistant``` where other installs have this defined as ```/config```
+
+For more information see the set_state Github page at: https://github.com/xannor/hass_py_set_state
 
 ## Per device display control
 The View Assist display satellites have different modes for how screens are shown on the device and for how long.  This behavior is controlled by an automation.  Below is a blueprint that will configure these automations for each device.
