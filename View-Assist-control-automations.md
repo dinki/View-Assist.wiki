@@ -2,7 +2,7 @@ View Assist is controlled using core control automations per view device.  Other
 
 # Installation
 
-## set_state
+## View Assist device control through Python set_state
 The View Assist satellite devices hold data and settings.  These devices and their attributes are updated using a python script called set_state .  This will involve file manipulation so if you need help you can watch this [video for installing file editor addon](https://www.youtube.com/watch?v=ncKWaLpJ1DQ) in HASSOS.  Here is how to install this python script for use with View Assist
 
 * Download the set_state.py by right clicking this link and choose 'save link as':   <a id="raw-url" href="https://raw.githubusercontent.com/xannor/hass_py_set_state/master/python_scripts/set_state.py">set_state.py</a>
