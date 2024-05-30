@@ -8,10 +8,10 @@ The View Assist satellite devices hold data and settings.  These devices and the
 * Download the set_state.py by right clicking this link and choose 'save link as':   <a id="raw-url" href="https://raw.githubusercontent.com/xannor/hass_py_set_state/master/python_scripts/set_state.py">set_state.py</a>
 * Open the configuration.yaml file located in the 'homeassistant' config directory in a file editor
 * Add a line to the bottom of the configuration file containing ```python_script:``` and save the file
-* Restart Home Assistant
 * Go back into file editor and create a new folder in the config directory called ```python_scripts```
 * Find that new folder and click it to enter
 * Use the upload file option and upload the 'set_state.py' file into the 'python_scripts' folder you created
+* Restart Home Assistant
 
 Note that for HASSOS users the configuration folder shows up as ```homeassistant``` where other installs have this defined as ```/config```
 
