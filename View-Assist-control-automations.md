@@ -23,5 +23,4 @@ The View Assist display satellites have different modes for how screens are show
 XXXXXXXXXXXXXXXXXXXXX
 XXXXXXXXXXXXXXXXXXXXX
 
-## Alarm/Reminder control
-Each device has the capability to set alarms and reminders attached to that satellite device.  This blueprint below will allow you to easily install this automation by clicking the button to add it to your Home Assistant instance.
+
