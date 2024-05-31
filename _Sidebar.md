@@ -10,7 +10,7 @@
     * [Assist Pipeline installation and configuration][pipeline]
     * [StreamAssist Extension installation and configuration][streamassist]
     * [Browser Mod Extension installation and configuration][browsermod]
-* [02 View Assist Installation]
+* 02 View Assist Installation
   * [View Assist device configuration][vadevice]
   * More to come
   * Thanks for your patience
