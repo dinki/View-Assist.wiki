@@ -1,6 +1,6 @@
 # View Assist Wiki
 * [Home][home]
-* [Installation][install]
+* [01 Tablet Satellite Installation][install]
   * [Android Software][android]
     * [IP Webcam installation and configuration][ipwebcam]
     * [RtpMic installation and configuration][rtpmic]
@@ -11,12 +11,12 @@
     * [StreamAssist Extension installation and configuration][streamassist]
     * [Browser Mod Extension installation and configuration][browsermod]
     * [Optional Components][optional]
-* [Views and Automations][views_automations]
+* [02 View Assist Installation][views_automations]
   * [Lovelace card views][views]
   * [Automations][automations]
     * [Custom Sentences][customsent]
     * [Control Automations][control]
-* Supported Devices
+* 03 Supported Devices
   * [Lenovo ThinkSmart Experimental][thinksmart]
   * ESPHome Voice Satellite
 
