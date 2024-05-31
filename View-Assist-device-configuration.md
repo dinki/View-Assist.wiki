@@ -1,4 +1,4 @@
-View Assist (VA) devices are created using custom template devices.  These devices contain important information like browser mod ID, media_player device, microphone device, and timer device.  Additionally this configuration sets the attributes needed for different modes, data to displayed and more.  These attributes are consumed by control automations and display views.
+View Assist devices are created using custom template devices.  These devices contain important information like browser mod ID, media_player device, microphone device, and timer device.  Additionally this configuration sets the attributes needed for different modes, data to displayed and more.  These attributes are consumed by control automations and display views.
 
 **NOTE This page is under beta testing review.  This information is subject to change.  You have been warned**
 
@@ -55,19 +55,19 @@ Default values (do not change)
 
 A timer helper device (eg timer.viewassist-livingroom) must be created for each VA satellite of type "view_audio" or "view_only".
 
-A group containg all View Assist Satellite devices (eg group.viewassist_satellites) must be created and all VA Satellite devices must be added to this group.  This group must be added to the configuration.yaml file similar to the View Assist device configuration above.  
+A group containing all View Assist Satellite devices (eg group.viewassist_satellites) must be created and all VA Satellite devices must be added to this group.  This group must be added to the configuration.yaml file similar to the View Assist device configuration above.  
 
 ```
 group:
   viewassist_satellites:
     name: View Assist Satellites
     entities:
-      - sensor.assistsat_viewlr
-      - sensor.assistsat_viewlrthinksmart
-      - sensor.assistsat_viewmaster
-      - sensor.assistsat_audio_masterbath
+      - ViewAssist-livingroom
+      - ViewAssist-kitchen
+      - ViewAssist-masterbedroom
 ```
 
+The group configuration must be reloaded after any edits by way of Home Assistant restart.
 
 ## Example configuration
 
