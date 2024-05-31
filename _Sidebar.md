@@ -10,12 +10,10 @@
     * [Assist Pipeline installation and configuration][pipeline]
     * [StreamAssist Extension installation and configuration][streamassist]
     * [Browser Mod Extension installation and configuration][browsermod]
-    * [Optional Components][optional]
-* [02 View Assist Installation][views_automations]
-  * [Lovelace card views][views]
-  * [Automations][automations]
-    * [Custom Sentences][customsent]
-    * [Control Automations][control]
+* [02 View Assist Installation]
+  * [View Assist device configuration][vadevice]
+  * More to come
+  * Thanks for your patience
 * 03 Supported Devices
   * [Lenovo ThinkSmart Experimental][thinksmart]
   * ESPHome Voice Satellite
@@ -42,3 +40,4 @@
 [thinksmart]: https://github.com/dinki/View-Assist/wiki/Lenovo-ThinkSmart
 [rtpmic]: https://github.com/dinki/View-Assist/wiki/RtpMic-installation-and-configuration
 [pipeline]: https://github.com/dinki/View-Assist/wiki/Assist-Pipeline
+[vadevice]: https://github.com/dinki/View-Assist/wiki/View-Assist-device-configuration
