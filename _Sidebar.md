@@ -12,6 +12,9 @@
     * [Browser Mod Extension installation and configuration][browsermod]
 * 02 View Assist Installation
   * [View Assist device configuration][vadevice]
+  * Dashboard and Views
+  * Control Automations
+  * Custom Sentences
   * More to come
   * Thanks for your patience
 * 03 Supported Devices
