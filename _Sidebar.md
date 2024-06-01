@@ -12,7 +12,7 @@
     * [Browser Mod Extension installation and configuration][browsermod]
 * [02 View Assist Installation][vainstall]
   * [View Assist device configuration][vadevice]
-  * Dashboard and Views
+  * [Dashboard and Views][[dashboardviews]
   * Control Automations
   * Custom Sentences
   * More to come
@@ -45,3 +45,4 @@
 [pipeline]: https://github.com/dinki/View-Assist/wiki/Assist-Pipeline
 [vadevice]: https://github.com/dinki/View-Assist/wiki/View-Assist-device-configuration
 [vainstall]: https://github.com/dinki/View-Assist/wiki/View-Assist-Installation
+[dashboardviews]: https://github.com/dinki/View-Assist/wiki/View-Assist-dashboard-and-views
