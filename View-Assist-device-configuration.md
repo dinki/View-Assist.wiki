@@ -60,9 +60,9 @@ group:
   viewassist_satellites:
     name: View Assist Satellites
     entities:
-      - sensor.viewassist_livingroom
-      - sensor.viewassist_kitchen
-      - sensor.viewassist_bedroom
+      - sensor.viewassist-livingroom
+      - sensor.viewassist-kitchen
+      - sensor.viewassist-bedroom
 ```
 
 The group configuration must be reloaded after any edits by way of Home Assistant restart.
