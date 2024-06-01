@@ -21,7 +21,7 @@ For more information see the set_state Github page at: https://github.com/xannor
 The View Assist display satellites have different modes for how screens are shown on the device and for how long.  This behavior is controlled by an automation.  Below is a blueprint that will configure these automations for each device.
 
 
-[![Open your Home Assistant instance and show the blueprint import dialog with a specific blueprint pre-filled.](https://my.home-assistant.io/badges/blueprint_import.svg)](https://my.home-assistant.io/redirect/blueprint_import/?blueprint_url=https%3A%2F%2Fraw.githubusercontent.com%2Fdinki%2FView-Assist%2Ftest%2FCustom_Sentences%2Fblueprint-devicecontrol.yaml)
+[![Open your Home Assistant instance and show the blueprint import dialog with a specific blueprint pre-filled.](https://my.home-assistant.io/badges/blueprint_import.svg)](https://my.home-assistant.io/redirect/blueprint_import/?blueprint_url=https%3A%2F%2Fraw.githubusercontent.com%2Fdinki%2FView-Assist%2Fmain%2FView+Assist+control+automations%2Fblueprint-devicecontrol.yaml)
 
 
 
