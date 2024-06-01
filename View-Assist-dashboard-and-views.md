@@ -46,11 +46,11 @@ To create a new view:
 * Click '+ Add Card' in the bottom right
 * Search for 'Manual' card and choose it
 * Highlight the default text and delete it
-* Find a card template in the files section and copy paste the raw code into the card configuration (eg [link to clock GH raw code](https://raw.githubusercontent.com/dinki/View-Assist/alphatesters/View%20Assist%20dashboard%20and%20views/views/clock/clock.yaml)
+* Find a card template in the files section and copy paste the raw code into the card configuration (eg [link to clock GH raw code](https://raw.githubusercontent.com/dinki/View-Assist/main/View%20Assist%20dashboard%20and%20views/views/clock/clock.yaml)
 * Click 'Save'
 * Click 'Done' on the top bar
 
-Note that the included example uses a background image.  This image will need to be copied to your www directory and stored in a directory named 'viewassist' .  I found this image online and it may not be public domain so I will probably replace this with another file before releasing past beta testing.  This file can be found here:  https://github.com/dinki/View-Assist/blob/alphatesters/View%20Assist%20dashboard%20and%20views/views/clock/leaf-darker-background.jpg
+Note that the included example uses a background image.  This image will need to be copied to your www directory and stored in a directory named 'viewassist' .  This file can be found here:  https://github.com/dinki/View-Assist/blob/main/View%20Assist%20dashboard%20and%20views/views/clock/leaf-darker-background.jpg
 
 
 --------
