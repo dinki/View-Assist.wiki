@@ -12,7 +12,7 @@
     * [Browser Mod Extension installation and configuration][browsermod]
 * [02 View Assist Installation][vainstall]
   * [View Assist device configuration][vadevice]
-  * [Dashboard and Views][[dashboardviews]
+  * [Dashboard and Views][dashboardviews]
   * Control Automations
   * Custom Sentences
   * More to come
