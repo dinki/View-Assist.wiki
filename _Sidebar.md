@@ -13,7 +13,7 @@
 * [02 View Assist Installation][vainstall]
   * [View Assist device configuration][vadevice]
   * [Dashboard and Views][dashboardviews]
-  * Control Automations
+  * [Control Automations][control]
   * Custom Sentences
   * More to come
   * Thanks for your patience
@@ -36,7 +36,6 @@
 [customsent]: https://github.com/dinki/View-Assist/wiki/Custom-Sentences
 [automations]: https://github.com/dinki/View-Assist/wiki/Automations
 [satconfig]: https://github.com/dinki/View-Assist/wiki/Satellite-Custom-Device-Configuration
-[control]: https://github.com/dinki/View-Assist/wiki/Control-Automations
 [optional]: https://github.com/dinki/View-Assist/wiki/Optional-Components
 [views_automations]: https://github.com/dinki/View-Assist/wiki/Views-and-Automations
 [wall]: https://github.com/dinki/View-Assist/wiki/Wallpanel-installation-and-configuration
@@ -46,3 +45,4 @@
 [vadevice]: https://github.com/dinki/View-Assist/wiki/View-Assist-device-configuration
 [vainstall]: https://github.com/dinki/View-Assist/wiki/View-Assist-Installation
 [dashboardviews]: https://github.com/dinki/View-Assist/wiki/View-Assist-dashboard-and-views
+[control]: https://github.com/dinki/View-Assist/wiki/View-Assist-control-automations
