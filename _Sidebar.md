@@ -15,8 +15,9 @@
   * [Dashboard and Views][dashboardviews]
   * [Control Automations][control]
   * Custom Sentences
-  * More to come
-  * Thanks for your patience
+  * Showcase
+    * Custom Views
+    * Custom Sentences
 * 03 Supported Devices
   * [Lenovo ThinkSmart Experimental][thinksmart]
   * ESPHome Voice Satellite
