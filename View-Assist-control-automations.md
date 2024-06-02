@@ -18,6 +18,7 @@ https://youtu.be/iDJH2bn_Wao
 * Find that new folder and click it to enter
 * Use the upload file option and upload the 'set_state.py' file into the 'python_scripts' folder you created
 * Restart Home Assistant
+* Check that the service is installed by going to Developer Tools -> Services and search for 'set_state'.  You should see the service listed in the results as 'Python Scripts: set_state'
 
 Note that for HASSOS users the configuration folder shows up as ```homeassistant``` where other installs have this defined as ```/config```
 
