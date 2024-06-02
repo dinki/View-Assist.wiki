@@ -14,6 +14,8 @@ The information in this repo is separated into different subdirectories with add
 
 UDPATE:  I've been made aware of a really cool device and I've been working on getting it to work with View Assist.  The Lenovo Thinksmart device is a nice Android tablet with a nice sounding speaker at an unbelievably low price (~$40 USD). https://amzn.to/4bRBnhk
 
+Join the View Assist Discord:
+https://discord.gg/3WXXfGAf8T
 
 **This Wiki is a work in progress with more information to come.  This notice will be removed when everything is fully documented.  Please excuse the mess until then**
 
