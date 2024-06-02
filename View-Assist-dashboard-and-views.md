@@ -6,7 +6,10 @@ The core View Assist (VA) dashboard is configured to use a base custom button ca
 
 The VA dashboard and views are built using several great frontend Lovelace cards and utilities.  These are easily installed via HACS.  These must be installed prior to configuring the dashboard and views for use with VA.  
 
+<a href="https://www.youtube.com/watch?v=TIE-IgPEp8U"><img src="https://img.youtube.com/vi/TIE-IgPEp8U/mqdefault.jpg" width="60%"></a>
 
+Detailed install video:
+https://youtu.be/TIE-IgPEp8U
 
 View Assist required Lovelace cards and tools:
 * layout-card
