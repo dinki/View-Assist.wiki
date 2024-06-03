@@ -30,6 +30,10 @@ See the video for checking if all resources are loaded correctly.  This should h
 
 # Dashboard Installation
 
+**NOTE From this section to the bottom of the page everything is under beta testing review. This information is subject to change. You have been warned**
+
+
+
 * Create a new dashboard in Home Assistant by going to Settings > Dashboards
 * Add Dashboard
 * New dashboard from scratch
