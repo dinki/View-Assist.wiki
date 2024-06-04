@@ -6,7 +6,6 @@ We encourage everyone to share their creations so that others might enjoy what y
 
 
 ## Wikipedia Search
-<img src="https://github.com/dinki/View-Assist/assets/2521542/265d0073-0db4-4e60-b293-1b8434991aca" width="640">
 
 * **Description**: Allows user to search Wikipedia and receive a spoken response and a visual response on satellite devices with a screen
 * **Usage**:  User says "What is [search term]" or "Who is [search term]"
@@ -16,7 +15,9 @@ We encourage everyone to share their creations so that others might enjoy what y
   * **Custom sentence automation**:  Wikisearch <-- link automation
   * **Other**:  wikisearch command <-- link YAML for install
 * **Detailed install**: Detailed instructions <-- link detailed instructions
+* **Screenshot**:
 
-***
+   <img src="https://github.com/dinki/View-Assist/assets/2521542/265d0073-0db4-4e60-b293-1b8434991aca" width="480">
+
 
 This page is a mock up and work is being done to refine it
