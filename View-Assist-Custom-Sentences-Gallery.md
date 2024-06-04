@@ -1,5 +1,3 @@
-# View Assist Custom Sentences Gallery
-
 View Assist is easily extendable by adding custom sentences which provide data to different custom views.  On this page you will find a gallery of premade custom sentences.  You will find links to the requirements and installation instructions.  Blueprints have been made available for easy installation and full automation YAML files are also provided for those who would like more control.
 
 We encourage everyone to share their creations so that others might enjoy what you have brought to life.
