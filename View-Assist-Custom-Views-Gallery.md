@@ -13,7 +13,7 @@ All views can be added using the instructions found here: https://github.com/din
 * **Detailed install**: Detailed instructions <-- link detailed instructions
 * **Screenshot**:
 
-   <img src="https://github.com/dinki/View-Assist/assets/2521542/265d0073-0db4-4e60-b293-1b8434991aca" width="480">
+   <img src="https://github.com/dinki/View-Assist/assets/2521542/056216f9-1280-4007-8371-9632b7b75407" width="480">
 
 ## Infopic
 
