@@ -8,7 +8,7 @@ We encourage everyone to share their creations so that others might enjoy what y
 * **Description**: Allows user to search Wikipedia and receive a spoken response and a visual response on satellite devices with a screen
 * **Usage**:  User says "What is [search term]" or "Who is [search term]"
 * **Requirements**:
-  * **View**:  Infopic view <-- link view
+  * **View**:  [Infopic view](https://github.com/dinki/View-Assist/wiki/View-Assist-Custom-Views-Gallery#infopic)
   * **Custom sentence blueprint**:  Wikisearch <-- link blue print
   * **Custom sentence automation**:  Wikisearch <-- link automation
   * **Other**:  wikisearch command <-- link YAML for install
