@@ -30,7 +30,10 @@ See the video for checking if all resources are loaded correctly.  This should h
 
 # Dashboard Installation
 
-**NOTE From this section to the bottom of the page everything is under beta testing review. This information is subject to change. You have been warned**
+<a href="https://www.youtube.com/watch?v=wjp0PuAlt-U"><img src="https://img.youtube.com/vi/wjp0PuAlt-U/mqdefault.jpg" width="60%"></a>
+
+Detailed install video:
+https://youtu.be/wjp0PuAlt-U
 
 
 
