@@ -15,8 +15,8 @@
   * [Dashboard and Views][dashboardviews]
   * [Control Automations][control]
   * Custom Sentences
-  * Showcase
-    * Custom Views
+  * Showcase Gallery
+    * [Custom Views][gallery_view]
     * Custom Sentences
 * 03 Supported Devices
   * [Lenovo ThinkSmart Experimental][thinksmart]
@@ -47,3 +47,4 @@
 [vainstall]: https://github.com/dinki/View-Assist/wiki/View-Assist-Installation
 [dashboardviews]: https://github.com/dinki/View-Assist/wiki/View-Assist-dashboard-and-views
 [control]: https://github.com/dinki/View-Assist/wiki/View-Assist-control-automations
+[gallery_view]: https://github.com/dinki/View-Assist/wiki/View-Assist-Custom-Views-Gallery
