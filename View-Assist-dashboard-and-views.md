@@ -69,7 +69,7 @@ To create a new view:
 ## Add the View Assist card
 * Go to the View you just created
 * Click '+ Add Card' in the bottom right
-* Search for 'Manual' card and choose it
+* Search for Custom Button Card card and choose it
 * Highlight the default text and delete it
 * Find a card template in the files section and copy paste the raw code into the card configuration (eg [link to clock GH raw code](https://raw.githubusercontent.com/dinki/View-Assist/main/View%20Assist%20dashboard%20and%20views/views/clock/clock.yaml)
 * Click 'Save'
