@@ -56,6 +56,11 @@ https://youtu.be/wjp0PuAlt-U
 
 View Assist uses custom views as the display mechanism for various data presentations.  Create a new view per unique display.  Pay special attention to how these are named and configured.
 
+<a href="https://www.youtube.com/watch?v=QmWDNtikHaU"><img src="https://img.youtube.com/vi/QmWDNtikHaU/mqdefault.jpg" width="60%"></a>
+
+Detailed install video:
+https://youtu.be/QmWDNtikHaU
+
 ## Creating a new view
 
 To create a new view: 
