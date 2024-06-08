@@ -40,4 +40,3 @@ All views can be added using the instructions found here: https://github.com/din
    <img src="https://github.com/dinki/View-Assist/assets/2521542/265d0073-0db4-4e60-b293-1b8434991aca" width="480">
 
 
-This page is a mock up and work is being done to refine it
