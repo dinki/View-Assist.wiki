@@ -75,7 +75,7 @@ To create a new view:
 * Click 'Save'
 * Click 'Done' on the top bar
 
-Note that the included example uses a background image.  This image will need to be copied to your www directory and stored in a directory named 'viewassist' .  This file can be found here:  https://github.com/dinki/View-Assist/blob/main/View%20Assist%20dashboard%20and%20views/views/clock/leaf-darker-background.jpg
+Note that the included example uses a background image.  This image will need to be copied to your www directory and stored in a directory named 'viewassist' .
 
 
 --------
