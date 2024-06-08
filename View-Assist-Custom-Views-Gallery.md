@@ -9,8 +9,8 @@ All views can be added using the instructions found here: https://github.com/din
 * **Description**: Provides a view for presenting the time, data and weather conditions
 * **Defaultname**:  clock
 * **View Code**: [Click to view](https://raw.githubusercontent.com/dinki/View-Assist/main/View%20Assist%20dashboard%20and%20views/views/clock/clock.yaml)
-* **Special Requirements**: A background image will need to be upload to the HA server and the view code modified to use it
 * **Detailed install**: [Detailed instructions](https://github.com/dinki/View-Assist/blob/main/View%20Assist%20dashboard%20and%20views/views/clock/README.md)
+* **Special Requirements**: A background image will need to be upload to the HA server and the view code modified to use it
 * **Screenshot**:
 
    <img src="https://github.com/dinki/View-Assist/assets/2521542/beb7354d-a08b-457f-9a5f-2394414c7367" width="480">
