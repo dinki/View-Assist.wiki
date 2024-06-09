@@ -40,3 +40,14 @@ All views can be added using the instructions found here: https://github.com/din
    <img src="https://github.com/dinki/View-Assist/assets/2521542/265d0073-0db4-4e60-b293-1b8434991aca" width="480">
 
 
+## Weather
+
+* **Description**: Provides a view for presenting weather forecast and current conditions
+* **Defaultname**:  weather
+* **View Code**: [Click to view](https://raw.githubusercontent.com/dinki/View-Assist/main/View%20Assist%20dashboard%20and%20views/views/weather/weather.yaml)
+* **Detailed install**: [Detailed instructions](https://github.com/dinki/View-Assist/tree/main/View%20Assist%20dashboard%20and%20views/views/weather)
+* **Special Requirements**: User must have a forecast entity and set it in the variables section
+* **Screenshot**:
+
+   <img src="https://github.com/dinki/View-Assist/assets/2521542/c17c9c82-9de3-4caf-9696-917f36c890f8" width="480">
+
