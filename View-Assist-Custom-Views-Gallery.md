@@ -8,6 +8,7 @@ All views can be added using the instructions found here: https://github.com/din
 
 * **Description**: Provides a view for presenting the time, data and weather conditions
 * **Defaultname**:  clock
+* **Current Version**: v1.0.0
 * **View Code**: [Click to view](https://raw.githubusercontent.com/dinki/View-Assist/main/View%20Assist%20dashboard%20and%20views/views/clock/clock.yaml)
 * **Detailed install**: [Detailed instructions](https://github.com/dinki/View-Assist/blob/main/View%20Assist%20dashboard%20and%20views/views/clock/README.md)
 * **Special Requirements**: A background image will need to be upload to the HA server and the view code modified to use it
@@ -21,6 +22,7 @@ All views can be added using the instructions found here: https://github.com/din
 
 * **Description**: Provides a view for presenting text data
 * **Defaultname**:  info
+* **Current Version**: v1.0.0
 * **View Code**: [Click to view](https://raw.githubusercontent.com/dinki/View-Assist/main/View%20Assist%20dashboard%20and%20views/views/info/info.yaml)
 * **Detailed install**: Detailed instructions <-- link detailed instructions
 * **Special Requirements**: A background image will need to be upload to the HA server and the view code modified to use it
@@ -32,6 +34,7 @@ All views can be added using the instructions found here: https://github.com/din
 
 * **Description**: Provides a view for presenting data with an image and text
 * **Defaultname**:  infoview
+* **Current Version**: v1.0.0
 * **View Code**: [Click to view](https://raw.githubusercontent.com/dinki/View-Assist/main/View%20Assist%20dashboard%20and%20views/views/infopic/infopic.yaml)
 * **Detailed install**: Detailed instructions <-- link detailed instructions
 * **Special Requirements**: A background image will need to be upload to the HA server and the view code modified to use it
@@ -44,6 +47,7 @@ All views can be added using the instructions found here: https://github.com/din
 
 * **Description**: Provides a view for presenting weather forecast and current conditions
 * **Defaultname**:  weather
+* **Current Version**: v1.0.1
 * **View Code**: [Click to view](https://raw.githubusercontent.com/dinki/View-Assist/main/View%20Assist%20dashboard%20and%20views/views/weather/weather.yaml)
 * **Detailed install**: [Detailed instructions](https://github.com/dinki/View-Assist/tree/main/View%20Assist%20dashboard%20and%20views/views/weather)
 * **Special Requirements**: User must have a forecast entity and set it in the variables section
