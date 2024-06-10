@@ -58,7 +58,7 @@ Default values (do not change)
 
 A timer helper device (eg timer.viewassist-livingroom) must be created for each VA satellite of type "view_audio" or "view_only".
 
-A group containing all View Assist Satellite devices (eg group.viewassist_satellites) must be created and all VA Satellite devices must be added to this group.  This group must be added to the configuration.yaml file similar to the View Assist device configuration above.  
+A group containing all View Assist Satellite devices (eg group.viewassist_satellites) must be created and all VA Satellite devices must be added to this group.  This group **MUST** be added to the configuration.yaml file similar to the View Assist device configuration below:  
 
 ```
 group:
@@ -70,7 +70,7 @@ group:
       - sensor.viewassist-bedroom
 ```
 
-The group configuration must be reloaded after any edits by way of Home Assistant restart.
+The group configuration must be reloaded after any edits by way of Home Assistant restart. **Do not create this group as helper from the Home Assistant GUI.  It will not work and you will have problems.**
 
 ## Example configuration
 
