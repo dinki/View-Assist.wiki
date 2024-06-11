@@ -90,7 +90,19 @@ Additional settings need to be made in Browsermod to remove the side and header 
 Detailed install video:
 https://youtu.be/XETitWILgis
 
-Written instructions coming very soon
+Open the Browsermod settings from the Home Assistant sidebar then scroll down to 'Frontend Settings'
+### Hide Sidebar
+* Expand 'Hide Sidebar' section
+* Click '+ Add Browser Setting'
+* Select the browser to configure, then next
+* Toggle the 'Hide sidebar' switch to on then ok
+### Hide Header
+* Expand 'Hide Header' section
+* Click '+ Add Browser Setting'
+* Select the browser to configure, then next
+* Toggle the 'Hide header' switch to on then ok
+
+Repeat this process for all visual View Assist satellite devices
 
 --------
 
