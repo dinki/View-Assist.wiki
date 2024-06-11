@@ -82,6 +82,15 @@ To create a new view:
 
 Note that the included example uses a background image.  This image will need to be copied to your www directory and stored in a directory named 'viewassist' .
 
+# Browsermod settings
+Additional settings need to be made in Browsermod to remove the side and header bars as well as set the default dashboard
+
+<a href="https://www.youtube.com/watch?v=XETitWILgis"><img src="https://img.youtube.com/vi/XETitWILgis/mqdefault.jpg" width="60%"></a>
+
+Detailed install video:
+https://youtu.be/XETitWILgis
+
+Written instructions coming very soon
 
 --------
 
