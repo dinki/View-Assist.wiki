@@ -25,10 +25,21 @@ Note that for HASSOS users the configuration folder shows up as ```homeassistant
 For more information see the set_state Github page at: https://github.com/xannor/hass_py_set_state
 
 ## Per device display control
-The View Assist display satellites have different modes for how screens are shown on the device and for how long.  This behavior is controlled by an automation.  Below is a blueprint that will configure these automations for each device.
+The View Assist display satellites have different modes for how screens are shown on the device and for how long.  This behavior is controlled by an automation.  Each View Assist visual device will need its own control automation.  
+These are the configuration parameters needed for configuration:
+* Satellite -The View Assist device entity to control (example sensor.viewassist_living_room)
+* Display Device - The browsermod display device used by View Assist (example sensor.browsermod_livingroom_browser_path)
+* Timer - The associated timer device entity for the satellite (example timer.viewassist_living_room)
+* Dashboard - The base dashboard for View Assist (default /dashboard-viewassist/)
+* Default Home screen - The screen to return to after timeout (default /dashboard-viewassist/clock)
+* Unmute Mic - Unmute microphone on HA start/restart. This is helpful for Stream Assist devices which default to muted on HA start
+* Mic device - The microphone entity to unmute on HA start/restart. (example switch.viewassist_living_room_mic)  Only needed if Unmute Mic option is turned on
+
+
+Below is the blueprint that will configure these automations for each device.  Click the link to import the blueprint:
 
 
 [![Open your Home Assistant instance and show the blueprint import dialog with a specific blueprint pre-filled.](https://my.home-assistant.io/badges/blueprint_import.svg)](https://my.home-assistant.io/redirect/blueprint_import/?blueprint_url=https%3A%2F%2Fraw.githubusercontent.com%2Fdinki%2FView-Assist%2Fmain%2FView+Assist+control+automations%2Fblueprint-devicecontrol.yaml)
 
-
+After importing, click on the newly imported blueprint and set the configuration options as detailed above.  Hit save to write out an automation based on that blueprint.  Change the word 'template' in the name to your device name so it can be unique and identifiable.
 
