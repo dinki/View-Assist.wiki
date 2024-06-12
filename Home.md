@@ -22,6 +22,11 @@ https://discord.gg/3WXXfGAf8T
 -----------------
 # Updates
 
+
+## June 11 2024
+
+We are closing in on complete roll out with only a few more items needing to be sorted.  I am pleased to say that support for the project is fantastic with a good number of folks helping out on Discord.  We are growing in number of both Discord users and Youtube subscribers which gives the project more visibility and the number of people lending a hand is growing in turn.  The goal is to have everything rolled out and start pumping out custom sentences and views to expand the capabilities of View Assist.
+
 ##  May 31 2024
 
 All videos and wiki pages are now available for creating the Assist satellite devices using Stream Assist for wake word detection.  At present, someone should be able to go through the wiki and/or Youtube videos and install the components necessary to create a device that will listen for wake word and then action and respond.  Next steps are underway for tying these devices into the View Assist system.  The first video for this was uploaded today with a few more to follow before the complete View Assist configuration series is complete.  We have some good folks beta testing VA on the Discord channel and it is fantastic to see them get their VA system running and the excitement that follows.  More good stuff coming soon.
