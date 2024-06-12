@@ -5,7 +5,7 @@ View Assist devices are created using custom template devices.  These devices co
 Detailed install video:
 https://youtu.be/5RQvzEFfwuY
 
-**An error exists in the video where I do not configure the browser_id attribute.  I have corrected the code below but do know that you must input this value**
+**!!!!! An error exists in the video where I do not configure the browser_id attribute.  I have corrected the code below but do know that you must input this value !!!!!**
 
 # Satellite Custom Device Configuration
 
