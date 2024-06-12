@@ -5,6 +5,8 @@ View Assist devices are created using custom template devices.  These devices co
 Detailed install video:
 https://youtu.be/5RQvzEFfwuY
 
+**An error exists in the video where I do not configure the browser_id attribute.  I have corrected the code below but do know that you must input this value**
+
 # Satellite Custom Device Configuration
 
 Here is an example and definitions for the View Assist devices.  Each additional device would have a separate configuration.    This allows for setting properties for each device that may have a unique condition for that device (eg night mode for a device in a dark room).  These devices are set up in YAML as a template device in configuration.yaml.  Do not include the 'template:' line more than once when setting up additional devices.  The Home Assistant service must be restarted any time a change is made to the configuration.yaml file.
