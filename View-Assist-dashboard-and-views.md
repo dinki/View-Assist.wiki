@@ -101,6 +101,13 @@ Open the Browsermod settings from the Home Assistant sidebar then scroll down to
 * Click '+ Add Browser Setting'
 * Select the browser to configure, then next
 * Toggle the 'Hide header' switch to on then ok
+### Default Dashboard
+* Expand 'Default Dashboard' section
+* Click '+ Add Browser Setting'
+* Select the browser to configure, then next
+* Pick the dashboard 'ViewAssist' then ok
+* Note that if you have an empty 'Home' view you will want to delete it by going to the ViewAssist dashboard, click the pencil in the top right corner, then click the pencil icon next to 'Home' and then select delete view then delete to remove it
+
 
 Repeat this process for all visual View Assist satellite devices
 
