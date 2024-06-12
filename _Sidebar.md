@@ -2,10 +2,12 @@
 * [Home][home]
 * [01 Tablet Satellite Installation][install]
   * [Android Software][android]
-    * [IP Webcam installation and configuration][ipwebcam]
-    * [RtpMic installation and configuration][rtpmic]
-    * [Fully Kiosk installation and configuration][fullykiosk]
-    * [Wallpanel installation and configuration][wall]
+    * Microphone (pick one)
+      * [RtpMic installation and configuration][rtpmic]
+      * [IP Webcam installation and configuration][ipwebcam]
+    * Browser display (pick one)
+      * [Wallpanel installation and configuration][wall]
+      * [Fully Kiosk installation and configuration][fullykiosk]
   * [Home Assistant ][ha]
     * [Assist Pipeline installation and configuration][pipeline]
     * [StreamAssist Extension installation and configuration][streamassist]
