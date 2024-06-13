@@ -5,7 +5,7 @@ We encourage everyone to share their creations so that others might enjoy what y
 
 ## How's the weather
 
-[![Open your Home Assistant instance and show the blueprint import dialog with a specific blueprint pre-filled.](https://my.home-assistant.io/badges/blueprint_import.svg)](https://my.home-assistant.io/redirect/blueprint_import/?blueprint_url=https%3A%2F%2Fraw.githubusercontent.com%2Fdinki%2FView-Assist%2Fmain%2FView+Assist+custom+sentences%2FHows+the+weather%2Fhowstheweather.yaml)
+[![Open your Home Assistant instance and show the blueprint import dialog with a specific blueprint pre-filled.](https://my.home-assistant.io/badges/blueprint_import.svg)](https://my.home-assistant.io/redirect/blueprint_import/?blueprint_url=https%3A%2F%2Fraw.githubusercontent.com%2Fdinki%2FView-Assist%2Fmain%2FView+Assist+custom+sentences%2FHows+the+weather%2Fblueprint-howstheweather.yaml)
 
 * **Description**: Allows user to request current weather conditions and see those conditions and forecast
 * **Usage**:  User says "How's the weather"
