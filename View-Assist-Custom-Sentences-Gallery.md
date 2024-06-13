@@ -11,8 +11,12 @@ We encourage everyone to share their creations so that others might enjoy what y
 * **Usage**:  User says "How's the weather"
 * **Requirements**:
   * **View**:  [Weather view](https://github.com/dinki/View-Assist/wiki/View-Assist-Custom-Views-Gallery#weather)
-  * **Custom sentence automation**:  Not yet available
-  * **Dependencies**:  None
+* **Custom sentence automation**:  Not yet available
+* **Dependencies**:  None
 * **Detailed install**: [Detailed instructions](https://github.com/dinki/View-Assist/tree/main/View%20Assist%20custom%20sentences/Hows%20the%20weather)
 * **Video**:
 
+  <a href="https://www.youtube.com/watch?v=DvKvlPslk6M"><img src="https://img.youtube.com/vi/DvKvlPslk6M/mqdefault.jpg" width="60%"></a>
+
+  Detailed install video:
+  https://youtu.be/DvKvlPslk6M
