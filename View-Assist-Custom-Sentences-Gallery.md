@@ -3,19 +3,16 @@ View Assist is easily extendable by adding custom sentences which provide data t
 We encourage everyone to share their creations so that others might enjoy what you have brought to life.
 
 
-## Wikipedia Search
+## How's the weather
 
-* **Description**: Allows user to search Wikipedia and receive a spoken response and a visual response on satellite devices with a screen
-* **Usage**:  User says "What is [search term]" or "Who is [search term]"
+[![Open your Home Assistant instance and show the blueprint import dialog with a specific blueprint pre-filled.](https://my.home-assistant.io/badges/blueprint_import.svg)](https://my.home-assistant.io/redirect/blueprint_import/?blueprint_url=https%3A%2F%2Fraw.githubusercontent.com%2Fdinki%2FView-Assist%2Fmain%2FView+Assist+custom+sentences%2FHows+the+weather%2Fhowstheweather.yaml)
+
+* **Description**: Allows user to request current weather conditions and see those conditions and forecast
+* **Usage**:  User says "How's the weather"
 * **Requirements**:
-  * **View**:  [Infopic view](https://github.com/dinki/View-Assist/wiki/View-Assist-Custom-Views-Gallery#infopic)
-  * **Custom sentence blueprint**:  Wikisearch <-- link blue print
-  * **Custom sentence automation**:  Wikisearch <-- link automation
-  * **Other**:  wikisearch command <-- link YAML for install
-* **Detailed install**: Detailed instructions <-- link detailed instructions
-* **Screenshot**:
+  * **View**:  [Weather view](https://github.com/dinki/View-Assist/wiki/View-Assist-Custom-Views-Gallery#weather)
+  * **Custom sentence automation**:  Not yet available
+  * **Dependencies**:  None
+* **Detailed install**: [Detailed instructions](https://github.com/dinki/View-Assist/tree/main/View%20Assist%20custom%20sentences/Hows%20the%20weather)
+* **Video**:
 
-   <img src="https://github.com/dinki/View-Assist/assets/2521542/265d0073-0db4-4e60-b293-1b8434991aca" width="480">
-
-
-This page is a mock up and work is being done to refine it
