@@ -25,7 +25,14 @@ Note that for HASSOS users the configuration folder shows up as ```homeassistant
 For more information see the set_state Github page at: https://github.com/xannor/hass_py_set_state
 
 ## Per device display control
-The View Assist display satellites have different modes for how screens are shown on the device and for how long.  This behavior is controlled by an automation.  Each View Assist visual device will need its own control automation.  
+The View Assist display satellites have different modes for how screens are shown on the device and for how long.  This behavior is controlled by an automation.  Each View Assist visual device will need its own control automation.
+
+
+<a href="https://www.youtube.com/watch?v=Vrm4TCotEqA"><img src="https://img.youtube.com/vi/Vrm4TCotEqA/mqdefault.jpg" width="60%"></a>
+
+Detailed install video:
+https://youtu.be/Vrm4TCotEqA
+  
 These are the configuration parameters needed for configuration:
 * Satellite -The View Assist device entity to control (example sensor.viewassist_living_room)
 * Display Device - The browsermod display device used by View Assist (example sensor.browsermod_livingroom_browser_path)
