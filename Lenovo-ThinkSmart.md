@@ -4,6 +4,14 @@ This set up is not for the faint at heart.  You have been warned.  I can give mo
 
 Special thanks to @mattmon and @endlessvoid on their work on this project and their help and listening ear while I got through this.
 
+
+***
+
+**UPDATE** A new ROM was release recently and it has become the preferred ROM.  You may want to consider using it instead of this ROM as the new one has far fewer problems.  See this guide for installing:  https://github.com/pgale/lineage_15.1_Installation_TSV
+
+***
+
+
 Find the original thread here with tons of useful information:
 
 https://community.home-assistant.io/t/is-this-the-perfect-standalone-tablet-for-ha/658422
