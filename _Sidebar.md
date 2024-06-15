@@ -20,6 +20,7 @@
   * Showcase Gallery
     * [Custom Views][gallery_view]
     * [Custom Sentences][gallery_sentences]
+  * [Wishlist/Requests][wishlist]
 * 03 Supported Devices
   * [Lenovo ThinkSmart Experimental][thinksmart]
   * ESPHome Voice Satellite
@@ -51,3 +52,4 @@
 [control]: https://github.com/dinki/View-Assist/wiki/View-Assist-control-automations
 [gallery_view]: https://github.com/dinki/View-Assist/wiki/View-Assist-Custom-Views-Gallery
 [gallery_sentences]:https://github.com/dinki/View-Assist/wiki/View-Assist-Custom-Sentences-Gallery
+[wishlist]:https://github.com/dinki/View-Assist/wiki/Wishlist
