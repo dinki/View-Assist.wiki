@@ -1,6 +1,5 @@
-This page will serve as a wishlist for add on features.  Feel free to add to the discussion for items you might like to add to the list
+This page will serve as a wishlist for add on features.  Feel free to add to the [discussion for items you might like to add](https://github.com/dinki/View-Assist/discussions/19) to the list.  Feel free to use this for ideas where you can help.  Once you have something please create an issue and post your work for review.  I will be turning on the ability to make PRs soon.
 
-https://github.com/dinki/View-Assist/discussions/19
 
 ## Wishlist
 * Tell me the time *
@@ -26,10 +25,13 @@ https://github.com/dinki/View-Assist/discussions/19
 * Some sort of visual notice when I am on a Teams call/meeting so family can not be their normal selves
 * Show sports scores when asked
 * How do you say 'word or phrase' in Spanish/German/French/etc
-* How do you spell 'word'
 * Basic math *
 * Repeat what you just said
 * Show [Viewname] *
+* [Dictate messages to be sent to HA mobile devices](https://github.com/dinki/View-Assist/discussions/19#discussioncomment-9745565)
+* Unit conversions
+* Math functions * Basic functionality done
+* How do you spell [WORD] *
 
 Items with asterisks are either fully or partially written but have not been released.  
 
