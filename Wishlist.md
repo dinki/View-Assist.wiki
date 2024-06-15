@@ -25,7 +25,6 @@ This page will serve as a wishlist for add on features.  Feel free to add to the
 * Some sort of visual notice when I am on a Teams call/meeting so family can not be their normal selves
 * Show sports scores when asked
 * How do you say 'word or phrase' in Spanish/German/French/etc
-* Basic math *
 * Repeat what you just said
 * Show [Viewname] *
 * [Dictate messages to be sent to HA mobile devices](https://github.com/dinki/View-Assist/discussions/19#discussioncomment-9745565)
