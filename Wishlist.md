@@ -35,4 +35,4 @@ Items with asterisks are either fully or partially written but have not been rel
 
 # Completed
 
-* Tell me the weather:  [How's the weather[(https://github.com/dinki/View-Assist/tree/main/View%20Assist%20custom%20sentences/Hows%20the%20weather)
+* Tell me the weather:  [How's the weather](https://github.com/dinki/View-Assist/tree/main/View%20Assist%20custom%20sentences/Hows%20the%20weather)
