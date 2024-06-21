@@ -39,8 +39,14 @@ To configure Stream Assist:
 
 https://pixabay.com/sound-effects/system-notification-199277/
 
-Enter this value to add it to your configuration 
+Enter this value to add it to your configuration:
+ 
 ```media-source://media_source/local/system-notification-199277.mp3```
+
+Docker users may need to modify their paths like this:
+
+```media-source://media_source/media/system-notification-199277.mp3```
+
 --------
 
 For help finding your tablet's IP address, see this guide:  https://github.com/dinki/View-Assist/wiki/Find-IP-of-Android-device
