@@ -14,8 +14,7 @@ All views can be added using the instructions found here: https://github.com/din
 * **Special Requirements**: A background image will need to be upload to the HA server and the view code modified to use it
 * **Screenshot**:
 
-   <img src="https://github.com/dinki/View-Assist/assets/2521542/beb7354d-a08b-457f-9a5f-2394414c7367" width="480">
-
+   <img src="https://github.com/dinki/View-Assist/assets/2521542/4509a056-4244-46b4-8405-21e7ef69823b" width="480">
 
 
 ## Info
@@ -28,7 +27,9 @@ All views can be added using the instructions found here: https://github.com/din
 * **Special Requirements**: A background image will need to be upload to the HA server and the view code modified to use it
 * **Screenshot**:
 
-   <img src="https://github.com/dinki/View-Assist/assets/2521542/056216f9-1280-4007-8371-9632b7b75407" width="480">
+   <img src="https://github.com/dinki/View-Assist/assets/2521542/d89f691a-cc4b-45c4-8d21-7010c6f802b7" width="480">
+
+
 
 ## Infopic
 
@@ -53,5 +54,6 @@ All views can be added using the instructions found here: https://github.com/din
 * **Special Requirements**: User must have a forecast entity and set it in the variables section
 * **Screenshot**:
 
-   <img src="https://github.com/dinki/View-Assist/assets/2521542/c17c9c82-9de3-4caf-9696-917f36c890f8" width="480">
+   <img src="https://github.com/dinki/View-Assist/assets/2521542/9c8d2ded-23b6-4e5b-86ca-bf51c5931210" width="480">
+
 
