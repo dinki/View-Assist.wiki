@@ -23,7 +23,7 @@ All views can be added using the instructions found here: https://github.com/din
 * **Defaultname**:  info
 * **Current Version**: v1.0.0
 * **View Code**: [Click to view](https://raw.githubusercontent.com/dinki/View-Assist/main/View%20Assist%20dashboard%20and%20views/views/info/info.yaml)
-* **Detailed install**: Detailed instructions <-- link detailed instructions
+* **Detailed install**: [Detailed instructions](https://github.com/dinki/View-Assist/tree/main/View%20Assist%20dashboard%20and%20views/views/info)
 * **Special Requirements**: A background image will need to be upload to the HA server and the view code modified to use it
 * **Screenshot**:
 
@@ -37,7 +37,7 @@ All views can be added using the instructions found here: https://github.com/din
 * **Defaultname**:  infoview
 * **Current Version**: v1.0.0
 * **View Code**: [Click to view](https://raw.githubusercontent.com/dinki/View-Assist/main/View%20Assist%20dashboard%20and%20views/views/infopic/infopic.yaml)
-* **Detailed install**: Detailed instructions <-- link detailed instructions
+* **Detailed install**: [Detailed instructions](https://github.com/dinki/View-Assist/tree/main/View%20Assist%20dashboard%20and%20views/views/infopic)
 * **Special Requirements**: A background image will need to be upload to the HA server and the view code modified to use it
 * **Screenshot**:
 
