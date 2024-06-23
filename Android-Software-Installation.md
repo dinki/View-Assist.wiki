@@ -5,7 +5,7 @@ The following Android software have been tested and found to be working.  You wi
 
 ## Microphone input:
 
-**IP Webcam** https://play.google.com/store/apps/details?id=com.pas.webcam
+**IP Webcam** (Recommended - use audio only) https://play.google.com/store/apps/details?id=com.pas.webcam
 
 or 
 
