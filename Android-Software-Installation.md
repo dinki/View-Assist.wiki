@@ -3,7 +3,7 @@ An Android device is used for the display, voice input, and audio output.  The d
 
 The following Android software have been tested and found to be working.  You will need to pick one from each of the microphone input and browser display  categories.
 
-## Microphone input:
+## Microphone input (Pick one):
 
 **IP Webcam** (Recommended - use audio only) https://play.google.com/store/apps/details?id=com.pas.webcam
 
@@ -11,7 +11,7 @@ or
 
 **RtpMic** https://play.google.com/store/apps/details?id=com.rtpmic&hl=en_US&gl=US
 
-## Browser display:
+## Browser display (Pick one):
 
 **Fully Kiosk Browser & Lockdown**  https://play.google.com/store/apps/details?id=de.ozerov.fully
 
