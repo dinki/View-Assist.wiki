@@ -8,4 +8,10 @@ Optional Permissions ->
 Power management ->
 * Turn on 'Disable notification' and 'Stream on device boot' 
 
-This will allow for the IP Webcam app to stream audio/video to Stream Assist via RTSP.  This stream can also be used with HA as a webcam if you like as well.  I have not explored audio only streaming using this app but did note that Stream Assist may not work if video is not present.  You can lower resolution settings in the 'Video Prefences' section if you are not interested in consuming the video for other purposes and want to reduce bandwidth.
+This will allow for the IP Webcam app to stream audio/video to Stream Assist via RTSP.  This stream can also be used with HA as a webcam if you like as well.  
+
+~I have not explored audio only streaming using this app but did note that Stream Assist may not work if video is not present.  You can lower resolution settings in the 'Video Prefences' section if you are not interested in consuming the video for other purposes and want to reduce bandwidth.~
+
+User @N2CR has found a working config path for using audio streaming only.  To enable go to:
+Misc -> Audio mode
+* Audio only
