@@ -33,7 +33,8 @@ To configure Stream Assist:
 * Give the device a name (eg streamassist-livingroom)
 * Enter the Stream URL for the microphone software you are using being sure to replace the example IP address with your IP tablet device's IP address
   * Example format for RTPMic ```rtp://192.168.0.152:55555```
-  * Example format for IPWebcam ```rtsp://192.168.0.152:8080/h264_ulaw.sdp```
+  * Example format for IPWebcam video and audio ```rtsp://192.168.0.152:8080/h264_ulaw.sdp```
+  * Example format for IPWebcam audio only ```http://192.168.0.152:8080/audio.wav```
 * The media player device should be set to the device you'd like the audio to play from.  I am using the media player device exposed from Fully Kiosk (eg media_player.tabletfullkiosk )
 * You can choose a sound effect to alert when Assist is expecting a command.  You can find many free sound effects at Pixabay.  Here is one you may like.  Pixabay has tons of free sounds.  The one I chose for testing is:
 
