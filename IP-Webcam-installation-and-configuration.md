@@ -1,9 +1,17 @@
-**IP Webcam** is used to stream the audio from the Android device to the HA server.  Download and install the app.  Scroll down and start server.  Allow all permissions
+**IP Webcam** is used to stream the audio from the Android device to the HA server.  
+
+<a href="https://www.youtube.com/watch?v=-7cHfqZMa1c"><img src="https://img.youtube.com/vi/-7cHfqZMa1c/mqdefault.jpg" width="60%"></a>
+
+Detailed install video:
+https://youtu.be/-7cHfqZMa1c
+
+Download and install the app.  Scroll down and start server.  Allow all permissions
 
 Enter the settings page and set:
 
 Optional Permissions -> 
 * Allow streaming in background   Accept Android system permissions
+* Show camera overlay  Turn off
   
 Power management ->
 * Turn on 'Disable notification' and 'Stream on device boot' 
