@@ -1,4 +1,4 @@
-**RtpMic** is used to stream the audio from the Android device to the HA server.  It is the preferred application for using with Stream Assist if it is available on your Android device.  This is app appears to work faster than the IPWeb Cam app as it is not also streaming video.
+**RtpMic** is used to stream the audio from the Android device to the HA server.  
 
 <a href="https://www.youtube.com/watch?v=SkyErx7TE30"><img src="https://img.youtube.com/vi/SkyErx7TE30/mqdefault.jpg" width="60%"></a>
 
