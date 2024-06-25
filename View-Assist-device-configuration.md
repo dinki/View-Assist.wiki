@@ -18,8 +18,8 @@ template:
       state: ""
       attributes:
         type: view_audio
-        mic_device: "sensor.streamassist-livingroom_stt"
-        mediaplayer_device: "media_player.browsermod-livingroom"
+        mic_device: "sensor.streamassist_livingroom_stt"
+        mediaplayer_device: "media_player.browsermod_livingroom"
         display_device: "sensor.browsermod-livingroom_browser_path"
         browser_id: "ViewAssist-livingroom"
         timer_device: "timer.viewassist-livingroom"
@@ -69,9 +69,9 @@ group:
   viewassist_satellites:
     name: View Assist Satellites
     entities:
-      - sensor.viewassist-livingroom
-      - sensor.viewassist-kitchen
-      - sensor.viewassist-bedroom
+      - sensor.viewassist_livingroom
+      - sensor.viewassist_kitchen
+      - sensor.viewassist_bedroom
 ```
 
 The group configuration must be reloaded after any edits by way of Home Assistant restart. **Do not create this group as helper from the Home Assistant GUI.  It will not work and you will have problems.**
