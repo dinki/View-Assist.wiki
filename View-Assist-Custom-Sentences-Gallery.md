@@ -10,7 +10,8 @@ We encourage everyone to share their creations so that others might enjoy what y
 * **Usage**:  User says "Broadcast" plus the message to broadcast
 * **Requirements**:
   * **View**:  [Info view](https://github.com/dinki/View-Assist/wiki/View-Assist-Custom-Views-Gallery#info)
-  * **Extensions**: Chime TTS 
+  * **Integrations**: Chime TTS [video](https://youtu.be/yU4H2-o66lI) [project page](https://nimroddolev.github.io/chime_tts/docs/quick-start/installing-chime-tts), Google Translate TTS [YAML Code]() [HA page](https://www.home-assistant.io/integrations/google_translate/)
+
 * **Custom sentence automation**:  [Raw Code](https://raw.githubusercontent.com/dinki/View-Assist/main/View%20Assist%20custom%20sentences/Broadcast/broadcast.yaml)
 * **Detailed install**: [Detailed instructions](https://github.com/dinki/View-Assist/tree/main/View%20Assist%20custom%20sentences/Broadcast)
 * **Video**:
