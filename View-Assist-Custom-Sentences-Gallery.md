@@ -10,7 +10,7 @@ We encourage everyone to share their creations so that others might enjoy what y
 * **Usage**:  User says "Broadcast" plus the message to broadcast
 * **Requirements**:
   * **View**:  [Info view](https://github.com/dinki/View-Assist/wiki/View-Assist-Custom-Views-Gallery#info)
-  * **Extensions **: Chime TTS 
+  * **Extensions**: Chime TTS 
 * **Custom sentence automation**:  [Raw Code](https://raw.githubusercontent.com/dinki/View-Assist/main/View%20Assist%20custom%20sentences/Broadcast/broadcast.yaml)
 * **Detailed install**: [Detailed instructions](https://github.com/dinki/View-Assist/tree/main/View%20Assist%20custom%20sentences/Broadcast)
 * **Video**:
