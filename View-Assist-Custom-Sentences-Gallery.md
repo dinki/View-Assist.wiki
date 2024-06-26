@@ -2,6 +2,19 @@ View Assist is easily extendable by adding custom sentences which provide data t
 
 We encourage everyone to share their creations so that others might enjoy what you have brought to life.
 
+## Broadcast
+
+[![Open your Home Assistant instance and show the blueprint import dialog with a specific blueprint pre-filled.](https://my.home-assistant.io/badges/blueprint_import.svg)](https://my.home-assistant.io/redirect/blueprint_import/?blueprint_url=https%3A%2F%2Fraw.githubusercontent.com%2Fdinki%2FView-Assist%2Fmain%2FView+Assist+custom+sentences%2FBroadcast%2Fblueprint-broadcast.yaml)
+
+* **Description**: This custom sentence will sound an alert sound and broadcast an audio message to all View Assist satellites that are not in do not disturb mode.  The text version of the message will appear on the screens of all View Assist satellites with displays that are not in hold mode.
+* **Usage**:  User says "Broadcast" plus the message to broadcast
+* **Requirements**:
+  * **View**:  [Info view](https://github.com/dinki/View-Assist/wiki/View-Assist-Custom-Views-Gallery#info)
+  * **Extensions **: Chime TTS 
+* **Custom sentence automation**:  [Raw Code](https://raw.githubusercontent.com/dinki/View-Assist/main/View%20Assist%20custom%20sentences/Broadcast/broadcast.yaml)
+* **Detailed install**: [Detailed instructions](https://github.com/dinki/View-Assist/tree/main/View%20Assist%20custom%20sentences/Broadcast)
+* **Video**:
+
 
 ## How's the weather
 
@@ -12,7 +25,6 @@ We encourage everyone to share their creations so that others might enjoy what y
 * **Requirements**:
   * **View**:  [Weather view](https://github.com/dinki/View-Assist/wiki/View-Assist-Custom-Views-Gallery#weather)
 * **Custom sentence automation**:  Not yet available
-* **Dependencies**:  None
 * **Detailed install**: [Detailed instructions](https://github.com/dinki/View-Assist/tree/main/View%20Assist%20custom%20sentences/Hows%20the%20weather)
 * **Video**:
 
