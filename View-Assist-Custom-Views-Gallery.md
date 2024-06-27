@@ -44,6 +44,18 @@ All views can be added using the instructions found here: https://github.com/din
    <img src="https://github.com/dinki/View-Assist/assets/2521542/265d0073-0db4-4e60-b293-1b8434991aca" width="480">
 
 
+## List
+* **Description**: Provides a view for presenting Home Assistant todo list entities
+* **Defaultname**:  list
+* **Current Version**: v1.0.0
+* **View Code**: [Click to view](https://raw.githubusercontent.com/dinki/View-Assist/main/View%20Assist%20dashboard%20and%20views/views/list/list.yaml)
+* **Detailed install**: [Detailed instructions](https://github.com/dinki/View-Assist/tree/main/View%20Assist%20dashboard%20and%20views/views/list)
+* **Special Requirements**: User must provide background image
+* **Screenshot**:
+
+   <img src="https://github.com/dinki/View-Assist/assets/2521542/f99afd0c-244e-4776-a028-e5925f7df047" width="480">
+
+
 ## Weather
 
 * **Description**: Provides a view for presenting weather forecast and current conditions
