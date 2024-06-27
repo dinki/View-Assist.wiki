@@ -27,7 +27,7 @@ All views can be added using the instructions found here: https://github.com/din
 * **Special Requirements**: A background image will need to be upload to the HA server and the view code modified to use it
 * **Screenshot**:
 
-   <img src="https://github.com/dinki/View-Assist/assets/2521542/08f417d4-7232-41b9-acdd-3282f1534866" width="480">
+   <img src="https://github.com/dinki/View-Assist/assets/2521542/0bad5a9e-a9e5-43eb-bb85-11b90278840e" width="480">
 
 
 
