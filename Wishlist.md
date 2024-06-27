@@ -6,11 +6,10 @@ This page will serve as a wishlist for add on features.  Feel free to add to the
 * Tell me if it will rain today or tomorrow *
 * Play Spotify (Music Assistant) *
 * Play Tunein Radio stations (Music Assistant) *
-* Make broadcast announcements to all speakers *
 * Do general knowledge search (limited through Wikipedia) *
 * Drop in to another satellite device(s) and have a conversation like an intercom
 * Show security cameras *
-* Add/remove items from shopping list (add works but not remove) half *
+* Add/remove/show items from shopping list * Releasing soon
 * Announce when washer/dryer are done, alarm is set, etc *
 * Resume music playback after announcements
 * Ability to put device in do not disturb mode *
@@ -37,3 +36,4 @@ Items with asterisks are either fully or partially written but have not been rel
 # Completed
 
 * Tell me the weather:  [How's the weather](https://github.com/dinki/View-Assist/tree/main/View%20Assist%20custom%20sentences/Hows%20the%20weather)
+* Make broadcast announcements to all speakers: [Broadcast](https://github.com/dinki/View-Assist/tree/main/View%20Assist%20custom%20sentences/Broadcast)
