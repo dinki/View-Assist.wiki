@@ -30,6 +30,7 @@ This page will serve as a wishlist for add on features.  Feel free to add to the
 * Unit conversions
 * Math functions * Basic functionality done
 * How do you spell [WORD] *
+* View and add calendar events
 
 Items with asterisks are either fully or partially written but have not been released.  
 
