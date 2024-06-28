@@ -29,7 +29,6 @@ This page will serve as a wishlist for add on features.  Feel free to add to the
 * [Dictate messages to be sent to HA mobile devices](https://github.com/dinki/View-Assist/discussions/19#discussioncomment-9745565)
 * Unit conversions
 * Math functions * Basic functionality done
-* How do you spell [WORD] *
 * View and add calendar events
 
 Items with asterisks are either fully or partially written but have not been released.  
@@ -38,3 +37,4 @@ Items with asterisks are either fully or partially written but have not been rel
 
 * Tell me the weather:  [How's the weather](https://github.com/dinki/View-Assist/tree/main/View%20Assist%20custom%20sentences/Hows%20the%20weather)
 * Make broadcast announcements to all speakers: [Broadcast](https://github.com/dinki/View-Assist/tree/main/View%20Assist%20custom%20sentences/Broadcast)
+* How do you spell [WORD] : [Spell a Word](https://github.com/dinki/View-Assist/tree/main/View%20Assist%20custom%20sentences/Spell%20a%20Word)
