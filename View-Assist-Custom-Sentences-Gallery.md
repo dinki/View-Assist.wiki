@@ -51,3 +51,7 @@ We encourage everyone to share their creations so that others might enjoy what y
 * **Detailed install**: [Detailed instructions](https://github.com/dinki/View-Assist/tree/main/View%20Assist%20custom%20sentences/Spell%20a%20Word)
 * **Video**:
 
+  <a href="https://www.youtube.com/watch?v=dwpyLqngCM8"><img src="https://img.youtube.com/vi/dwpyLqngCM8/mqdefault.jpg" width="60%"></a>
+
+  Detailed install video:
+  https://youtu.be/dwpyLqngCM8
