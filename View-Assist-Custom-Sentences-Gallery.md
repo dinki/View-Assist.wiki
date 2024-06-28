@@ -36,3 +36,18 @@ We encourage everyone to share their creations so that others might enjoy what y
 
   Detailed install video:
   https://youtu.be/DvKvlPslk6M
+
+
+## Spell a Word
+
+[![Open your Home Assistant instance and show the blueprint import dialog with a specific blueprint pre-filled.](https://my.home-assistant.io/badges/blueprint_import.svg)](https://my.home-assistant.io/redirect/blueprint_import/?blueprint_url=https%3A%2F%2Fraw.githubusercontent.com%2Fdinki%2FView-Assist%2Fmain%2FView+Assist+custom+sentences%2FSpell+a+Word%2Fblueprint-spellaword.yaml)
+
+
+* **Description**: Allows user to ask for the spelling of a word or phrase and Assist will spell the word and show the spelling
+* **Usage**:  User says "How do you spell [WORD]"
+* **Requirements**:
+  * **View**: [Info view](https://github.com/dinki/View-Assist/wiki/View-Assist-Custom-Views-Gallery#info)
+* **Custom sentence automation**:  [Raw code](https://raw.githubusercontent.com/dinki/View-Assist/main/View%20Assist%20custom%20sentences/Spell%20a%20Word/spellaword.yaml)
+* **Detailed install**: [Detailed instructions](https://github.com/dinki/View-Assist/tree/main/View%20Assist%20custom%20sentences/Spell%20a%20Word)
+* **Video**:
+
