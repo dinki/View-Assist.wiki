@@ -2,7 +2,6 @@ This page will serve as a wishlist for add on features.  Feel free to add to the
 
 
 ## Wishlist
-* Tell me the time *
 * Tell me if it will rain today or tomorrow *
 * Play Spotify (Music Assistant) *
 * Play Tunein Radio stations (Music Assistant) *
@@ -38,3 +37,4 @@ Items with asterisks are either fully or partially written but have not been rel
 * Make broadcast announcements to all speakers: [Broadcast](https://github.com/dinki/View-Assist/tree/main/View%20Assist%20custom%20sentences/Broadcast)
 * How do you spell [WORD] : [Spell a Word](https://github.com/dinki/View-Assist/tree/main/View%20Assist%20custom%20sentences/Spell%20a%20Word)
 * Respond when I say thank you : [Thank You](https://github.com/dinki/View-Assist/tree/main/View%20Assist%20custom%20sentences/Thank%20You)
+* Tell me the time : [What is the Time](https://github.com/dinki/View-Assist/tree/main/View%20Assist%20custom%20sentences/What%20time%20is%20it)
