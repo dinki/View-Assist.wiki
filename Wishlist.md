@@ -19,7 +19,6 @@ This page will serve as a wishlist for add on features.  Feel free to add to the
 * Set alarm on individual devices (working but no snooze) half *
 * Set reminder on individual devices (working but no display yet) half *
 * Tell me a joke *
-* Respond when I say thank you *
 * Dim screen for sleeping but make clock still visible *
 * Some sort of visual notice when I am on a Teams call/meeting so family can not be their normal selves
 * Show sports scores when asked
@@ -38,3 +37,4 @@ Items with asterisks are either fully or partially written but have not been rel
 * Tell me the weather:  [How's the weather](https://github.com/dinki/View-Assist/tree/main/View%20Assist%20custom%20sentences/Hows%20the%20weather)
 * Make broadcast announcements to all speakers: [Broadcast](https://github.com/dinki/View-Assist/tree/main/View%20Assist%20custom%20sentences/Broadcast)
 * How do you spell [WORD] : [Spell a Word](https://github.com/dinki/View-Assist/tree/main/View%20Assist%20custom%20sentences/Spell%20a%20Word)
+* Respond when I say thank you : [Thank You](https://github.com/dinki/View-Assist/tree/main/View%20Assist%20custom%20sentences/Thank%20You)
