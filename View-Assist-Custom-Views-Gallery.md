@@ -53,7 +53,8 @@ All views can be added using the instructions found here: https://github.com/din
 * **Special Requirements**: User must provide background image
 * **Screenshot**:
 
-   <img src="https://github.com/dinki/View-Assist/assets/2521542/f99afd0c-244e-4776-a028-e5925f7df047" width="480">
+   <img src="https://github.com/dinki/View-Assist/assets/2521542/ffed86a1-2411-4c1f-bb14-118e6fda2c96" width="480">
+
 
 
 ## Weather
