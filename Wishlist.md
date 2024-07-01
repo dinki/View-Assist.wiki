@@ -30,6 +30,7 @@ This page will serve as a wishlist for add on features.  Feel free to add to the
 * View and add calendar events
 * Calculate foreign currencies to euro/USD/etc
 * Asking for weather at specific city
+* Photo frame [photodash](https://github.com/apop880/photodash) [ha Google photos](https://github.com/Daanoz/ha-google-photos) [random](https://picsum.photos/)
 
 Items with asterisks are either fully or partially written but have not been released.  
 
