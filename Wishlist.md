@@ -28,6 +28,8 @@ This page will serve as a wishlist for add on features.  Feel free to add to the
 * Unit conversions
 * Math functions * Basic functionality done
 * View and add calendar events
+* Calculate foreign currencies to euro/USD/etc
+* Asking for weather at specific city
 
 Items with asterisks are either fully or partially written but have not been released.  
 
