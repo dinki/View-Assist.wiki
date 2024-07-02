@@ -16,7 +16,6 @@
   * [View Assist device configuration][vadevice]
   * [Dashboard and Views][dashboardviews]
   * [Control Automations][control]
-  * Custom Sentences
   * Showcase Gallery
     * [Custom Views][gallery_view]
     * [Custom Sentences][gallery_sentences]
