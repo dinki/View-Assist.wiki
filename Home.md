@@ -17,12 +17,14 @@ UDPATE:  I've been made aware of a really cool device and I've been working on g
 Join the View Assist Discord:
 https://discord.gg/3WXXfGAf8T
 
-**This Wiki is a work in progress with more information to come.  This notice will be removed when everything is fully documented.  Please excuse the mess until then**
 
 -----------------
 # Updates
 
+## July 2 2024
 
+Our rollout for core functionality has been completed and I am happy to report that the number of users using View Assist is growing every day.  Our Discord server continues to offer great support on both the hardware side (TSV in particular), troubleshooting, and development. We are currently working on additional functionality through additional views and custom sentence blueprints.  Stay tuned for more!
+ 
 ## June 11 2024
 
 We are closing in on complete roll out with only a few more items needing to be sorted.  I am pleased to say that support for the project is fantastic with a good number of folks helping out on Discord.  We are growing in number of both Discord users and Youtube subscribers which gives the project more visibility and the number of people lending a hand is growing in turn.  The goal is to have everything rolled out and start pumping out custom sentences and views to expand the capabilities of View Assist.
