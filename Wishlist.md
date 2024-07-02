@@ -8,7 +8,6 @@ This page will serve as a wishlist for add on features.  Feel free to add to the
 * Do general knowledge search (limited through Wikipedia) *
 * Drop in to another satellite device(s) and have a conversation like an intercom
 * Show security cameras *
-* Add/remove/show items from shopping list * Releasing soon
 * Announce when washer/dryer are done, alarm is set, etc *
 * Resume music playback after announcements
 * Ability to put device in do not disturb mode *
@@ -41,3 +40,4 @@ Items with asterisks are either fully or partially written but have not been rel
 * How do you spell [WORD] : [Spell a Word](https://github.com/dinki/View-Assist/tree/main/View%20Assist%20custom%20sentences/Spell%20a%20Word)
 * Respond when I say thank you : [Thank You](https://github.com/dinki/View-Assist/tree/main/View%20Assist%20custom%20sentences/Thank%20You)
 * Tell me the time : [What is the Time](https://github.com/dinki/View-Assist/tree/main/View%20Assist%20custom%20sentences/What%20time%20is%20it)
+* Add/remove/show items from shopping list : [List Management](https://github.com/dinki/View-Assist/tree/main/View%20Assist%20custom%20sentences/List%20Management)
