@@ -2,7 +2,7 @@
 
 View Assist provides visual feedback for the Home Assistant Assist voice assistant using a collection of different automations, custom sentences, scripts, and extensions with the view being displayed on any Android device.  The project is at proof-of-concept (POC) phase but is fully functional.  
 
-<a href="https://www.youtube.com/watch?v=I-TejfwZi5g"><img src="https://img.youtube.com/vi/I-TejfwZi5g/mqdefault.jpg" width="60%"></a>
+<a href="https://www.youtube.com/watch?v=t0jG4LZzKqs"><img src="https://img.youtube.com/vi/t0jG4LZzKqs/mqdefault.jpg" width="60%"></a>
 
 ^^^ Click for demo video on Youtube ^^^
 
