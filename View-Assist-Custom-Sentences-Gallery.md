@@ -69,3 +69,7 @@ We encourage everyone to share their creations so that others might enjoy what y
 * **Detailed install**: [Detailed instructions](https://github.com/dinki/View-Assist/tree/main/View%20Assist%20custom%20sentences/List%20Management)
 * **Video**:
 
+  <a href="https://www.youtube.com/watch?v=h6WmQ7LiO_0"><img src="https://img.youtube.com/vi/h6WmQ7LiO_0/mqdefault.jpg" width="60%"></a>
+
+  Detailed install video:
+  https://youtu.be/h6WmQ7LiO_0
