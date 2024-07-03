@@ -40,4 +40,4 @@ Items with asterisks are either fully or partially written but have not been rel
 * Respond when I say thank you : [Thank You](https://github.com/dinki/View-Assist/tree/main/View%20Assist%20custom%20sentences/Thank%20You)
 * Tell me the time : [What is the Time](https://github.com/dinki/View-Assist/tree/main/View%20Assist%20custom%20sentences/What%20time%20is%20it)
 * Add/remove/show items from shopping list : [List Management](https://github.com/dinki/View-Assist/tree/main/View%20Assist%20custom%20sentences/List%20Management)
-* Show recipes (Mealie) and any other website by voice [Show Webpage](https://github.com/dinki/View-Assist/tree/main/View%20Assist%20custom%20sentences/Show%20Webpage)
+* Show recipes (Mealie) and any other website by voice : [Show Webpage](https://github.com/dinki/View-Assist/tree/main/View%20Assist%20custom%20sentences/Show%20Webpage)
