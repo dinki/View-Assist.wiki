@@ -13,7 +13,6 @@ This page will serve as a wishlist for add on features.  Feel free to add to the
 * Ability to put device in do not disturb mode *
 * Show traffic conditions and travel time for commute *
 * Set thermostat by saying I'm cold/I'm hot
-* Show recipes (Mealie) and any other website by voice *
 * Set alarm on individual devices (working but no snooze) half *
 * Set reminder on individual devices (working but no display yet) half *
 * Tell me a joke *
@@ -41,3 +40,4 @@ Items with asterisks are either fully or partially written but have not been rel
 * Respond when I say thank you : [Thank You](https://github.com/dinki/View-Assist/tree/main/View%20Assist%20custom%20sentences/Thank%20You)
 * Tell me the time : [What is the Time](https://github.com/dinki/View-Assist/tree/main/View%20Assist%20custom%20sentences/What%20time%20is%20it)
 * Add/remove/show items from shopping list : [List Management](https://github.com/dinki/View-Assist/tree/main/View%20Assist%20custom%20sentences/List%20Management)
+* Show recipes (Mealie) and any other website by voice [Show Webpage](https://github.com/dinki/View-Assist/tree/main/View%20Assist%20custom%20sentences/Show%20Webpage)
