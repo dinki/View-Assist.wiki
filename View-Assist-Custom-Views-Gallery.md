@@ -70,3 +70,20 @@ All views can be added using the instructions found here: https://github.com/din
    <img src="https://github.com/dinki/View-Assist/assets/2521542/9c8d2ded-23b6-4e5b-86ca-bf51c5931210" width="480">
 
 
+## Webpage
+
+* **Description**: Provides a view for presenting web based views
+* **Defaultname**:  webpage
+* **Current Version**: v1.0.0
+* **View Code**: [Click to view](https://raw.githubusercontent.com/dinki/View-Assist/main/View%20Assist%20dashboard%20and%20views/views/webpage/webpage.yaml)
+* **Detailed install**: [Detailed instructions](https://github.com/dinki/View-Assist/tree/main/View%20Assist%20dashboard%20and%20views/views/webpage)
+* **Special Requirements**: User must use  Show Webpage blueprint or similar to set the website url
+* **Screenshot**:
+
+   <img src="https://github.com/dinki/View-Assist/assets/2521542/c0e825bc-9b46-4e3f-91ae-2f9f28b89ec1" width="480">
+
+
+
+
+
+
