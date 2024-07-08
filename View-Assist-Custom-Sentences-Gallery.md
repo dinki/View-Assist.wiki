@@ -1,4 +1,4 @@
-View Assist is easily extendable by adding custom sentences which provide data to different custom views.  On this page you will find a gallery of premade custom sentences.  You will find links to the requirements and installation instructions.  Blueprints have been made available for easy installation and full automation YAML files are also provided for those who would like more control.  All custom sentence blueprint/automations require that Stream Assist user have version 2.1.0 or greater.
+View Assist is easily extendable by adding custom sentences which provide data to different custom views.  On this page you will find a gallery of premade custom sentences.  You will find links to the requirements and installation instructions.  Blueprints have been made available for easy installation.  All custom sentence blueprint require that Stream Assist user have version 2.1.0 or greater.
 
 We encourage everyone to share their creations so that others might enjoy what you have brought to life.
 
@@ -11,8 +11,6 @@ We encourage everyone to share their creations so that others might enjoy what y
 * **Requirements**:
   * **View**:  [Info view](https://github.com/dinki/View-Assist/wiki/View-Assist-Custom-Views-Gallery#info)
   * **Integrations**: Chime TTS [video](https://youtu.be/yU4H2-o66lI) [project page](https://nimroddolev.github.io/chime_tts/docs/quick-start/installing-chime-tts), Google Translate TTS [YAML Code](https://github.com/dinki/View-Assist/tree/main/View%20Assist%20custom%20sentences/Broadcast#google-translate-configuration) [HA page](https://www.home-assistant.io/integrations/google_translate/)
-
-* **Custom sentence automation**:  [Raw Code](https://raw.githubusercontent.com/dinki/View-Assist/main/View%20Assist%20custom%20sentences/Broadcast/broadcast.yaml)
 * **Detailed install**: [Detailed instructions](https://github.com/dinki/View-Assist/tree/main/View%20Assist%20custom%20sentences/Broadcast)
 * **Video**:
 
@@ -28,7 +26,6 @@ We encourage everyone to share their creations so that others might enjoy what y
 * **Usage**:  User says "How's the weather"
 * **Requirements**:
   * **View**:  [Weather view](https://github.com/dinki/View-Assist/wiki/View-Assist-Custom-Views-Gallery#weather)
-* **Custom sentence automation**:  Not yet available
 * **Detailed install**: [Detailed instructions](https://github.com/dinki/View-Assist/tree/main/View%20Assist%20custom%20sentences/Hows%20the%20weather)
 * **Video**:
 
@@ -47,7 +44,6 @@ We encourage everyone to share their creations so that others might enjoy what y
 * **Usage**:  User says "How do you spell [WORD]"
 * **Requirements**:
   * **View**: [Info view](https://github.com/dinki/View-Assist/wiki/View-Assist-Custom-Views-Gallery#info)
-* **Custom sentence automation**:  [Raw code](https://raw.githubusercontent.com/dinki/View-Assist/main/View%20Assist%20custom%20sentences/Spell%20a%20Word/spellaword.yaml)
 * **Detailed install**: [Detailed instructions](https://github.com/dinki/View-Assist/tree/main/View%20Assist%20custom%20sentences/Spell%20a%20Word)
 * **Video**:
 
@@ -65,7 +61,6 @@ We encourage everyone to share their creations so that others might enjoy what y
 * **Usage**:  User says "Add bread to my shopping list", "Remove eggs from shopping list", "Show me my shopping list", etc
 * **Requirements**:
   * **View**: [List](https://github.com/dinki/View-Assist/wiki/View-Assist-Custom-Views-Gallery#info)
-* **Custom sentence automation**:  [Raw code]()
 * **Detailed install**: [Detailed instructions](https://github.com/dinki/View-Assist/tree/main/View%20Assist%20custom%20sentences/List%20Management)
 * **Video**:
 
@@ -73,3 +68,15 @@ We encourage everyone to share their creations so that others might enjoy what y
 
   Detailed install video:
   https://youtu.be/h6WmQ7LiO_0
+
+## Show Webpage
+
+[![Open your Home Assistant instance and show the blueprint import dialog with a specific blueprint pre-filled.](https://my.home-assistant.io/badges/blueprint_import.svg)](https://my.home-assistant.io/redirect/blueprint_import/?blueprint_url=https%3A%2F%2Fraw.githubusercontent.com%2Fdinki%2FView-Assist%2Fmain%2FView+Assist+custom+sentences%2FShow+Webpage%2Fblueprint-showwebpage.yaml)
+
+
+* **Description**: Shows a webpage of the users choosing by configuring the website url, command text trigger, response text, and whether to set device to hold mode to avoid interrupted surfing.
+* **Usage**:  User says "Browse Home Assistant" or "Show my recipes" or similar and the web page opens in hold mode
+* **Requirements**:
+  * **View**: [Webpage](https://github.com/dinki/View-Assist/tree/main/View%20Assist%20dashboard%20and%20views/views/webpage)
+* **Detailed install**: [Detailed instructions](https://github.com/dinki/View-Assist/tree/main/View%20Assist%20custom%20sentences/Show%20Webpage)
+* **Video**:
