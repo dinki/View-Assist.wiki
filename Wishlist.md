@@ -30,6 +30,7 @@ This page will serve as a wishlist for add on features.  Feel free to add to the
 * Asking for weather at specific city
 * Photo frame [photodash](https://github.com/apop880/photodash) [ha Google photos](https://github.com/Daanoz/ha-google-photos) [random](https://picsum.photos/)
 * Show devices that change when using built in HA commands
+* Flip a coin, magic 8 ball, pick a number
 
 Items with asterisks are either fully or partially written but have not been released.  
 
