@@ -80,3 +80,9 @@ We encourage everyone to share their creations so that others might enjoy what y
   * **View**: [Webpage](https://github.com/dinki/View-Assist/tree/main/View%20Assist%20dashboard%20and%20views/views/webpage)
 * **Detailed install**: [Detailed instructions](https://github.com/dinki/View-Assist/tree/main/View%20Assist%20custom%20sentences/Show%20Webpage)
 * **Video**:
+
+  <a href="https://www.youtube.com/watch?v=Vun2GC_xW-8"><img src="https://img.youtube.com/vi/Vun2GC_xW-8/mqdefault.jpg" width="60%"></a>
+
+  Detailed install video:
+
+  https://youtu.be/Vun2GC_xW-8
