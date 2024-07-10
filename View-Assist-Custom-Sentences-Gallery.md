@@ -83,6 +83,4 @@ We encourage everyone to share their creations so that others might enjoy what y
 
   <a href="https://www.youtube.com/watch?v=Vun2GC_xW-8"><img src="https://img.youtube.com/vi/Vun2GC_xW-8/mqdefault.jpg" width="60%"></a>
 
-  Detailed install video:
-
-  https://youtu.be/Vun2GC_xW-8
+  Detailed install video:  https://youtu.be/Vun2GC_xW-8
