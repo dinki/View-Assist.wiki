@@ -19,7 +19,7 @@ This page will serve as a wishlist for add on features.  Feel free to add to the
 * Some sort of visual notice when I am on a Teams call/meeting so family can not be their normal selves
 * Show sports scores when asked
 * How do you say 'word or phrase' in Spanish/German/French/etc
-* Repeat what you just said
+* Repeat what you just said *
 * Show [Viewname] *
 * [Dictate messages to be sent to HA mobile devices](https://github.com/dinki/View-Assist/discussions/19#discussioncomment-9745565)
 * Unit conversions
@@ -28,7 +28,7 @@ This page will serve as a wishlist for add on features.  Feel free to add to the
 * Calculate foreign currencies to euro/USD/etc
 * Asking for weather at specific city
 * Photo frame [photodash](https://github.com/apop880/photodash) [ha Google photos](https://github.com/Daanoz/ha-google-photos) [random](https://picsum.photos/)
-* Show devices that change when using built in HA commands
+* Show devices that change when using built in HA commands *
 * Flip a coin, magic 8 ball, pick a number, rock paper scissors
 * Remember [some fact]
 
