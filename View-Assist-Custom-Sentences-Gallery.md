@@ -84,3 +84,20 @@ We encourage everyone to share their creations so that others might enjoy what y
   <a href="https://www.youtube.com/watch?v=Vun2GC_xW-8"><img src="https://img.youtube.com/vi/Vun2GC_xW-8/mqdefault.jpg" width="60%"></a>
 
   Detailed install video:  https://youtu.be/Vun2GC_xW-8
+
+## Search Wikipedia
+
+[![Open your Home Assistant instance and show the blueprint import dialog with a specific blueprint pre-filled.](https://my.home-assistant.io/badges/blueprint_import.svg)](https://my.home-assistant.io/redirect/blueprint_import/?blueprint_url=https%3A%2F%2Fraw.githubusercontent.com%2Fdinki%2FView-Assist%2Fmain%2FView+Assist+custom+sentences%2FSearch+Wikipedia%2Fblueprint-searchwikipedia.yaml)
+
+
+* **Description**: User can search for general knowledge questions on people, places, things, etc on Wikipedia
+* **Usage**:  User says "Search for [keyword]" or "Tell me about [keyword]" and results will be spoken and shown on view enabled devices
+* **Requirements**:
+  * **View**: [Info](https://github.com/dinki/View-Assist/tree/main/View%20Assist%20dashboard%20and%20views/views/info), [Infopic](https://github.com/dinki/View-Assist/tree/main/View%20Assist%20dashboard%20and%20views/views/infopic)
+  * **Extension**: Pyscript installed via HACS [Install video](https://youtu.be/jpJxZaisbGQ)
+* **Detailed install**: [Detailed instructions](https://github.com/dinki/View-Assist/tree/main/View%20Assist%20custom%20sentences/Search%20Wikipedia)
+* **Video**:
+
+  Coming soon
+
+  Detailed install video:  
