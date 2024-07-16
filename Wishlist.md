@@ -5,7 +5,6 @@ This page will serve as a wishlist for add on features.  Feel free to add to the
 * Tell me if it will rain today or tomorrow *
 * Play Spotify (Music Assistant) *
 * Play Tunein Radio stations (Music Assistant) *
-* Do general knowledge search (limited through Wikipedia) *
 * Drop in to another satellite device(s) and have a conversation like an intercom
 * Show security cameras *
 * Announce when washer/dryer are done, alarm is set, etc *
@@ -44,3 +43,4 @@ Items with asterisks are either fully or partially written but have not been rel
 * Add/remove/show items from shopping list : [List Management](https://github.com/dinki/View-Assist/tree/main/View%20Assist%20custom%20sentences/List%20Management)
 * Show recipes (Mealie) and any other website by voice : [Show Webpage](https://github.com/dinki/View-Assist/tree/main/View%20Assist%20custom%20sentences/Show%20Webpage)
 * Ability to put device in do not disturb mode and set other modes by voice : [Set Mode](https://github.com/dinki/View-Assist/tree/main/View%20Assist%20custom%20sentences/Set%20Mode)
+* Do general knowledge search (limited through Wikipedia) : [Search Wikipedia](https://github.com/dinki/View-Assist/wiki/View-Assist-Custom-Sentences-Gallery#search-wikipedia)
