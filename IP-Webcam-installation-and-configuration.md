@@ -23,3 +23,5 @@ This will allow for the IP Webcam app to stream audio/video to Stream Assist via
 User @N2CR has found a working config path for using audio streaming only.  To enable go to:
 Misc -> Audio mode
 * Audio only
+
+Some users having issues with app not listening when the app is in the background.  A workaround for this is to download an older version from an APK mirror site.  Use caution doing this.  Version 1.17.18.885 has been confirmed to work for multiple users.
