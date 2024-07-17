@@ -98,6 +98,7 @@ We encourage everyone to share their creations so that others might enjoy what y
 * **Detailed install**: [Detailed instructions](https://github.com/dinki/View-Assist/tree/main/View%20Assist%20custom%20sentences/Search%20Wikipedia)
 * **Video**:
 
-  Coming soon
+  <a href="https://www.youtube.com/watch?v=6pUEMUD2QcU"><img src="https://img.youtube.com/vi/6pUEMUD2QcU/mqdefault.jpg" width="60%"></a>
 
-  Detailed install video:  
+  Detailed install video:
+  https://youtu.be/6pUEMUD2QcU
