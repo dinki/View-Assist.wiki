@@ -30,6 +30,7 @@ This page will serve as a wishlist for add on features.  Feel free to add to the
 * Show devices that change when using built in HA commands *
 * Flip a coin, magic 8 ball, pick a number, rock paper scissors, roll dice
 * Remember [some fact]
+* Sound machine
 
 Items with asterisks are either fully or partially written but have not been released.  
 
