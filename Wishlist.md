@@ -13,7 +13,6 @@ This page will serve as a wishlist for add on features.  Feel free to add to the
 * Set thermostat by saying I'm cold/I'm hot
 * Set alarm on individual devices (working but no snooze) half *
 * Set reminder on individual devices (working but no display yet) half *
-* Tell me a joke *
 * Dim screen for sleeping but make clock still visible *
 * Some sort of visual notice when I am on a Teams call/meeting so family can not be their normal selves
 * Show sports scores when asked
@@ -45,3 +44,4 @@ Items with asterisks are either fully or partially written but have not been rel
 * Show recipes (Mealie) and any other website by voice : [Show Webpage](https://github.com/dinki/View-Assist/tree/main/View%20Assist%20custom%20sentences/Show%20Webpage)
 * Ability to put device in do not disturb mode and set other modes by voice : [Set Mode](https://github.com/dinki/View-Assist/tree/main/View%20Assist%20custom%20sentences/Set%20Mode)
 * Do general knowledge search (limited through Wikipedia) : [Search Wikipedia](https://github.com/dinki/View-Assist/wiki/View-Assist-Custom-Sentences-Gallery#search-wikipedia)
+* Tell me a joke [Tell Me a Joke](https://github.com/dinki/View-Assist/tree/main/View%20Assist%20custom%20sentences/Tell%20Me%20a%20Joke)
