@@ -41,7 +41,7 @@ Items with asterisks are either fully or partially written but have not been rel
 * Do general knowledge search (limited through Wikipedia) : [Search Wikipedia](https://github.com/dinki/View-Assist/wiki/View-Assist-Custom-Sentences-Gallery#search-wikipedia)
 * Tell me a joke [Tell Me a Joke](https://github.com/dinki/View-Assist/tree/main/View%20Assist%20custom%20sentences/Tell%20Me%20a%20Joke)
 * Remember [some fact] : Use [List Management](https://github.com/dinki/View-Assist/tree/main/View%20Assist%20custom%20sentences/List%20Management) with a new list called 'Remember' and modify the Blueprint command sentences as desired
-* How do you say 'word or phrase' in Spanish/German/French/etc : [Ask AI] (https://github.com/dinki/View-Assist/tree/main/View%20Assist%20custom%20sentences/Ask%20AI)
-* Unit conversions : [Ask AI] (https://github.com/dinki/View-Assist/tree/main/View%20Assist%20custom%20sentences/Ask%20AI)
-* Math functions  : [Ask AI] (https://github.com/dinki/View-Assist/tree/main/View%20Assist%20custom%20sentences/Ask%20AI)
-* Flip a coin, magic 8 ball, pick a number, rock paper scissors, roll dice : [Ask AI] (https://github.com/dinki/View-Assist/tree/main/View%20Assist%20custom%20sentences/Ask%20AI)
+* How do you say 'word or phrase' in Spanish/German/French/etc : [Ask AI](https://github.com/dinki/View-Assist/tree/main/View%20Assist%20custom%20sentences/Ask%20AI)
+* Unit conversions : [Ask AI](https://github.com/dinki/View-Assist/tree/main/View%20Assist%20custom%20sentences/Ask%20AI)
+* Math functions  : [Ask AI](https://github.com/dinki/View-Assist/tree/main/View%20Assist%20custom%20sentences/Ask%20AI)
+* Flip a coin, magic 8 ball, pick a number, rock paper scissors, roll dice : [Ask AI](https://github.com/dinki/View-Assist/tree/main/View%20Assist%20custom%20sentences/Ask%20AI)
