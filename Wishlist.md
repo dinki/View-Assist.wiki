@@ -16,18 +16,14 @@ This page will serve as a wishlist for add on features.  Feel free to add to the
 * Dim screen for sleeping but make clock still visible *
 * Some sort of visual notice when I am on a Teams call/meeting so family can not be their normal selves
 * Show sports scores when asked
-* How do you say 'word or phrase' in Spanish/German/French/etc
 * Repeat what you just said *
 * Show [Viewname] *
 * [Dictate messages to be sent to HA mobile devices](https://github.com/dinki/View-Assist/discussions/19#discussioncomment-9745565)
-* Unit conversions
-* Math functions * Basic functionality done
 * View and add calendar events
 * Calculate foreign currencies to euro/USD/etc
 * Asking for weather at specific city
 * Photo frame [photodash](https://github.com/apop880/photodash) [ha Google photos](https://github.com/Daanoz/ha-google-photos) [random](https://picsum.photos/)
 * Show devices that change when using built in HA commands *
-* Flip a coin, magic 8 ball, pick a number, rock paper scissors, roll dice  *
 * Sound machine *
 
 Items with asterisks are either fully or partially written but have not been released.  If you would like to finish any of these let me know and I will provide what I have and guide as needed
@@ -45,3 +41,7 @@ Items with asterisks are either fully or partially written but have not been rel
 * Do general knowledge search (limited through Wikipedia) : [Search Wikipedia](https://github.com/dinki/View-Assist/wiki/View-Assist-Custom-Sentences-Gallery#search-wikipedia)
 * Tell me a joke [Tell Me a Joke](https://github.com/dinki/View-Assist/tree/main/View%20Assist%20custom%20sentences/Tell%20Me%20a%20Joke)
 * Remember [some fact] : Use [List Management](https://github.com/dinki/View-Assist/tree/main/View%20Assist%20custom%20sentences/List%20Management) with a new list called 'Remember' and modify the Blueprint command sentences as desired
+* How do you say 'word or phrase' in Spanish/German/French/etc : [Ask AI] (https://github.com/dinki/View-Assist/tree/main/View%20Assist%20custom%20sentences/Ask%20AI)
+* Unit conversions : [Ask AI] (https://github.com/dinki/View-Assist/tree/main/View%20Assist%20custom%20sentences/Ask%20AI)
+* Math functions  : [Ask AI] (https://github.com/dinki/View-Assist/tree/main/View%20Assist%20custom%20sentences/Ask%20AI)
+* Flip a coin, magic 8 ball, pick a number, rock paper scissors, roll dice : [Ask AI] (https://github.com/dinki/View-Assist/tree/main/View%20Assist%20custom%20sentences/Ask%20AI)
