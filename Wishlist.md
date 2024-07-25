@@ -16,7 +16,6 @@ This page will serve as a wishlist for add on features.  Feel free to add to the
 * Dim screen for sleeping but make clock still visible *
 * Some sort of visual notice when I am on a Teams call/meeting so family can not be their normal selves
 * Show sports scores when asked
-* Repeat what you just said *
 * Show [Viewname] *
 * [Dictate messages to be sent to HA mobile devices](https://github.com/dinki/View-Assist/discussions/19#discussioncomment-9745565)
 * View and add calendar events
@@ -45,3 +44,4 @@ Items with asterisks are either fully or partially written but have not been rel
 * Unit conversions : [Ask AI](https://github.com/dinki/View-Assist/tree/main/View%20Assist%20custom%20sentences/Ask%20AI)
 * Math functions  : [Ask AI](https://github.com/dinki/View-Assist/tree/main/View%20Assist%20custom%20sentences/Ask%20AI)
 * Flip a coin, magic 8 ball, pick a number, rock paper scissors, roll dice : [Ask AI](https://github.com/dinki/View-Assist/tree/main/View%20Assist%20custom%20sentences/Ask%20AI)
+* Repeat what you just said : [Device Functions](https://github.com/dinki/View-Assist/tree/main/View%20Assist%20custom%20sentences/Device%20Functions)
