@@ -37,6 +37,7 @@ These are the configuration parameters needed for configuration:
 * Satellite -The View Assist device entity to control (example sensor.viewassist_living_room)
 * Display Device - The browsermod display device used by View Assist (example sensor.browsermod_livingroom_browser_path)
 * Timer - The associated timer device entity for the satellite (example timer.viewassist_living_room)
+* Intent - The View Assist device entity intent sensor (example sensor.viewassist_living_room_intent)
 * Dashboard - The base dashboard for View Assist (default /dashboard-viewassist/)
 * Default Home screen - The screen to return to after timeout (default /dashboard-viewassist/clock)
 * Unmute Mic - Unmute microphone on HA start/restart. This is helpful for Stream Assist devices which default to muted on HA start
