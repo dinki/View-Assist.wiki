@@ -20,9 +20,9 @@ template:
         type: view_audio
         mic_device: "sensor.streamassist_livingroom_stt"
         mediaplayer_device: "media_player.browsermod_livingroom"
-        display_device: "sensor.browsermod-livingroom_browser_path"
+        display_device: "sensor.browsermod_livingroom_browser_path"
         browser_id: "ViewAssist-livingroom"
-        timer_device: "timer.viewassist-livingroom"
+        timer_device: "timer.viewassist_livingroom"
         view_timeout: "20"
         mode: "normal"
         title: ""
