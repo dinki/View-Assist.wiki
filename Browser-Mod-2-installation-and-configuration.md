@@ -41,3 +41,5 @@ Browser Mod allows for hiding the default Home Assistant side and top menus allo
 
 
 Scroll down to Frontend Settings (1), and then expand the 'Hide sidebar' pulldown (2), click '+ Add Browser Setting', select the Fully Kiosk device you are setting up and turn 'Hide Sidebar' switch to on.  Repeat the same process for the 'Hide header' section.  Open the 'Default Dashboard' and set it to the dashboard you've created with your View Assist views.  This will ensure that the correct dashboard is displayed when booting the device.
+
+*NOTE* As of July 26 2024, Browser mod is not allowing the options above to expand.  We are waiting on an official patch but until then [this thread](https://github.com/thomasloven/hass-browser_mod/issues/718) provides workaround in the first post.
