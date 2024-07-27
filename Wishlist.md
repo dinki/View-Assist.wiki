@@ -36,7 +36,6 @@ Items with asterisks are either fully or partially written but have not been rel
 * Tell me the time : [What is the Time](https://github.com/dinki/View-Assist/tree/main/View%20Assist%20custom%20sentences/What%20time%20is%20it)
 * Add/remove/show items from shopping list : [List Management](https://github.com/dinki/View-Assist/tree/main/View%20Assist%20custom%20sentences/List%20Management)
 * Show recipes (Mealie) and any other website by voice : [Show Webpage](https://github.com/dinki/View-Assist/tree/main/View%20Assist%20custom%20sentences/Show%20Webpage)
-* Ability to put device in do not disturb mode and set other modes by voice : [Set Mode](https://github.com/dinki/View-Assist/tree/main/View%20Assist%20custom%20sentences/Set%20Mode)
 * Do general knowledge search (limited through Wikipedia) : [Search Wikipedia](https://github.com/dinki/View-Assist/wiki/View-Assist-Custom-Sentences-Gallery#search-wikipedia)
 * Tell me a joke [Tell Me a Joke](https://github.com/dinki/View-Assist/tree/main/View%20Assist%20custom%20sentences/Tell%20Me%20a%20Joke)
 * Remember [some fact] : Use [List Management](https://github.com/dinki/View-Assist/tree/main/View%20Assist%20custom%20sentences/List%20Management) with a new list called 'Remember' and modify the Blueprint command sentences as desired
@@ -45,3 +44,4 @@ Items with asterisks are either fully or partially written but have not been rel
 * Math functions  : [Ask AI](https://github.com/dinki/View-Assist/tree/main/View%20Assist%20custom%20sentences/Ask%20AI)
 * Flip a coin, magic 8 ball, pick a number, rock paper scissors, roll dice : [Ask AI](https://github.com/dinki/View-Assist/tree/main/View%20Assist%20custom%20sentences/Ask%20AI)
 * Repeat what you just said : [Device Functions](https://github.com/dinki/View-Assist/tree/main/View%20Assist%20custom%20sentences/Device%20Functions)
+* Ability to put device in do not disturb mode and set other modes by voice : [Device Functions](https://github.com/dinki/View-Assist/tree/main/View%20Assist%20custom%20sentences/Device%20Functions)
