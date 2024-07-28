@@ -60,7 +60,7 @@ Default values (do not change)
 * cycle_view: List containing view names to cycle through using view_timeout when in "cycle" mode (must be in Python list format eg "[ 'weather', 'frontcamera' ]")
 * dnd: Do not disturb mode.  Do not broadcast or play sounds when in DND mode (Default "false")
 
-A timer helper device (eg timer.viewassist-livingroom) must be created for each VA satellite of type "view_audio" or "view_only".
+A timer helper device (eg timer.viewassist_livingroom) must be created for each VA satellite of type "view_audio" or "view_only".
 
 A group containing all View Assist Satellite devices (eg group.viewassist_satellites) must be created and all VA Satellite devices must be added to this group.  This group **MUST** be added to the configuration.yaml file similar to the View Assist device configuration below:  
 
@@ -81,3 +81,9 @@ The group configuration must be reloaded after any edits by way of Home Assistan
 Here is the example configuration.  You can copy paste this into your configuration.yaml file, modify the values to those of your satellite sensors and timer, save the file and then restart Home Assistant for the configuration to be loaded.  You will repeat the sensor definition for any additional satellites.  All View Assist satellites must be added to the View Assist Satellite group as described above.
 
 [Example device configuration](https://raw.githubusercontent.com/dinki/View-Assist/main/View%20Assist%20device%20configuration/device_config_example.yaml)
+
+## Troubleshooting problems
+
+Know that Home Assistant (HA) doesn't like dashes in the actual entity names and converts them to underscores. It will, however, allow them in the display name so that makes things harder to catch.  Go into dev tools -> states and filter by the entity names from your VA config and make sure all are valid. If you have any HA entities that contain dashes then you will note a problem. The Browser Mod ID can have dashes.
+
+Be sure that your group is defined by YAML and check that your VA devices are listed
