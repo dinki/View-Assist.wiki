@@ -13,7 +13,6 @@ This page will serve as a wishlist for add on features.  Feel free to add to the
 * Set thermostat by saying I'm cold/I'm hot
 * Set alarm on individual devices (working but no snooze) half *
 * Set reminder on individual devices (working but no display yet) half *
-* Dim screen for sleeping but make clock still visible *
 * Some sort of visual notice when I am on a Teams call/meeting so family can not be their normal selves
 * Show sports scores when asked
 * Show [Viewname] *
@@ -45,3 +44,4 @@ Items with asterisks are either fully or partially written but have not been rel
 * Flip a coin, magic 8 ball, pick a number, rock paper scissors, roll dice : [Ask AI](https://github.com/dinki/View-Assist/tree/main/View%20Assist%20custom%20sentences/Ask%20AI)
 * Repeat what you just said : [Device Functions](https://github.com/dinki/View-Assist/tree/main/View%20Assist%20custom%20sentences/Device%20Functions)
 * Ability to put device in do not disturb mode and set other modes by voice : [Device Functions](https://github.com/dinki/View-Assist/tree/main/View%20Assist%20custom%20sentences/Device%20Functions)
+* Dim screen for sleeping but make clock still visible : [Device Functions](https://github.com/dinki/View-Assist/tree/main/View%20Assist%20custom%20sentences/Device%20Functions) set mode to night
