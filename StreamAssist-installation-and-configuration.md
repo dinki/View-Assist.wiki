@@ -48,6 +48,8 @@ Docker users may need to modify their paths like this:
 
 ```media-source://media_source/media/system-notification-199277.mp3```
 
+*NOTE* Currently a bug exists in Stream Assist where it does not show all information needed for configuration.  You may need to go back into the device configuration a second time to get all options to show up.
+
 --------
 
 For help finding your tablet's IP address, see this guide:  https://github.com/dinki/View-Assist/wiki/Find-IP-of-Android-device
