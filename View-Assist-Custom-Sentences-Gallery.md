@@ -117,6 +117,8 @@ We encourage everyone to share their creations so that others might enjoy what y
 * **Requirements**:
   * **View**: [Info](https://github.com/dinki/View-Assist/tree/main/View%20Assist%20dashboard%20and%20views/views/info), [Infopic](https://github.com/dinki/View-Assist/tree/main/View%20Assist%20dashboard%20and%20views/views/infopic)
   * **Extension**: Pyscript installed via HACS [Install video](https://youtu.be/jpJxZaisbGQ)
+  * **Script**: [viewassist-wikisearch.py
+](https://raw.githubusercontent.com/dinki/View-Assist/main/View%20Assist%20custom%20sentences/Search%20Wikipedia/viewassist-wikisearch.py)
 * **Detailed install**: [Detailed instructions](https://github.com/dinki/View-Assist/tree/main/View%20Assist%20custom%20sentences/Search%20Wikipedia)
 * **Video**:
 
