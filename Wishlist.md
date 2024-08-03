@@ -2,9 +2,11 @@ This page will serve as a wishlist for add on features.  Feel free to add to the
 
 
 ## Wishlist
+* Show devices that change when using built in HA commands * in beta testing
+* Play Tunein Radio stations (Music Assistant) * in beta testing
+* Play Spotify (Music Assistant) * in beta testing
+* Show sports scores when asked * in beta testing
 * Tell me if it will rain today or tomorrow *
-* Play Spotify (Music Assistant) *
-* Play Tunein Radio stations (Music Assistant) *
 * Drop in to another satellite device(s) and have a conversation like an intercom
 * Show security cameras *
 * Announce when washer/dryer are done, alarm is set, etc *
@@ -14,14 +16,12 @@ This page will serve as a wishlist for add on features.  Feel free to add to the
 * Set alarm on individual devices (working but no snooze) half *
 * Set reminder on individual devices (working but no display yet) half *
 * Some sort of visual notice when I am on a Teams call/meeting so family can not be their normal selves
-* Show sports scores when asked
 * Show [Viewname] *
 * [Dictate messages to be sent to HA mobile devices](https://github.com/dinki/View-Assist/discussions/19#discussioncomment-9745565)
 * View and add calendar events
 * Calculate foreign currencies to euro/USD/etc
 * Asking for weather at specific city
 * Photo frame [photodash](https://github.com/apop880/photodash) [ha Google photos](https://github.com/Daanoz/ha-google-photos) [random](https://picsum.photos/)
-* Show devices that change when using built in HA commands *
 * Sound machine *
 
 Items with asterisks are either fully or partially written but have not been released.  If you would like to finish any of these let me know and I will provide what I have and guide as needed
