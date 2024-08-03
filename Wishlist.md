@@ -22,6 +22,7 @@ This page will serve as a wishlist for add on features.  Feel free to add to the
 * Asking for weather at specific city
 * Photo frame [photodash](https://github.com/apop880/photodash) [ha Google photos](https://github.com/Daanoz/ha-google-photos) [random](https://picsum.photos/)
 * Sound machine *
+* Volume controls
 
 Items with asterisks are either fully or partially written but have not been released.  If you would like to finish any of these let me know and I will provide what I have and guide as needed
 
