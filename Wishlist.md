@@ -2,7 +2,7 @@ This page will serve as a wishlist for add on features.  Feel free to add to the
 
 
 ## Wishlist
-* Show devices that change when using built in HA commands * in beta testing
+
 * Play Tunein Radio stations (Music Assistant) * in beta testing
 * Play Spotify (Music Assistant) * in beta testing
 * Show sports scores when asked * in beta testing
@@ -46,3 +46,4 @@ Items with asterisks are either fully or partially written but have not been rel
 * Ability to put device in do not disturb mode and set other modes by voice : [Device Functions](https://github.com/dinki/View-Assist/tree/main/View%20Assist%20custom%20sentences/Device%20Functions)
 * Dim screen for sleeping but make clock still visible : [Device Functions](https://github.com/dinki/View-Assist/tree/main/View%20Assist%20custom%20sentences/Device%20Functions) set mode to night
 * Show [Viewname] : [Device Functions](https://github.com/dinki/View-Assist/tree/main/View%20Assist%20custom%20sentences/Device%20Functions) set mode to night
+* Show devices that change when using built in HA commands : [Control Automation](https://github.com/dinki/View-Assist/tree/main/View%20Assist%20control%20automations)
