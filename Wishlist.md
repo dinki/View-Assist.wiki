@@ -16,7 +16,6 @@ This page will serve as a wishlist for add on features.  Feel free to add to the
 * Set alarm on individual devices (working but no snooze) half *
 * Set reminder on individual devices (working but no display yet) half *
 * Some sort of visual notice when I am on a Teams call/meeting so family can not be their normal selves
-* Show [Viewname] *
 * [Dictate messages to be sent to HA mobile devices](https://github.com/dinki/View-Assist/discussions/19#discussioncomment-9745565)
 * View and add calendar events
 * Calculate foreign currencies to euro/USD/etc
@@ -45,3 +44,4 @@ Items with asterisks are either fully or partially written but have not been rel
 * Repeat what you just said : [Device Functions](https://github.com/dinki/View-Assist/tree/main/View%20Assist%20custom%20sentences/Device%20Functions)
 * Ability to put device in do not disturb mode and set other modes by voice : [Device Functions](https://github.com/dinki/View-Assist/tree/main/View%20Assist%20custom%20sentences/Device%20Functions)
 * Dim screen for sleeping but make clock still visible : [Device Functions](https://github.com/dinki/View-Assist/tree/main/View%20Assist%20custom%20sentences/Device%20Functions) set mode to night
+* Show [Viewname] : [Device Functions](https://github.com/dinki/View-Assist/tree/main/View%20Assist%20custom%20sentences/Device%20Functions) set mode to night
