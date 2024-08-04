@@ -21,7 +21,6 @@ This page will serve as a wishlist for add on features.  Feel free to add to the
 * Asking for weather at specific city
 * Photo frame [photodash](https://github.com/apop880/photodash) [ha Google photos](https://github.com/Daanoz/ha-google-photos) [random](https://picsum.photos/)
 * Sound machine *
-* Volume controls
 
 Items with asterisks are either fully or partially written but have not been released.  If you would like to finish any of these let me know and I will provide what I have and guide as needed
 
@@ -47,3 +46,4 @@ Items with asterisks are either fully or partially written but have not been rel
 * Show [Viewname] : [Device Functions](https://github.com/dinki/View-Assist/tree/main/View%20Assist%20custom%20sentences/Device%20Functions) set mode to night
 * Show devices that change when using built in HA commands : [Control Automation](https://github.com/dinki/View-Assist/tree/main/View%20Assist%20control%20automations)
 * Show sports scores when asked  : [Get Sports Scores](https://github.com/dinki/View-Assist/tree/main/View%20Assist%20custom%20sentences/Get%20Sports%20Scores)
+* Volume controls by voice : [Device Functions](https://github.com/dinki/View-Assist/tree/main/View%20Assist%20custom%20sentences/Device%20Functions)
