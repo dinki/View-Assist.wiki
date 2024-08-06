@@ -5,9 +5,9 @@ This page will serve as a wishlist for add on features.  Feel free to add to the
 
 * Play Tunein Radio stations (Music Assistant) * in beta testing
 * Play Spotify (Music Assistant) * in beta testing
+* Show security cameras * in beta testing
 * Tell me if it will rain today or tomorrow *
 * Drop in to another satellite device(s) and have a conversation like an intercom
-* Show security cameras *
 * Announce when washer/dryer are done, alarm is set, etc *
 * Resume music playback after announcements
 * Show traffic conditions and travel time for commute *
