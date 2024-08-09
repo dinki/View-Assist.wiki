@@ -5,7 +5,6 @@ This page will serve as a wishlist for add on features.  Feel free to add to the
 
 * Play Tunein Radio stations (Music Assistant) * in beta testing
 * Play Spotify (Music Assistant) * in beta testing
-* Show security cameras * in beta testing
 * Tell me if it will rain today or tomorrow *
 * Drop in to another satellite device(s) and have a conversation like an intercom
 * Announce when washer/dryer are done, alarm is set, etc *
@@ -47,3 +46,4 @@ Items with asterisks are either fully or partially written but have not been rel
 * Show devices that change when using built in HA commands : [Control Automation](https://github.com/dinki/View-Assist/tree/main/View%20Assist%20control%20automations)
 * Show sports scores when asked  : [Get Sports Scores](https://github.com/dinki/View-Assist/tree/main/View%20Assist%20custom%20sentences/Get%20Sports%20Scores)
 * Volume controls by voice : [Device Functions](https://github.com/dinki/View-Assist/tree/main/View%20Assist%20custom%20sentences/Device%20Functions)
+* Show security cameras : [View Cameras](https://github.com/dinki/View-Assist/tree/main/View%20Assist%20custom%20sentences/View%20Camera)
