@@ -21,6 +21,10 @@ https://discord.gg/3WXXfGAf8T
 -----------------
 # Updates
 
+## August 12 2024
+
+It's been a while since the last update but this is not due to lack of activity.  Things are really coming together and the wish list items have been getting checked off regularly.  We are making great strides and several users including myself have been able to put these devices into daily use in replacement of their commercial voice assistants.  Things are not perfect but they are definitely getting better daily with the help of a bunch of different folks making contributions and offering guidance.  It is greatly appreciated and I am excited to see where we will be in the coming months.
+
 ## July 2 2024
 
 Our rollout for core functionality has been completed and I am happy to report that the number of users using View Assist is growing every day.  Our Discord server continues to offer great support on both the hardware side (TSV in particular), troubleshooting, and development. We are currently working on additional functionality through additional views and custom sentence blueprints.  Stay tuned for more!
