@@ -3,7 +3,6 @@ This page will serve as a wishlist for add on features.  Feel free to add to the
 
 ## Wishlist
 
-* Play Tunein Radio stations (Music Assistant) * in beta testing
 * Calculate foreign currencies to euro/USD/etc * in beta testing
 * Set alarm/reminders on individual devices * in beta testing
 * Tell me if it will rain today or tomorrow *
@@ -46,3 +45,4 @@ Items with asterisks are either fully or partially written but have not been rel
 * Volume controls by voice : [Device Functions](https://github.com/dinki/View-Assist/tree/main/View%20Assist%20custom%20sentences/Device%20Functions)
 * Show security cameras : [View Cameras](https://github.com/dinki/View-Assist/tree/main/View%20Assist%20custom%20sentences/View%20Camera)
 * Play Spotify (Music Assistant) : [Play Music with Music Assistant](https://github.com/dinki/View-Assist/tree/main/View%20Assist%20custom%20sentences/Play%20Music%20with%20Music%20Assistant)
+* Play Tunein Radio stations (Music Assistant) : [Play TuneIn with Music Assistant](https://github.com/dinki/View-Assist/tree/main/View%20Assist%20custom%20sentences/Play%20TuneIn%20with%20Music%20Assistant)
