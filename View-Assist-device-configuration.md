@@ -20,6 +20,7 @@ template:
         type: view_audio
         mic_device: "sensor.streamassist_livingroom_stt"
         mediaplayer_device: "media_player.browsermod_livingroom"
+        musicplayer_device: "media_player.browsermod_livingroom_2"
         display_device: "sensor.browsermod_livingroom_browser_path"
         browser_id: "ViewAssist-livingroom"
         timer_device: "timer.viewassist_livingroom"
@@ -42,6 +43,7 @@ User defined:
 * type:  Used to determine a/v capabilities ("view_audio", "view_only", "audio_only". Default "view_audio")
 * mic_device:  Used to assign microphone to View Assist device
 * mediaplayer_device: Used to assign the media player used for View Assist audio playback
+* musicplayer_device: Used to assign the media player used for View Assist music playback.  This can be the same as mediaplayer_device or different if desired
 * browser_id: Used to assign the browser being used by Browsermod.  This will match the name you give the device in your Browsermod configuration
 * timer_device: Used to assign the timer helper device used for screen time outs
 * display_device: Used to determine the correct Browser Mod instance to use for display
