@@ -5,19 +5,19 @@ This page will serve as a wishlist for add on features.  Feel free to add to the
 
 * Calculate foreign currencies to euro/USD/etc * in beta testing
 * Set alarm/reminders on individual devices * in beta testing
+* Set thermostat by saying I'm cold/I'm hot *
+* Show traffic conditions and travel time for commute *
+* Sound machine for sleep/noise cancelling *
 * Timers TIMERS Timers!!!
 * Tell me if it will rain today or tomorrow *
 * Drop in to another satellite device(s) and have a conversation like an intercom
 * Announce when washer/dryer are done, alarm is set, etc *
 * Resume music playback after announcements
-* Show traffic conditions and travel time for commute *
-* Set thermostat by saying I'm cold/I'm hot
 * Some sort of visual notice when I am on a Teams call/meeting so family can not be their normal selves
 * [Dictate messages to be sent to HA mobile devices](https://github.com/dinki/View-Assist/discussions/19#discussioncomment-9745565)
 * View and add calendar events
 * Asking for weather at specific city
 * Photo frame [photodash](https://github.com/apop880/photodash) [ha Google photos](https://github.com/Daanoz/ha-google-photos) [random](https://picsum.photos/)
-* Sound machine *
 
 Items with asterisks are either fully or partially written but have not been released.  If you would like to finish any of these let me know and I will provide what I have and guide as needed
 
