@@ -12,7 +12,6 @@ This page will serve as a wishlist for add on features.  Feel free to add to the
 * Tell me if it will rain today or tomorrow *
 * Drop in to another satellite device(s) and have a conversation like an intercom
 * Announce when washer/dryer are done, alarm is set, etc *
-* Resume music playback after announcements
 * Some sort of visual notice when I am on a Teams call/meeting so family can not be their normal selves
 * [Dictate messages to be sent to HA mobile devices](https://github.com/dinki/View-Assist/discussions/19#discussioncomment-9745565)
 * View and add calendar events
@@ -47,3 +46,4 @@ Items with asterisks are either fully or partially written but have not been rel
 * Show security cameras : [View Cameras](https://github.com/dinki/View-Assist/tree/main/View%20Assist%20custom%20sentences/View%20Camera)
 * Play Spotify (Music Assistant) : [Play Music with Music Assistant](https://github.com/dinki/View-Assist/tree/main/View%20Assist%20custom%20sentences/Play%20Music%20with%20Music%20Assistant)
 * Play Tunein Radio stations (Music Assistant) : [Play TuneIn with Music Assistant](https://github.com/dinki/View-Assist/tree/main/View%20Assist%20custom%20sentences/Play%20TuneIn%20with%20Music%20Assistant)
+* Resume music playback after announcements : Use Snapcast or FullyKiosk media player as musicplayer device until BrowserMod is fixed to honor announce
