@@ -6,7 +6,7 @@ This page will serve as a wishlist for add on features.  Feel free to add to the
 * Calculate foreign currencies to euro/USD/etc * in beta testing
 * Set alarm/reminders on individual devices * in beta testing
 * Set thermostat by saying I'm cold/I'm hot * in beta testing
-* Show traffic conditions and travel time for commute *
+* Show traffic conditions and travel time for commute * in beta testing
 * Sound machine for sleep/noise cancelling *
 * Timers TIMERS Timers!!!
 * Tell me if it will rain today or tomorrow *
