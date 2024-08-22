@@ -24,4 +24,7 @@ Universal Launcher ->
 Remote Administration (PLUS) ->
 
   * Turn on 'Enable Remote Administration'   This is needed to expose FK media player to Music Assistant addon
+
+## Tips and Tricks
+Users report using the option to 'disable all JavaScript alert, prompt and confirm boxes' will allow you to bypass the need to touch the screen for BrowserMod to be fully enabled on the View Assist device
  
