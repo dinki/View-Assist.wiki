@@ -21,7 +21,7 @@
     * [Custom Sentences][gallery_sentences]
   * [Wishlist/Requests][wishlist]
 * 03 Supported Devices
-  * [Lenovo ThinkSmart Experimental][thinksmart]
+  * [Lenovo ThinkSmart][thinksmart]
   * ESPHome Voice Satellite
 
 
