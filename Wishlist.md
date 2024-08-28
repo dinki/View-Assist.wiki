@@ -5,7 +5,6 @@ This page will serve as a wishlist for add on features.  Feel free to add to the
 
 * Calculate foreign currencies to euro/USD/etc * in beta testing
 * Set alarm/reminders on individual devices * in beta testing
-* Set thermostat by saying I'm cold/I'm hot * in beta testing
 * Sound machine for sleep/noise cancelling *
 * Timers TIMERS Timers!!!
 * Tell me if it will rain today or tomorrow *
@@ -47,3 +46,4 @@ Items with asterisks are either fully or partially written but have not been rel
 * Play Tunein Radio stations (Music Assistant) : [Play TuneIn with Music Assistant](https://github.com/dinki/View-Assist/tree/main/View%20Assist%20custom%20sentences/Play%20TuneIn%20with%20Music%20Assistant)
 * Resume music playback after announcements : Use Snapcast or FullyKiosk media player as musicplayer device until BrowserMod is fixed to honor announce 
 * Show traffic conditions and travel time for commute : [Travel Times by Waze](https://github.com/dinki/View-Assist/tree/main/View%20Assist%20custom%20sentences/Travel%20Times%20by%20Waze)
+* Set thermostat by saying I'm cold/I'm hot  : [Thermostat Control](https://github.com/dinki/View-Assist/tree/main/View%20Assist%20custom%20sentences/Thermostat%20Control)
