@@ -3,8 +3,8 @@
 * [01 Tablet Satellite Installation][install]
   * [Android Software][android]
     * Microphone (pick one)
+      * [IP Webcam installation and configuration (Preferred)][ipwebcam]
       * [RtpMic installation and configuration][rtpmic]
-      * [IP Webcam installation and configuration][ipwebcam]
     * Browser display (pick one)
       * [Wallpanel installation and configuration][wall]
       * [Fully Kiosk installation and configuration][fullykiosk]
