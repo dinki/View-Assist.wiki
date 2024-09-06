@@ -57,7 +57,6 @@ Default values (do not change)
 * message: Blob text for displaying to informational views
 * message_font_size: Text containing size of font to be used in message for informational views (Default "3vw")
 * image: Text containing image path for display on informational views
-* timer: Array containing timer helpers associated with all Assist devices Planned
 * alarm: Used to trigger alarm sound and display (values "idle", "alarming".  Default "idle")
 * cycle_view: List containing view names to cycle through using view_timeout when in "cycle" mode (must be in Python list format eg "[ 'weather', 'frontcamera' ]")
 * dnd: Do not disturb mode.  Do not broadcast or play sounds when in DND mode (Default "false")
