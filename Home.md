@@ -21,6 +21,19 @@ https://discord.gg/3WXXfGAf8T
 -----------------
 # Updates
 
+## September 7 2024
+
+August brought us a ton of changes and lots more custom sentences.  Some of the highlights were:
+* Browse your favorite website on your View Assist Satellite
+* Search Wikipedia using voice
+* Use AI to do searches
+* Get sports scores from US major sports teams 
+* Get accurate estimated travel times using Waze
+
+With these, the addition addition of pyscript has opened a lot of new avenues for improvement.  A long outstanding request for my personal use as well as user request is the addition of timers.  I am happy to say that I now have timers working on my dev system!  This timer system will allow users to not only set timers but also alarms and reminders.  Additionally, I am sure that this can be extended further to allow users to do things like 'play sound machine for 20 minutes'.  Exciting times ahead.
+
+On the social front, we continue to increase our Youtube subscribers and recently crossed over to 200 Discord members.  This is fantastic and the community is really showing up to not only help each other but also to contribute.  User theonecubed has put in some hardwork to get the framework done for the View Assist wiki move from Github over to Docusarus.  This will prove to be most beneficial as other users will now be able to contribute via Github pull requests.  Everyone is encouraged to participate with wiki updates.
+
 ## August 12 2024
 
 It's been a while since the last update but this is not due to lack of activity.  Things are really coming together and the wish list items have been getting checked off regularly.  We are making great strides and several users including myself have been able to put these devices into daily use in replacement of their commercial voice assistants.  Things are not perfect but they are definitely getting better daily with the help of a bunch of different folks making contributions and offering guidance.  It is greatly appreciated and I am excited to see where we will be in the coming months.
