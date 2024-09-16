@@ -1,33 +1,7 @@
-# View Assist Wiki
-* [Home][home]
-* [01 Tablet Satellite Installation][install]
-  * [Android Software][android]
-    * Microphone (pick one)
-      * [IP Webcam installation and configuration (Preferred)][ipwebcam]
-      * [RtpMic installation and configuration][rtpmic]
-    * Browser display (pick one)
-      * [Wallpanel installation and configuration][wall]
-      * [Fully Kiosk installation and configuration][fullykiosk]
-  * [Home Assistant ][ha]
-    * [Assist Pipeline installation and configuration][pipeline]
-    * [StreamAssist Extension installation and configuration][streamassist]
-    * [Browser Mod Extension installation and configuration][browsermod]
-* [02 View Assist Installation][vainstall]
-  * [View Assist device configuration][vadevice]
-  * [Dashboard and Views][dashboardviews]
-  * [Control Automations][control]
-  * Showcase Gallery
-    * [Custom Views][gallery_view]
-    * [Custom Sentences][gallery_sentences]
-  * [Wishlist/Requests][wishlist]
-* 03 Supported Devices
-  * [Lenovo ThinkSmart][thinksmart]
-  * ESPHome Voice Satellite
+# View Assist Old Wiki
+* [New Wiki][home]
 
-
-
-
-[home]: https://github.com/dinki/View-Assist/wiki/home
+[home]: https://dinki.github.io/View-Assist/
 [install]: https://github.com/dinki/View-Assist/wiki/Installation
 [android]: https://github.com/dinki/View-Assist/wiki/Android-Software-Installation
 [ipwebcam]: https://github.com/dinki/View-Assist/wiki/IP-Webcam-installation-and-configuration
